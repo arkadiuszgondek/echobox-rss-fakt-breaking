@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 29 Nov 2026 14:14:07 GMT</lastBuildDate>
+              <lastBuildDate>Sun, 29 Nov 2026 15:51:29 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking 14-miesięczne dziecko wypadło z okna. Tragiczny finał akcji ratunkowej w Cedyni</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/pomorze-zachodnie/wypadek-w-cedyni-14-miesieczne-dziecko-nie-przezylo-upadku-z-okna/3jmk2wq</link>
-            <description>Do niewyobrażalnej tragedii doszło w Cedyni w województwie zachodniopomorskim. Małe dziecko wypadło z okna budynku. Na miejsce natychmiast wezwano ratowników medycznych oraz Lotnicze Pogotowie Ratunkowe. Mimo podjętej reanimacji życia malucha nie udało się uratować. Okoliczności dramatu bada policja pod nadzorem prokuratora.</description>
-            <enclosure url="http://ocdn.eu/images/pulscms/Y2Q7MDA_/698fa37e-ed93-43e9-b46b-e5580c44abbe.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 27 Nov 2026 15:55:00 GMT</pubDate>
-            <guid isPermaLink="false">e6c2facd-7f9a-4495-a2ac-a1e0f37d536b</guid></item><item>
             <title>Breaking Trzaskowski nie odpuszcza w sprawie TK. Wiadomo, kiedy decyzja sądu</title>
             <link>https://www.fakt.pl/polityka/jest-ruch-trzaskowskiego-chodzi-o-protest-przed-trybunalem-konstucyjnym/7tgj5s7</link>
             <description>Do Sądu Apelacyjnego wpłynęło zażalenie władz Warszawy w sprawie zgromadzenia przed Trybunałem Konstytucyjnym. Wcześniej Rafał Trzaskowski informował, że zamierza złożyć odwołanie od wyroku. Decyzję w sprawie miasteczka przed TK poznamy już niebawem, sąd ma bowiem sztywny termin, w którym musi rozpatrzeć sprawę.</description>
@@ -70,5 +64,11 @@
             <description>23-latek chodził po galerii handlowej w Siedlcach z przedmiotem przypominającym broń, wsadzonym za pasek od spodni. Wyglądał on na tyle realistycznie, że ktoś zadzwonił pod numer 112. Policjanci zatrzymali mężczyznę w sobotę wieczorem. Rzecznik siedleckiej prokuratury przekazał &quot;Faktowi&quot; wstępne ustalenia. Według niego wiele wskazuje na to, że 23-latek nie miał broni.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/cb0fefbf-08c8-4a4e-9274-8bb44bf507a1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 29 Nov 2026 14:14:07 GMT</pubDate>
-            <guid isPermaLink="false">e13f4120-e5ed-47ba-97c5-962d3f9280c3</guid></item></channel>
+            <guid isPermaLink="false">e13f4120-e5ed-47ba-97c5-962d3f9280c3</guid></item><item>
+            <title>Breaking Ruszyła manifestacja przed TK. Jesteśmy na miejscu. Jedno rzuca się w oczy</title>
+            <link>https://www.fakt.pl/polityka/bylismy-przed-trybunalem-konstytucyjnym-ruszyla-manifestacja/lg8g7r7</link>
+            <description>Po modlitwie i odśpiewaniu hymnu Polski do osób zgromadzonych przed Trybunałem Konstytucyjnym przemówił Jarosław Kaczyński. Z relacji reportera &quot;Faktu&quot; wynika, że na pierwszy rzut oka widać, że niedzielna manifestacja zgromadziła więcej osób, niż protesty z ostatnich dni. Na miejscu pojawili się działacze PiS. Wśród uczestników znalazły się też osoby w kamizelkach &quot;Legiony Nawrockiego&quot;.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/aa78bea5-8d5b-4f2d-bcb5-3e69f8cf468e.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sun, 29 Nov 2026 15:51:29 GMT</pubDate>
+            <guid isPermaLink="false">cad112a4-f101-44da-8c74-15f6d64dba6b</guid></item></channel>
             </rss>
