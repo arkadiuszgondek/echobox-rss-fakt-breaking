@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 29 Nov 2026 15:51:29 GMT</lastBuildDate>
+              <lastBuildDate>Sun, 29 Nov 2026 16:50:29 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Trzaskowski nie odpuszcza w sprawie TK. Wiadomo, kiedy decyzja sądu</title>
             <link>https://www.fakt.pl/polityka/jest-ruch-trzaskowskiego-chodzi-o-protest-przed-trybunalem-konstucyjnym/7tgj5s7</link>
@@ -65,10 +65,16 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/cb0fefbf-08c8-4a4e-9274-8bb44bf507a1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 29 Nov 2026 14:14:07 GMT</pubDate>
             <guid isPermaLink="false">e13f4120-e5ed-47ba-97c5-962d3f9280c3</guid></item><item>
-            <title>Breaking Ruszyła manifestacja przed TK. Jesteśmy na miejscu. Jedno rzuca się w oczy</title>
+            <title>Breaking Byliśmy przed Trybunałem Konstytucyjnym. Kulisy manifestacji</title>
             <link>https://www.fakt.pl/polityka/bylismy-przed-trybunalem-konstytucyjnym-ruszyla-manifestacja/lg8g7r7</link>
-            <description>Po modlitwie i odśpiewaniu hymnu Polski do osób zgromadzonych przed Trybunałem Konstytucyjnym przemówił Jarosław Kaczyński. Z relacji reportera &quot;Faktu&quot; wynika, że na pierwszy rzut oka widać, że niedzielna manifestacja zgromadziła więcej osób, niż protesty z ostatnich dni. Na miejscu pojawili się działacze PiS. Wśród uczestników znalazły się też osoby w kamizelkach &quot;Legiony Nawrockiego&quot;.</description>
+            <description>Po modlitwie i odśpiewaniu hymnu Polski do osób zgromadzonych przed Trybunałem Konstytucyjnym przemówił Jarosław Kaczyński. Z relacji reportera &quot;Faktu&quot; wynika, że już na pierwszy rzut oka było widać, iż niedzielna manifestacja zgromadziła więcej osób niż protesty z ostatnich dni. Na miejscu pojawili się działacze PiS. Wśród uczestników znalazły się też osoby w kamizelkach &quot;Legiony Nawrockiego&quot;.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/aa78bea5-8d5b-4f2d-bcb5-3e69f8cf468e.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 29 Nov 2026 15:51:29 GMT</pubDate>
-            <guid isPermaLink="false">cad112a4-f101-44da-8c74-15f6d64dba6b</guid></item></channel>
+            <guid isPermaLink="false">cad112a4-f101-44da-8c74-15f6d64dba6b</guid></item><item>
+            <title>Breaking Zachwyty nad prezesem PiS. Gdy wychodził, usłyszał to zdanie. Mamy nagranie</title>
+            <link>https://www.fakt.pl/polityka/jaroslaw-kaczynski-pozowal-do-zdjec-obok-tk-cudowny-pan-jest/60f3t85</link>
+            <description>Jarosław Kaczyński po wystąpieniu przed Trybunałem Konstytucyjnym trafił na grupę swoich zwolenników. Prosili prezesa PiS o zdjęcia, nie szczędząc mu komplementów. — Cudowny pan jest! — padło nagle z tłumu. Z relacji reportera &quot;Faktu&quot; wynika, że politykowi towarzyszyli jego ochroniarze.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/1b56f2a3-22d2-49b5-b4fa-63da6032c95d.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sun, 29 Nov 2026 16:50:29 GMT</pubDate>
+            <guid isPermaLink="false">a8d373c5-accb-49e2-8745-2e2bd3f06854</guid></item></channel>
             </rss>
