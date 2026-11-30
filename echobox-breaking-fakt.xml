@@ -3,20 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 30 Nov 2026 09:00:46 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 30 Nov 2026 11:00:42 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Pożar wybuchł o świcie. Ucierpieli 45-letni mężczyzna i jego maleńki syn </title>
-            <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/dramatyczny-pozar-w-lutomiu-ucierpieli-45-letni-mezczyzna-i-jego-poltoraroczny-syn/z2zs8y6</link>
-            <description>Dramatyczne informacje spod Chojnic (woj. pomorskie). W pożarze domku letniskowego we wsi Lutom ucierpiały dwie osoby. To ojciec z maleńkim dzieckiem. — W wyniku zdarzenia poszkodowani zostali 45-letni mężczyzna oraz półtoraroczne dziecko. Na dzisiaj zaplanowano oględziny z udziałem technika kryminalistyki oraz biegłego z zakresu pożarnictwa. Ich opinia będzie miała kluczowe znaczenie dla ustalenia przyczyny pożaru — mówi &quot;Faktowi&quot; st. asp. Magdalena Zblewska z chojnickiej policji.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/895b0b1f-fae4-4f57-8c12-374ed2faa941.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 28 Nov 2026 09:51:00 GMT</pubDate>
-            <guid isPermaLink="false">c51f1b50-d5c5-4b45-b05c-3a467717dfd5</guid></item><item>
-            <title>Breaking Trzcianka utonie we łzach. &quot;Trzy serca, trzy istnienia, jeden niewyobrażalny ból…&quot;</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/poznan/trzcianka-utonie-we-lzach-pogrzeb-ofiar-tragicznego-pozaru/2njnzbe</link>
-            <description>59-letnia Małgorzata, 63-letni Wiesław oraz ich 12-letni wnuk Mikołaj spoczną w sobotę, 28 listopada, na cmentarzu w Trzciance (woj. wielkopolskie). Rodzina zginęła w tragicznym pożarze domu przy ul. Kasztanowej. Pokazano wieńce w kształcie serc, które ułożone zostaną na ich grobie. Trudno nie płakać, patrząc na białego pluszowego misia wtulonego w białe kwiaty.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/cff000f2-074c-45e5-bb95-ad97f00fb23d.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 28 Nov 2026 10:21:00 GMT</pubDate>
-            <guid isPermaLink="false">d8235d90-6d83-415d-a09c-c47959edf6a8</guid></item><item>
             <title>Breaking Prezydent z nową inicjatywą. Karol Nawrocki właśnie to ogłosił</title>
             <link>https://www.fakt.pl/polityka/prezydent-karol-nawrocki-z-nowa-inicjatywa-rusza-akademia-prezydencka/f0gnvyn</link>
             <description>Prezydent ogłosił nową inicjatywę. — Polska potrzebuje młodych liderów, którzy będą zmieniać nasz kraj na lepsze, dlatego rozpoczynamy nabór do Akademii Prezydenckiej, bezpłatnego programu edukacyjnego — poinformował Karol Nawrocki.</description>
@@ -76,5 +64,11 @@
             <description>Prokuratura planuje przedstawić zarzuty kilku współpracownikom Karola Nawrockiego — wynika z ustaleń portalu Zero.pl. Chodzi o osoby, które weszły z prezydentem do siedziby Trybunału Konstytucyjnego. Prokuratorowi mieli towarzyszyć wówczas policjanci z Wydziału Kryminalnego KSP.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/b420d59a-0491-4c06-903d-b01e5c25348c.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 30 Nov 2026 09:00:46 GMT</pubDate>
-            <guid isPermaLink="false">b99067ce-d2e1-4d6a-941d-db3aaa42e6f3</guid></item></channel>
+            <guid isPermaLink="false">b99067ce-d2e1-4d6a-941d-db3aaa42e6f3</guid></item><item>
+            <title>Breaking 15-latka zmarła w szpitalu po wypadku drogowym. Lekarz z karetki usłyszał zarzuty</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/warszawa/smierc-15-latki-po-wypadku-w-pionkach-lekarz-z-karetki-z-zarzutami/pfhtjzt</link>
+            <description>W piątek, 27 listopada, Prokuratura Rejonowa w Zwoleniu postawiła zarzuty lekarzowi pogotowia, który jako kierownik zespołu ratownictwa medycznego zajmował się ranną w wypadku 15-letnią Oliwią Wołos. Dziewczynka zmarła po dwóch tygodniach w szpitalu. Od razu pojawiły się wątpliwości co do działań lekarza z karetki.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/aea62b11-3dcf-4fb4-96e6-84c78f8cbaf2.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 11:00:42 GMT</pubDate>
+            <guid isPermaLink="false">173a8be0-50d4-47ac-a61d-cbd2d78b5892</guid></item></channel>
             </rss>
