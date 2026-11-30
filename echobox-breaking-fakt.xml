@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 30 Nov 2026 06:49:26 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 30 Nov 2026 09:00:46 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Święczkowski chciał wejść do TK. Policja reaguje. &quot;Stosowna odpowiedź&quot;</title>
-            <link>https://www.fakt.pl/polityka/bogdan-swieczkowski-chcial-wejsc-do-tk-policja-odpowiada-na-list/0yl5njh</link>
-            <description>Pełnomocnik Bogdana Święczkowskiego skierował do policji pismo, w którym wezwał Komendanta Stołecznego Policji &quot;do niezwłocznego zapewnienia asysty policyjnej i zaprzestania utrudniania dostępu do siedziby Trybunału Konstytucyjnego&quot;. — Stosowna odpowiedź adresatowi tegoż pisma została udzielona — przekazał &quot;Faktowi&quot; kom. Jacek Wiśniewski.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/9e071b40-7117-4a97-b1c2-dc00fa9b7848.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 28 Nov 2026 09:37:33 GMT</pubDate>
-            <guid isPermaLink="false">1ebd12ca-a56d-499c-bee9-33974eff30e9</guid></item><item>
             <title>Breaking Pożar wybuchł o świcie. Ucierpieli 45-letni mężczyzna i jego maleńki syn </title>
             <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/dramatyczny-pozar-w-lutomiu-ucierpieli-45-letni-mezczyzna-i-jego-poltoraroczny-syn/z2zs8y6</link>
             <description>Dramatyczne informacje spod Chojnic (woj. pomorskie). W pożarze domku letniskowego we wsi Lutom ucierpiały dwie osoby. To ojciec z maleńkim dzieckiem. — W wyniku zdarzenia poszkodowani zostali 45-letni mężczyzna oraz półtoraroczne dziecko. Na dzisiaj zaplanowano oględziny z udziałem technika kryminalistyki oraz biegłego z zakresu pożarnictwa. Ich opinia będzie miała kluczowe znaczenie dla ustalenia przyczyny pożaru — mówi &quot;Faktowi&quot; st. asp. Magdalena Zblewska z chojnickiej policji.</description>
@@ -73,8 +67,14 @@
             <guid isPermaLink="false">a37e0bac-e58f-4ab1-ae49-66098f959d44</guid></item><item>
             <title>Breaking Polski ksiądz Przemysław Szewczyk zamordowany w Kamerunie. &quot;Znaleziono skrępowane ciało&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/swiat/tragedia-w-douali-ksiadz-przemyslaw-marek-szewczyk-nie-zyje/j41wz8p</link>
-            <description>Ksiądz dr Przemysław Marek Szewczyk, ceniony teolog, historyk Kościoła i współzałożyciel Stowarzyszenia Dom Wschodni — Domus Orientalis, został zamordowany w Kamerunie. Ciało duchownego odnaleziono 29 listopada w Douali, gdzie przebywał, prowadząc działalność charytatywną. Wcześniej jego rodzina, zaniepokojona brakiem kontaktu, tragicznie zakończone rozpoczęła poszukiwania.</description>
+            <description>Ksiądz dr Przemysław Marek Szewczyk, ceniony teolog, historyk Kościoła i współzałożyciel Stowarzyszenia Dom Wschodni — Domus Orientalis, został zamordowany w Kamerunie. Ciało duchownego odnaleziono 29 listopada w Douali, gdzie przebywał, prowadząc działalność charytatywną. Wcześniej jego rodzina, zaniepokojona brakiem kontaktu, tragicznie zakończone rozpoczęła poszukiwania. O modlitwę za duszę tragicznie zmarłego kapłana poprosiła w poniedziałek rano Łódzka Kuria Metropolitalna.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/8f1c0ce0-19b1-4b30-8ef5-ee8145388ade.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 30 Nov 2026 06:49:26 GMT</pubDate>
-            <guid isPermaLink="false">3b98e42f-e2c8-4e20-b909-f6cb56bb06d9</guid></item></channel>
+            <guid isPermaLink="false">3b98e42f-e2c8-4e20-b909-f6cb56bb06d9</guid></item><item>
+            <title>Breaking Zarzuty dla ludzi Nawrockiego? Media ujawniają plany prokuratury</title>
+            <link>https://www.fakt.pl/polityka/media-w-planach-zarzuty-dla-ludzi-karola-nawrockiego-w-tle-tk/50sl99y</link>
+            <description>Prokuratura planuje przedstawić zarzuty kilku współpracownikom Karola Nawrockiego — wynika z ustaleń portalu Zero.pl. Chodzi o osoby, które weszły z prezydentem do siedziby Trybunału Konstytucyjnego. Prokuratorowi mieli towarzyszyć wówczas policjanci z Wydziału Kryminalnego KSP.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b420d59a-0491-4c06-903d-b01e5c25348c.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 09:00:46 GMT</pubDate>
+            <guid isPermaLink="false">b99067ce-d2e1-4d6a-941d-db3aaa42e6f3</guid></item></channel>
             </rss>
