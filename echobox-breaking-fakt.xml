@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 30 Nov 2026 15:30:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 30 Nov 2026 16:50:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Groza w galerii handlowej w Siedlcach. &quot;Mężczyzna z bronią&quot;. Akcja policji </title>
             <link>https://www.fakt.pl/wydarzenia/siedlce-mezczyzna-z-bronia-w-galerii-policja-zatrzymala-23-latka/cckr036</link>
@@ -65,10 +65,28 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/aea62b11-3dcf-4fb4-96e6-84c78f8cbaf2.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 30 Nov 2026 11:00:42 GMT</pubDate>
             <guid isPermaLink="false">173a8be0-50d4-47ac-a61d-cbd2d78b5892</guid></item><item>
+            <title>Breaking Fatalna wiadomość dla Święczkowskiego? Wiadomo, kto zajmie się jego dyscyplinarką</title>
+            <link>https://www.fakt.pl/polityka/bogdan-swieczkowski-i-bartlomiej-sochanski-kto-zbada-ich-dyscyplinarki/vzn8qsj</link>
+            <description>Bogdan Święczkowski i Bartłomiej Sochański mają kolejne problemy. Po uchyleniu im immunitetów i zawieszeniu w obowiązkach służbowych czekają ich również postępowania dyscyplinarne. Jak ustaliło RMF FM, wiadomo już, którzy sędziowie zajmą się sprawami prezesa i wiceprezesa Trybunału Konstytucyjnego. Obaj w przeszłości krytycznie oceniali działania Święczkowskiego i Sochańskiego.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/ZTI7MDA_/28cd4770-a97c-47a4-bfc6-33e3dc5a9820.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 14:25:00 GMT</pubDate>
+            <guid isPermaLink="false">d0bb8bb6-7f90-4501-8231-8ffe5cd94386</guid></item><item>
             <title>Breaking Prezydent zdecydował w sprawie ustaw aborcyjnych</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-zdecydowal-wiadomo-co-z-ustawami-aborcyjnymi/r88qqh4</link>
             <description>Karol Nawrocki zdecydował w sprawie dwóch ustaw liberalizujących prawo aborcyjne. Prezydent pochylił się nad przepisami dekryminalizującymi pomocnictwo w aborcji oraz przywracającymi możliwość przerwania ciąży ze względu na ciężką wadę płodu.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/3bfa88f9-3b8b-4c1e-9fd6-8d124197ce7f.png" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/90aa200e-c10c-4f52-9530-9ba85c928544.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 30 Nov 2026 15:30:00 GMT</pubDate>
-            <guid isPermaLink="false">adf88f5c-1f54-43c5-9386-394b0902637c</guid></item></channel>
+            <guid isPermaLink="false">adf88f5c-1f54-43c5-9386-394b0902637c</guid></item><item>
+            <title>Breaking Ustawa praworządnościowa. Jest ruch prezydenta Nawrockiego</title>
+            <link>https://www.fakt.pl/polityka/ustawa-praworzadnosciowa-prezydent-karol-nawrocki-zdecydowal/25j6hxb</link>
+            <description>Prezydent Karol Nawrocki podjął decyzję w sprawie tzw. ustawy praworządnościowej. Celem przepisów jest uregulowanie statusu sędziów powołanych po 2017 r. Wcześniej uchwalił je Sejm, a Senat przyjął bez poprawek.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/eb9ac04d-7944-4771-9cd8-dec05e405e06.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 15:35:00 GMT</pubDate>
+            <guid isPermaLink="false">30ee78e3-a0e7-4bf2-b98f-6c3c761a0967</guid></item><item>
+            <title>Breaking Weto Nawrockiego. Czarzasty pokazał tajemniczy dokument. &quot;Użyję artykułu 191&quot;</title>
+            <link>https://www.fakt.pl/polityka/wlodzimierz-czarzasty-reaguje-na-weto-karola-nawrockiego-wniosek-do-tk/2rs30hy</link>
+            <description>Włodzimierz Czarzasty zapowiedział stanowczy ruch po decyzji Karola Nawrockiego. W poniedziałek (30 listopada) prezydent zawetował dwie ustawy dotyczące aborcji. Marszałek Sejmu ostro skrytykował działanie głowy państwa i opublikował zdjęcie dokumentu. &quot;Użyję art. 191 Konstytucji. Pierwszy wniosek gotowy. ” — ogłosił.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/e1efede8-effd-4f35-8207-aa2ab6ff52fd.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 16:50:00 GMT</pubDate>
+            <guid isPermaLink="false">44b6189a-fb59-4ae2-8267-4d185dbdc235</guid></item></channel>
             </rss>
