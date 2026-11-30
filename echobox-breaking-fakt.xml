@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 29 Nov 2026 20:59:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 30 Nov 2026 06:49:26 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Święczkowski chciał wejść do TK. Policja reaguje. &quot;Stosowna odpowiedź&quot;</title>
             <link>https://www.fakt.pl/polityka/bogdan-swieczkowski-chcial-wejsc-do-tk-policja-odpowiada-na-list/0yl5njh</link>
@@ -68,7 +68,13 @@
             <title>Breaking Nawrocki rozmawiał z Trumpem. Cztery ważne tematy na stole. Co ustalili?</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-i-donald-trump-omawiali-wojska-usa-w-polsce-znamy-szczegoly/1f887fx</link>
             <description>Karol Nawrocki odbył rozmowę telefoniczną z Donaldem Trumpem. Wśród najważniejszych tematów znalazły się bezpieczeństwo Polski, obecność amerykańskich żołnierzy w kraju oraz przyszłość współpracy wojskowej. Na agendzie pojawił się również zbliżający się szczyt G20.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/6c6d0855-0f0d-47ea-81b9-159a0ec61afb.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 29 Nov 2026 20:59:00 GMT</pubDate>
-            <guid isPermaLink="false">a37e0bac-e58f-4ab1-ae49-66098f959d44</guid></item></channel>
+            <guid isPermaLink="false">a37e0bac-e58f-4ab1-ae49-66098f959d44</guid></item><item>
+            <title>Breaking Polski ksiądz Przemysław Szewczyk zamordowany w Kamerunie. &quot;Znaleziono skrępowane ciało&quot;</title>
+            <link>https://www.fakt.pl/wydarzenia/swiat/tragedia-w-douali-ksiadz-przemyslaw-marek-szewczyk-nie-zyje/j41wz8p</link>
+            <description>Ksiądz dr Przemysław Marek Szewczyk, ceniony teolog, historyk Kościoła i współzałożyciel Stowarzyszenia Dom Wschodni — Domus Orientalis, został zamordowany w Kamerunie. Ciało duchownego odnaleziono 29 listopada w Douali, gdzie przebywał, prowadząc działalność charytatywną. Wcześniej jego rodzina, zaniepokojona brakiem kontaktu, tragicznie zakończone rozpoczęła poszukiwania.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/8f1c0ce0-19b1-4b30-8ef5-ee8145388ade.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 30 Nov 2026 06:49:26 GMT</pubDate>
+            <guid isPermaLink="false">3b98e42f-e2c8-4e20-b909-f6cb56bb06d9</guid></item></channel>
             </rss>
