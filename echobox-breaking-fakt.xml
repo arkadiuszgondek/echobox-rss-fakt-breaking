@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 01 Dec 2026 14:20:00 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 01 Dec 2026 15:00:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Byliśmy przed Trybunałem Konstytucyjnym. Kulisy manifestacji</title>
-            <link>https://www.fakt.pl/polityka/bylismy-przed-trybunalem-konstytucyjnym-ruszyla-manifestacja/lg8g7r7</link>
-            <description>Po modlitwie i odśpiewaniu hymnu Polski do osób zgromadzonych przed Trybunałem Konstytucyjnym przemówił Jarosław Kaczyński. Z relacji reportera &quot;Faktu&quot; wynika, że już na pierwszy rzut oka było widać, iż niedzielna manifestacja zgromadziła więcej osób niż protesty z ostatnich dni. Na miejscu pojawili się działacze PiS. Wśród uczestników znalazły się też osoby w kamizelkach &quot;Legiony Nawrockiego&quot;.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/aa78bea5-8d5b-4f2d-bcb5-3e69f8cf468e.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 29 Nov 2026 15:51:29 GMT</pubDate>
-            <guid isPermaLink="false">cad112a4-f101-44da-8c74-15f6d64dba6b</guid></item><item>
             <title>Breaking Zachwyty nad prezesem PiS. Gdy wychodził, usłyszał to zdanie. Mamy nagranie</title>
             <link>https://www.fakt.pl/polityka/jaroslaw-kaczynski-pozowal-do-zdjec-obok-tk-cudowny-pan-jest/60f3t85</link>
             <description>Jarosław Kaczyński po wystąpieniu przed Trybunałem Konstytucyjnym trafił na grupę swoich zwolenników. Prosili prezesa PiS o zdjęcia, nie szczędząc mu komplementów. — Cudowny pan jest! — padło nagle z tłumu. Z relacji reportera &quot;Faktu&quot; wynika, że politykowi towarzyszyli jego ochroniarze.</description>
@@ -116,7 +110,13 @@
             <title>Breaking Przełom w sprawie Kuczmierowskiego. Jest decyzja sądu w Londynie</title>
             <link>https://www.fakt.pl/polityka/michal-kuczmierowski-sad-w-londynie-zgodzil-sie-na-ekstradycje-do-polski/yv0cm1x</link>
             <description>Przełom w sprawie Michała Kuczmierowskiego, byłego szefa Rządowej Agencji Rezerw Strategicznych (RARS). We wtorek (1 grudnia) brytyjski sąd podjął decyzję dotyczącą jego ekstradycji do Polski. Kuczmierowski jest podejrzany o poważne przestępstwa związane z działalnością agencji, którą kierował za rządów Mateusza Morawieckiego.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/3d326194-b7b9-44e5-892e-990a3453914a.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 01 Dec 2026 14:20:00 GMT</pubDate>
-            <guid isPermaLink="false">c37a09ab-9009-4515-b611-71174e895f41</guid></item></channel>
+            <guid isPermaLink="false">c37a09ab-9009-4515-b611-71174e895f41</guid></item><item>
+            <title>Breaking Decyzja w sprawie Kuczmierowskiego ma szczególne znaczenie. Prawnik ocenił postanowienie sądu</title>
+            <link>https://www.fakt.pl/polityka/michal-kuczmierowski-mecenas-ocenil-decyzje-sadu-w-londynie/d492eng</link>
+            <description>Brytyjski sąd zgodził się na ekstradycję Michała Kuczmierowskiego, byłego prezesa Rządowej Agencji Rezerw Strategicznych (RARS). Decyzja może mieć znaczenie wykraczające poza samo śledztwo. W rozmowie z &quot;Faktem&quot; mec. Tymoteusz Paprocki zwrócił uwagę, że londyński sąd szczegółowo analizował stan polskiego wymiaru sprawiedliwości. — Sąd brytyjski ocenił, że czeka na niego sprawiedliwy proces — podkreślił prawnik.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/0be69cce-f806-4bd3-bb9c-5368d5490b59.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+            <guid isPermaLink="false">2d53b821-ba9d-408a-9186-ccbd123aa026</guid></item></channel>
             </rss>
