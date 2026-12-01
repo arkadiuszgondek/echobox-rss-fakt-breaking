@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 01 Dec 2026 10:36:01 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 01 Dec 2026 10:51:35 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Ludzie myśleli, że 23-latek miał broń w galerii. Został zatrzymany. &quot;Przebywa tu legalnie&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/interwencja-w-galerii-w-siedlcach-prokuratura-wstepnie-wyklucza-bron/mr4kzmp</link>
@@ -92,7 +92,13 @@
             <title>Breaking Gen. Kukuła ujawnił &quot;teorię zwycięstwa&quot;. Trzy kluczowe założenia</title>
             <link>https://www.fakt.pl/polityka/gen-wieslaw-kukula-przedstawil-teorie-zwyciestwa-chodzi-o-rosje/6tjebv0</link>
             <description>Gen. Wiesław Kukuła przedstawił &quot;teorię zwycięstwa&quot;. — Musimy stale utrzymywać najwyższą gotowość bojową naszych sił — podkreślił szef Sztabu Generalnego Wojska Polskiego.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <enclosure url="http://ocdn.eu/images/pulscms/ZWE7MDA_/0e4f057f-8a45-4653-acf5-9bd1079898b1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 01 Dec 2026 10:36:01 GMT</pubDate>
-            <guid isPermaLink="false">7959eb6d-d772-422e-b774-b20b82a69da1</guid></item></channel>
+            <guid isPermaLink="false">7959eb6d-d772-422e-b774-b20b82a69da1</guid></item><item>
+            <title>Breaking Dostali się do telefonu zamachowca z Krakowa. Rozmawialiśmy z prokuratorem</title>
+            <link>https://www.fakt.pl/wydarzenia/strzelanina-w-krakowie-sledczy-uzyskali-dostep-do-telefonu-michala-oksinskiego/ve86fxp</link>
+            <description>Ważny krok w śledztwie dotyczącym strzelaniny w Krakowie. Śledczym udało się uzyskać częściowy dostęp do telefonu zamachowca. — Już wiemy mniej więcej, co tam jest — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak. Zabezpieczone dane mogą pomóc odpowiedzieć na dwa istotne pytania: co inspirowało sprawcę i czy ktoś nakłaniał go do popełnienia zbrodni.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/10a11073-8f9a-4027-94f0-533c20ea5714.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 01 Dec 2026 10:51:35 GMT</pubDate>
+            <guid isPermaLink="false">0bb9a296-4cd8-48c9-8b69-489ef5d5b2dd</guid></item></channel>
             </rss>
