@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 30 Nov 2026 21:38:00 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 01 Dec 2026 10:36:01 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Ludzie myśleli, że 23-latek miał broń w galerii. Został zatrzymany. &quot;Przebywa tu legalnie&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/interwencja-w-galerii-w-siedlcach-prokuratura-wstepnie-wyklucza-bron/mr4kzmp</link>
@@ -88,5 +88,11 @@
             <description>— Otrzymałam telefon z przedszkola z informacją, że Mieciu uległ wypadkowi, że został lekko potrącony przez karetkę — mówi matka 3-latka z Jedlicza w &quot;Uwadze!&quot; TVN-u. Prawda okazała się tragiczna. Jej synek zmarł po pokazie ratowniczym na placu zabaw, a rodzice mówią wprost o &quot;chorym pomyśle&quot; organizatorów.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/193a459c-9a67-4551-b09e-9ccecbe4cc24.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 30 Nov 2026 21:38:00 GMT</pubDate>
-            <guid isPermaLink="false">803b8257-3c80-426d-8147-49f35c272f1d</guid></item></channel>
+            <guid isPermaLink="false">803b8257-3c80-426d-8147-49f35c272f1d</guid></item><item>
+            <title>Breaking Gen. Kukuła ujawnił &quot;teorię zwycięstwa&quot;. Trzy kluczowe założenia</title>
+            <link>https://www.fakt.pl/polityka/gen-wieslaw-kukula-przedstawil-teorie-zwyciestwa-chodzi-o-rosje/6tjebv0</link>
+            <description>Gen. Wiesław Kukuła przedstawił &quot;teorię zwycięstwa&quot;. — Musimy stale utrzymywać najwyższą gotowość bojową naszych sił — podkreślił szef Sztabu Generalnego Wojska Polskiego.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 01 Dec 2026 10:36:01 GMT</pubDate>
+            <guid isPermaLink="false">7959eb6d-d772-422e-b774-b20b82a69da1</guid></item></channel>
             </rss>
