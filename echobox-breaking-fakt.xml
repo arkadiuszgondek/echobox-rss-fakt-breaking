@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 01 Dec 2026 16:44:00 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 01 Dec 2026 18:40:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Zachwyty nad prezesem PiS. Gdy wychodził, usłyszał to zdanie. Mamy nagranie</title>
-            <link>https://www.fakt.pl/polityka/jaroslaw-kaczynski-pozowal-do-zdjec-obok-tk-cudowny-pan-jest/60f3t85</link>
-            <description>Jarosław Kaczyński po wystąpieniu przed Trybunałem Konstytucyjnym trafił na grupę swoich zwolenników. Prosili prezesa PiS o zdjęcia, nie szczędząc mu komplementów. — Cudowny pan jest! — padło nagle z tłumu. Z relacji reportera &quot;Faktu&quot; wynika, że politykowi towarzyszyli jego ochroniarze.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/1b56f2a3-22d2-49b5-b4fa-63da6032c95d.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 29 Nov 2026 16:50:29 GMT</pubDate>
-            <guid isPermaLink="false">a8d373c5-accb-49e2-8745-2e2bd3f06854</guid></item><item>
             <title>Breaking Nawrocki rozmawiał z Trumpem. Cztery ważne tematy na stole. Co ustalili?</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-i-donald-trump-omawiali-wojska-usa-w-polsce-znamy-szczegoly/1f887fx</link>
             <description>Karol Nawrocki odbył rozmowę telefoniczną z Donaldem Trumpem. Wśród najważniejszych tematów znalazły się bezpieczeństwo Polski, obecność amerykańskich żołnierzy w kraju oraz przyszłość współpracy wojskowej. Na agendzie pojawił się również zbliżający się szczyt G20.</description>
@@ -122,7 +116,13 @@
             <title>Breaking Niebezpieczny incydent nad Bałtykiem. Akcja polskich myśliwców. Szef MON podał szczegóły</title>
             <link>https://www.fakt.pl/polityka/rosyjski-il-20-przechwycony-nad-baltykiem-komunikat-szefa-mon/cb36058</link>
             <description>Kolejny niebezpieczny incydent nad Bałtykiem. We wtorek (1 grudnia) polskie myśliwce przechwyciły rosyjski samolot rozpoznawczy, który pojawił się kilkadziesiąt kilometrów od polskiego wybrzeża. Maszyna wykonywała lot bez wymaganych informacji umożliwiających jej identyfikację. O szczegółach poinformował szef MON Władysław Kosiniak-Kamysz. &quot;Rosja znowu sprawdza polskie i sojusznicze systemy obrony powietrznej&quot; — napisał.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/15fd6c7a-b870-4183-bb00-fbc91961265f.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 01 Dec 2026 16:44:00 GMT</pubDate>
-            <guid isPermaLink="false">70a47fcc-4f21-4b51-98bb-02370b813d0c</guid></item></channel>
+            <guid isPermaLink="false">70a47fcc-4f21-4b51-98bb-02370b813d0c</guid></item><item>
+            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafiło do szpitala&quot;</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/lodz/dramat-na-basenie-w-skierniewicach-ewakuowano-52-osoby-piec-trafilo-do-szpitala/mfme99s</link>
+            <description>Niepokojące informacje ze Skierniewic (woj. łódzkie). Z miejskiej pływalni trzeba było ewakuować kilkadziesiąt osób, pięć z nich trafiło do szpitala. Najprawdopodobniej doszło do wycieku znacznej ilości chloru. — Trwają działania służb mające na celu ustalenie przyczyn i okoliczności zdarzenia oraz zapewnienie bezpieczeństwa wszystkim osobom, które przebywały w obiekcie — przekazała &quot;Faktowi&quot; mł. asp. Aneta Placek z policji w Skierniewicach.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/29bd5495-6722-4eef-866d-3dace4e1324a.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 01 Dec 2026 18:40:00 GMT</pubDate>
+            <guid isPermaLink="false">2a895c46-6cf2-4436-860c-0c529c2ba412</guid></item></channel>
             </rss>
