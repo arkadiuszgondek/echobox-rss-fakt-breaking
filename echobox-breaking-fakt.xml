@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Wed, 02 Dec 2026 11:30:13 GMT</lastBuildDate>
+              <lastBuildDate>Wed, 02 Dec 2026 13:00:13 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Fatalna wiadomość dla Święczkowskiego? Wiadomo, kto zajmie się jego dyscyplinarką</title>
             <link>https://www.fakt.pl/polityka/bogdan-swieczkowski-i-bartlomiej-sochanski-kto-zbada-ich-dyscyplinarki/vzn8qsj</link>
@@ -91,8 +91,8 @@
             <guid isPermaLink="false">2a895c46-6cf2-4436-860c-0c529c2ba412</guid></item><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
-            <description>W Instytucie Przemysłu Organicznego — Sieć Badawcza Łukasiewicz w Warszawie, na parterze budynku, doszło do eksplozji. W rozmowie z Fakt.pl biuro prasowe warszawskiej straży pożarnej ujawniło, że poszkodowanych zostało pięć osób.</description>
+            <description>W Instytucie Przemysłu Organicznego — Sieć Badawcza Łukasiewicz w Warszawie, na parterze budynku, doszło do eksplozji. W rozmowie z Fakt.pl biuro prasowe warszawskiej straży pożarnej przekazuje, że poszkodowanych zostało pięć osób. Prezes sieci poinformował na briefingu, że ich życiu nic nie zagraża.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/64e78bf3-b282-444d-95a3-c48ba0e04e30.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Wed, 02 Dec 2026 11:30:13 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 13:00:13 GMT</pubDate>
             <guid isPermaLink="false">97055cbc-a5e0-4a09-b5b5-ef3a659bd6cc</guid></item></channel>
             </rss>
