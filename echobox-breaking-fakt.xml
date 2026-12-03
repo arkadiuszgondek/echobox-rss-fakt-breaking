@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 03 Dec 2026 09:45:34 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 03 Dec 2026 10:01:27 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Dostali się do telefonu zamachowca z Krakowa. Rozmawialiśmy z prokuratorem</title>
-            <link>https://www.fakt.pl/wydarzenia/strzelanina-w-krakowie-sledczy-uzyskali-dostep-do-telefonu-michala-oksinskiego/ve86fxp</link>
-            <description>Ważny krok w śledztwie dotyczącym strzelaniny w Krakowie. Śledczym udało się uzyskać częściowy dostęp do telefonu zamachowca. — Już wiemy mniej więcej, co tam jest — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak. Zabezpieczone dane mogą pomóc odpowiedzieć na dwa istotne pytania: co inspirowało sprawcę i czy ktoś nakłaniał go do popełnienia zbrodni.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/10a11073-8f9a-4027-94f0-533c20ea5714.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 01 Dec 2026 10:51:35 GMT</pubDate>
-            <guid isPermaLink="false">0bb9a296-4cd8-48c9-8b69-489ef5d5b2dd</guid></item><item>
             <title>Breaking Zabił 4-letnią córkę w Ustce. Prokuratura ujawnia, czy były funkcjonariusz SOP był poczytalny</title>
             <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/ustka-byly-agent-sop-zaatakowal-rodzine-zabil-corke-mamy-opinie-psychiatryczna/c6y08p5</link>
             <description>Prokuratura Okręgowa w Słupsku przekazała &quot;Faktowi&quot; opinię biegłych psychiatrów w sprawie Piotra K. Dokumentacja medyczna całkowicie zmienia dalszy bieg postępowania wobec byłego funkcjonariusza SOP, który w styczniu 2026 r. zaatakował nożem swoją rodzinę w Ustce, zabijając 4-letnią córeczkę. Wnioski specjalistów są kategoryczne: w chwili popełniania zarzucanych mu czynów były funkcjonariusz Służby Ochrony Państwa był niepoczytalny z powodu choroby psychicznej.</description>
@@ -75,6 +69,12 @@
             <link>https://www.fakt.pl/wydarzenia/polska/gololedz-na-drogach-i-chodnikach-w-calym-kraju-mnostwo-wypadkow/g8trl0x</link>
             <description>Marznący deszcz utrudnił w czwartek rano ruch w wielu częściach Polski. Na drogach i chodnikach miejscami utworzyła się istna &quot;szklanka&quot;. Jest bardzo ślisko. Z całego kraju napływają informacje o wypadkach. O ostrożność zaapelował w nagraniu na Facebooku premier Donald Tusk.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/006f5aa1-8d4d-4839-8579-494100ec375e.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Thu, 03 Dec 2026 09:45:34 GMT</pubDate>
-            <guid isPermaLink="false">54141af8-7e6a-4bf9-88f9-6b5c1024c5c8</guid></item></channel>
+            <pubDate>Thu, 03 Dec 2026 09:50:34 GMT</pubDate>
+            <guid isPermaLink="false">54141af8-7e6a-4bf9-88f9-6b5c1024c5c8</guid></item><item>
+            <title>Breaking Rozmowy u prezydenta Nawrockiego zakończone fiaskiem. Nie ma zgody</title>
+            <link>https://www.fakt.pl/polityka/krol-nawrocki-zaprosil-politykow-do-palacu-porozumienia-nie-ma/6lw76pq</link>
+            <description>W Pałacu Prezydenckim odbyły się spotkania poświęcone przyszłości Trybunału Konstytucyjnego. Ich celem było wypracowanie wspólnego stanowiska w sprawie zmian w TK. Rozmowy nie przyniosły jednak oczekiwanego rezultatu. Jak przekazali &quot;Faktowi&quot; ich uczestnicy, Jarosław Sachajko (Demokracja Bezpośrednia) i Krzysztof Szczucki (Rozwój Plus), ostatecznie nie udało się uzgodnić jednego stanowiska.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/YTE7MDA_/fe9ad1ac-46dc-496f-9701-57bd174fa84d.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 03 Dec 2026 10:01:27 GMT</pubDate>
+            <guid isPermaLink="false">c3dc4256-b715-45ad-afb5-ea3e1c1428c0</guid></item></channel>
             </rss>
