@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 03 Dec 2026 08:18:34 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 03 Dec 2026 08:56:35 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Gen. Kukuła ujawnił &quot;teorię zwycięstwa&quot;. Trzy kluczowe założenia</title>
             <link>https://www.fakt.pl/polityka/gen-wieslaw-kukula-przedstawil-teorie-zwyciestwa-chodzi-o-rosje/6tjebv0</link>
@@ -53,7 +53,7 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/15fd6c7a-b870-4183-bb00-fbc91961265f.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 01 Dec 2026 16:44:00 GMT</pubDate>
             <guid isPermaLink="false">70a47fcc-4f21-4b51-98bb-02370b813d0c</guid></item><item>
-            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafiło do szpitala&quot;</title>
+            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafi��o do szpitala&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/lodz/dramat-na-basenie-w-skierniewicach-ewakuowano-52-osoby-piec-trafilo-do-szpitala/mfme99s</link>
             <description>Niepokojące informacje ze Skierniewic (woj. łódzkie). Z miejskiej pływalni trzeba było ewakuować kilkadziesiąt osób, pięć z nich trafiło do szpitala. To czworo nastolatków i mężczyzna w wieku 60 lat. Najprawdopodobniej doszło do wycieku znacznej ilości chloru. — Trwają działania służb mające na celu ustalenie przyczyn i okoliczności zdarzenia oraz zapewnienie bezpieczeństwa wszystkim osobom, które przebywały w obiekcie — przekazała &quot;Faktowi&quot; mł. asp. Aneta Placek z policji w Skierniewicach.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/29bd5495-6722-4eef-866d-3dace4e1324a.jpeg" length="0" type="image/jpeg"/>
@@ -70,5 +70,11 @@
             <description>Wszyscy optymistycznie patrzą na kwestię powstania stałej bazy USA w Polsce i po prostu czekają na decyzję Donalda Trumpa — poinformowała Magdalena Sobkowiak-Czarnecka po wizycie w Waszyngtonie. Z ustaleń Bloomberga wynika, że inwestycja może okazać się dużo droższa niż zakładano. — Pieniądze na to absolutnie się znajdą — zapewniła wiceszefowa MON.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/5f5f00fb-cf9b-4be9-b37b-fad296fb76b2.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 03 Dec 2026 08:18:34 GMT</pubDate>
-            <guid isPermaLink="false">e4c09560-4568-48a0-b44d-d903476a4cc1</guid></item></channel>
+            <guid isPermaLink="false">e4c09560-4568-48a0-b44d-d903476a4cc1</guid></item><item>
+            <title>Breaking Tragedia w Drawsku Pomorskim. Ogień zabrał życie mężczyzny, dzieci w szpitalu</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/nocny-pozar-w-drawsku-pomorskim-strazacy-ewakuowali-kobiete-i-dzieci/09cvzlj</link>
+            <description>Noc ze środy na czwartek w Drawsku Pomorskim (woj. zachodniopomorskie) na długo pozostanie w pamięci mieszkańców Placu Gdańskiego. Tuż po godz. 3.30 ogień objął poddasze trzykondygnacyjnej kamienicy. Skutki są dramatyczne — nie żyje ponad 50-letni mężczyzna, a trzy osoby, w tym kobieta i dwoje dzieci, trafiły do szpitala.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/15b76b06-352a-4e89-97c3-52b5e5185a61.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 03 Dec 2026 08:56:35 GMT</pubDate>
+            <guid isPermaLink="false">b62b2207-bea4-468d-bd1b-07ecb3b13dd1</guid></item></channel>
             </rss>
