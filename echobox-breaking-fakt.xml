@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 03 Dec 2026 16:27:02 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 03 Dec 2026 18:06:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Niebezpieczny incydent nad Bałtykiem. Akcja polskich myśliwców. Szef MON podał szczegóły</title>
-            <link>https://www.fakt.pl/polityka/rosyjski-il-20-przechwycony-nad-baltykiem-komunikat-szefa-mon/cb36058</link>
-            <description>Kolejny niebezpieczny incydent nad Bałtykiem. We wtorek (1 grudnia) polskie myśliwce przechwyciły rosyjski samolot rozpoznawczy, który pojawił się kilkadziesiąt kilometrów od polskiego wybrzeża. Maszyna wykonywała lot bez wymaganych informacji umożliwiających jej identyfikację. O szczegółach poinformował szef MON Władysław Kosiniak-Kamysz. &quot;Rosja znowu sprawdza polskie i sojusznicze systemy obrony powietrznej&quot; — napisał.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/15fd6c7a-b870-4183-bb00-fbc91961265f.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 01 Dec 2026 16:44:00 GMT</pubDate>
-            <guid isPermaLink="false">70a47fcc-4f21-4b51-98bb-02370b813d0c</guid></item><item>
             <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafiło do szpitala&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/lodz/dramat-na-basenie-w-skierniewicach-ewakuowano-52-osoby-piec-trafilo-do-szpitala/mfme99s</link>
             <description>Niepokojące informacje ze Skierniewic (woj. łódzkie). Z miejskiej pływalni trzeba było ewakuować kilkadziesiąt osób, pięć z nich trafiło do szpitala. To czworo nastolatków i mężczyzna w wieku 60 lat. Najprawdopodobniej doszło do wycieku znacznej ilości chloru. — Trwają działania służb mające na celu ustalenie przyczyn i okoliczności zdarzenia oraz zapewnienie bezpieczeństwa wszystkim osobom, które przebywały w obiekcie — przekazała &quot;Faktowi&quot; mł. asp. Aneta Placek z policji w Skierniewicach.</description>
@@ -64,5 +58,11 @@
             <description>Najpierw udało się odzyskać część danych z telefonu zamachowca z Krakowa. Teraz &quot;Fakt&quot; dowiaduje się o kolejnych ustaleniach śledczych. Istotne informacje znaleziono również w komórce ojca 24-latka. Prokuratura potwierdza, że będą one pomocne w toku śledztwa.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/e56a2475-7a17-4b22-b119-0a9e5e8abc06.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 03 Dec 2026 16:27:02 GMT</pubDate>
-            <guid isPermaLink="false">8b1fc4f0-13a3-405d-bf23-bf51b2d63f30</guid></item></channel>
+            <guid isPermaLink="false">8b1fc4f0-13a3-405d-bf23-bf51b2d63f30</guid></item><item>
+            <title>Breaking &quot;Szklanka&quot; na drogach i chodnikach nie odpuści. IMGW przedłuża alerty. Tu będzie najgorzej</title>
+            <link>https://www.fakt.pl/wydarzenia/pogoda/imgw-wydaje-nowe-alerty-gololedz-i-sliska-nawierzchnia-w-wielu-regionach/j48r582</link>
+            <description>Gołoledź nie odpuszcza, a sytuacja pogodowa w wielu częściach Polski pozostaje niebezpieczna. IMGW przedłużył ostrzeżenia przed marznącymi opadami, a dodatkowo wydał alerty dotyczące gęstej mgły. Najbliższe godziny przyniosą spadek temperatury, który może zamienić drogi i chodniki w lodowisko. Wiadomo, gdzie zagrożenie będzie największe.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/f9c41721-b8eb-4b10-9096-7b192c52c510.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 03 Dec 2026 18:06:00 GMT</pubDate>
+            <guid isPermaLink="false">13e5b0c7-4d64-4a5f-8422-7cf33f3afabc</guid></item></channel>
             </rss>
