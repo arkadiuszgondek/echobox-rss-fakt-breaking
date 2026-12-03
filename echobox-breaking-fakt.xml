@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 03 Dec 2026 08:56:35 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 03 Dec 2026 09:45:34 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Gen. Kukuła ujawnił &quot;teorię zwycięstwa&quot;. Trzy kluczowe założenia</title>
-            <link>https://www.fakt.pl/polityka/gen-wieslaw-kukula-przedstawil-teorie-zwyciestwa-chodzi-o-rosje/6tjebv0</link>
-            <description>Gen. Wiesław Kukuła przedstawił &quot;teorię zwycięstwa&quot;. — Musimy stale utrzymywać najwyższą gotowość bojową naszych sił — podkreślił szef Sztabu Generalnego Wojska Polskiego.</description>
-            <enclosure url="http://ocdn.eu/images/pulscms/ZWE7MDA_/0e4f057f-8a45-4653-acf5-9bd1079898b1.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 01 Dec 2026 10:36:01 GMT</pubDate>
-            <guid isPermaLink="false">7959eb6d-d772-422e-b774-b20b82a69da1</guid></item><item>
             <title>Breaking Dostali się do telefonu zamachowca z Krakowa. Rozmawialiśmy z prokuratorem</title>
             <link>https://www.fakt.pl/wydarzenia/strzelanina-w-krakowie-sledczy-uzyskali-dostep-do-telefonu-michala-oksinskiego/ve86fxp</link>
             <description>Ważny krok w śledztwie dotyczącym strzelaniny w Krakowie. Śledczym udało się uzyskać częściowy dostęp do telefonu zamachowca. — Już wiemy mniej więcej, co tam jest — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak. Zabezpieczone dane mogą pomóc odpowiedzieć na dwa istotne pytania: co inspirowało sprawcę i czy ktoś nakłaniał go do popełnienia zbrodni.</description>
@@ -53,7 +47,7 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/15fd6c7a-b870-4183-bb00-fbc91961265f.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 01 Dec 2026 16:44:00 GMT</pubDate>
             <guid isPermaLink="false">70a47fcc-4f21-4b51-98bb-02370b813d0c</guid></item><item>
-            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafi��o do szpitala&quot;</title>
+            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafiło do szpitala&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/lodz/dramat-na-basenie-w-skierniewicach-ewakuowano-52-osoby-piec-trafilo-do-szpitala/mfme99s</link>
             <description>Niepokojące informacje ze Skierniewic (woj. łódzkie). Z miejskiej pływalni trzeba było ewakuować kilkadziesiąt osób, pięć z nich trafiło do szpitala. To czworo nastolatków i mężczyzna w wieku 60 lat. Najprawdopodobniej doszło do wycieku znacznej ilości chloru. — Trwają działania służb mające na celu ustalenie przyczyn i okoliczności zdarzenia oraz zapewnienie bezpieczeństwa wszystkim osobom, które przebywały w obiekcie — przekazała &quot;Faktowi&quot; mł. asp. Aneta Placek z policji w Skierniewicach.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/29bd5495-6722-4eef-866d-3dace4e1324a.jpeg" length="0" type="image/jpeg"/>
@@ -76,5 +70,11 @@
             <description>Noc ze środy na czwartek w Drawsku Pomorskim (woj. zachodniopomorskie) na długo pozostanie w pamięci mieszkańców Placu Gdańskiego. Tuż po godz. 3.30 ogień objął poddasze trzykondygnacyjnej kamienicy. Skutki są dramatyczne — nie żyje ponad 50-letni mężczyzna, a trzy osoby, w tym kobieta i dwoje dzieci, trafiły do szpitala.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/15b76b06-352a-4e89-97c3-52b5e5185a61.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 03 Dec 2026 08:56:35 GMT</pubDate>
-            <guid isPermaLink="false">b62b2207-bea4-468d-bd1b-07ecb3b13dd1</guid></item></channel>
+            <guid isPermaLink="false">b62b2207-bea4-468d-bd1b-07ecb3b13dd1</guid></item><item>
+            <title>Breaking Katastrofalna &quot;szklanka&quot; na polskich drogach i chodnikach. Alarmujące doniesienia o gołoledzi</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/gololedz-na-drogach-i-chodnikach-w-calym-kraju-mnostwo-wypadkow/g8trl0x</link>
+            <description>Marznący deszcz utrudnił w czwartek rano ruch w wielu częściach Polski. Na drogach i chodnikach miejscami utworzyła się istna &quot;szklanka&quot;. Jest bardzo ślisko. Z całego kraju napływają informacje o wypadkach. O ostrożność zaapelował w nagraniu na Facebooku premier Donald Tusk.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/006f5aa1-8d4d-4839-8579-494100ec375e.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 03 Dec 2026 09:45:34 GMT</pubDate>
+            <guid isPermaLink="false">54141af8-7e6a-4bf9-88f9-6b5c1024c5c8</guid></item></channel>
             </rss>
