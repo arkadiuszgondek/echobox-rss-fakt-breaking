@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 16:38:11 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 19:00:49 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
             <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
@@ -104,7 +104,7 @@
             <title>Breaking Tragedia na torach na Mazowszu. Osobówka zderzyła się z pociągiem pasażerskim</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/powazny-wypadek-pociagu-relacji-olsztyn-krakow-trwa-akcja-ratunkowa/rh02jj8</link>
             <description>W Węszelówce na Mazowszu w czwartek po południu 4 grudnia doszło do poważnego wypadku na przejeździe kolejowym. Pociąg pasażerski relacji Olsztyn Główny — Kraków Główny zderzył się z samochodem osobowym. Jak dowiedział się &quot;Fakt&quot; poszkodowany kierowca nie przeżył zdarzenia.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/2949bf74-91dc-4fad-90dc-318819bdb7bd.jpeg" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/daa02cef-59aa-4f51-9e11-e0949abbd5e9.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 15:46:40 GMT</pubDate>
             <guid isPermaLink="false">e61852a7-c8f5-407d-8e28-de09ef8302ac</guid></item><item>
             <title>Breaking Dziewczynka wybiegła na klatkę. Wyrwała się śmierci. Przejmujące szczegóły tragedii w Wodzisławiu Śląskim</title>
@@ -112,5 +112,11 @@
             <description>W mieszkaniu w centrum Wodzisławia Śląskiego wciąż pracują śledczy. To stamtąd uciekła 11-latka. Ranna dziewczyna w środku nocy wybiegła na klatkę schodową i szukała pomocy. Dziecko zauważył mężczyzna, który wychodził do pracy. Wezwał służby. – Mieszkanie było zamknięte. Żadne próby kontaktu nie dawały rezultatu. Musieliśmy wejść siłowo. W lokalu ujawniono dwa ciała – 27-latki i 4-latka – mówi &quot;Faktowi&quot; st. asp. Piotr Kaniuka z wodzisławskiej policji.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/53609427-2574-4dc0-a37e-fe23b7c69de9.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 16:38:11 GMT</pubDate>
-            <guid isPermaLink="false">81726922-6ca6-472a-bc29-12035dcbf322</guid></item></channel>
+            <guid isPermaLink="false">81726922-6ca6-472a-bc29-12035dcbf322</guid></item><item>
+            <title>Breaking Nikt nie otworzył drzwi rannej 11-latce. Kilka godzin czekała na pomoc. Śledczy o zbrodni w Wodzisławiu Śląskim</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/slask/dwa-ciala-w-wodzislawiu-slaskim-ranna-11-latka-uciekla-w-nocy-przed-matka/mf7j5tp</link>
+            <description>W środku nocy 11-latka wydostała się z mieszkania przy ul. Tysiąclecia. Wybiegła przed blok i dzwoniła domofonem do mieszkańców. Nikt jej nie otworzył. Dziewczynka wróciła do środka budynku, była zakrwawiona. – Dziecko przebywało kilka godzin na klatce schodowej. Jej stan zdrowia był stabilny, ale pojawiły się komplikacje – mówi &quot;Faktowi&quot; prok. Rafał Figura z wodzisławskiej prokuratury. W mieszkaniu w Wodzisławiu Śląskim, z którego uciekła 11-latka, służby znalazły ciała jej matki i młodszego brata.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/a1f08ea0-13d2-4d9c-9341-4bdb7c6b7f46.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 19:00:49 GMT</pubDate>
+            <guid isPermaLink="false">4627863d-184d-4543-afa0-979b65466c7a</guid></item></channel>
             </rss>
