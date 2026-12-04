@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 13:16:22 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 14:08:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
             <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
@@ -91,8 +91,14 @@
             <guid isPermaLink="false">c905d2eb-52d5-41a4-b93e-4934ac13d504</guid></item><item>
             <title>Breaking Prokurator spowodował kolizję w Jędrzejowie. Był pod wpływem alkoholu</title>
             <link>https://www.fakt.pl/polityka/swietokrzyskie-nietrzezwy-prokurator-spowodowal-kolizje-w-jedrzejowie/mxpp9k1</link>
-            <description>Nietrzeźwy prokurator spowodował kolizję drogową w Jędrzejowie — poinformowała Prokuratura Okręgowa w Kielcach. Śledztwo w sprawie kierowania pod wpływem alkoholu trafi do Wydziału Spraw Wewnętrznych Prokuratury Krajowej. Mężczyźnie zatrzymano prawo jazdy.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <description>Nietrzeźwy prokurator spowodował kolizję drogową w Jędrzejowie — poinformowała Prokuratura Okręgowa w Kielcach. Śledztwo w sprawie kierowania pod wpływem alkoholu trafi do Wydziału Spraw Wewnętrznych Prokuratury Krajowej.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/YjE7MDA_/7bb1be71-c29b-4bfb-a689-b8b6b2c34f56.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 13:16:22 GMT</pubDate>
-            <guid isPermaLink="false">8b838c80-9a23-4b83-b357-5d240fe56133</guid></item></channel>
+            <guid isPermaLink="false">8b838c80-9a23-4b83-b357-5d240fe56133</guid></item><item>
+            <title>Breaking Horror w Wodzisławiu Śląskim. Zakrwawiona dziewczynka wybiegła na klatkę</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/slask/wodzislaw-slaski-tragedia-w-bloku-nie-zyje-matka-i-4-letni-chlopiec/nsg3cfd</link>
+            <description>Wstrząsające odkrycie w jednym z budynków mieszkalnych w Wodzisławiu Śląskim. Nie żyje 4-letni chłopiec i jego matka. Wcześniej mieszkańców zaniepokoiły krzyki dobiegające z klatki schodowej. Gdy wyszli sprawdzić, co się dzieje, zobaczyli zakrwawioną 11-letnią dziewczynkę. Na miejscu pracują policjanci i prokuratorzy.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/8d25ac42-c20a-45c5-9328-7a2ea87e245a.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 14:08:00 GMT</pubDate>
+            <guid isPermaLink="false">11e1424a-e58b-4ec0-a1e7-d359a871b173</guid></item></channel>
             </rss>
