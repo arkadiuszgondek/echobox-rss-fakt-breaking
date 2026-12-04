@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 11:45:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 13:16:22 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
-            <description>W Instytucie Przemysłu Organicznego — Sieć Badawcza Łukasiewicz w Warszawie, na parterze budynku, doszło do eksplozji. W rozmowie z Fakt.pl biuro prasowe warszawskiej straży pożarnej przekazuje, że poszkodowanych zostało pięć osób. Prezes sieci poinformował na briefingu, że ich życiu nic nie zagraża.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/64e78bf3-b282-444d-95a3-c48ba0e04e30.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Wed, 02 Dec 2026 13:00:13 GMT</pubDate>
-            <guid isPermaLink="false">97055cbc-a5e0-4a09-b5b5-ef3a659bd6cc</guid></item><item>
             <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
             <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
             <description>Wszyscy optymistycznie patrzą na kwestię powstania stałej bazy USA w Polsce i po prostu czekają na decyzję Donalda Trumpa — poinformowała Magdalena Sobkowiak-Czarnecka po wizycie w Waszyngtonie. Z ustaleń Bloomberga wynika, że inwestycja może okazać się dużo droższa niż zakładano. — Pieniądze na to absolutnie się znajdą — zapewniła wiceszefowa MON.</description>
@@ -94,5 +88,11 @@
             <description>Donald Tusk w rozmowie z dziennikarzami w Sejmie odniósł się do reportażu TVN24 dotyczącego finansowania kampanii wyborczej Marcina Kierwińskiego. Premier zakwestionował rzetelność materiału przygotowanego przez dziennikarzy stacji. — Z ręką na sercu powiem, ja się dziwię — stwierdził szef rządu.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/6b5d519f-128d-4f5a-9de2-c67923d408c6.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 11:45:00 GMT</pubDate>
-            <guid isPermaLink="false">c905d2eb-52d5-41a4-b93e-4934ac13d504</guid></item></channel>
+            <guid isPermaLink="false">c905d2eb-52d5-41a4-b93e-4934ac13d504</guid></item><item>
+            <title>Breaking Prokurator spowodował kolizję w Jędrzejowie. Był pod wpływem alkoholu</title>
+            <link>https://www.fakt.pl/polityka/swietokrzyskie-nietrzezwy-prokurator-spowodowal-kolizje-w-jedrzejowie/mxpp9k1</link>
+            <description>Nietrzeźwy prokurator spowodował kolizję drogową w Jędrzejowie — poinformowała Prokuratura Okręgowa w Kielcach. Śledztwo w sprawie kierowania pod wpływem alkoholu trafi do Wydziału Spraw Wewnętrznych Prokuratury Krajowej. Mężczyźnie zatrzymano prawo jazdy.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 13:16:22 GMT</pubDate>
+            <guid isPermaLink="false">8b838c80-9a23-4b83-b357-5d240fe56133</guid></item></channel>
             </rss>
