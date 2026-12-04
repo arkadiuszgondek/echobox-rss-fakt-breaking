@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 10:06:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 11:45:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
@@ -82,5 +82,17 @@
             <description>Krew zamachowca z Krakowa jednak została zabezpieczona. Jak ustalił &quot;Fakt&quot;, pobrano ją jeszcze na początku hospitalizacji Michała Oksińskiego. Materiał trafił do Zakładu Medycyny Sądowej Uniwersytetu Jagiellońskiego. Prokuratura ujawnia nam również, że podczas sekcji zwłok pobrano inny materiał biologiczny, który może mieć większą wartość w badaniach toksykologicznych.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/070ad80e-ce2e-4e31-927b-a6ed383f85c1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 10:06:00 GMT</pubDate>
-            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item></channel>
+            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item><item>
+            <title>Breaking Sejm zdecydował o budżecie na 2027 r. Tak zagłosowali posłowie</title>
+            <link>https://www.fakt.pl/polityka/sejm-uchwalil-budzet-na-2027-r-wyniki-glosowania/ecqq4x2</link>
+            <description>Sejm w piątek (4 grudnia) przyjął ustawę budżetową na 2027 r. Za jej uchwaleniem zagłosowało 236 posłów, przeciw było 206 parlamentarzystów. Projekt zakłada deficyt budżetowy na poziomie nieprzekraczającym 281,2 mld zł. Posłowie rozstrzygnęli również kwestię wydatków Kancelarii Prezydenta.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/fcd7b7f8-3de3-4b01-b00c-d82e61c41912.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
+            <guid isPermaLink="false">c5a5d266-8f2c-4255-9f14-49fc50195a60</guid></item><item>
+            <title>Breaking Donald Tusk krytykuje TVN. Premier nie szczędził słów po pytaniu o swojego ministra. &quot;Z ręką na sercu&quot;</title>
+            <link>https://www.fakt.pl/polityka/donald-tusk-krytykuje-tvn24-za-reportaz-o-marcinie-kierwinskim/sxp01v6</link>
+            <description>Donald Tusk w rozmowie z dziennikarzami w Sejmie odniósł się do reportażu TVN24 dotyczącego finansowania kampanii wyborczej Marcina Kierwińskiego. Premier zakwestionował rzetelność materiału przygotowanego przez dziennikarzy stacji. — Z ręką na sercu powiem, ja się dziwię — stwierdził szef rządu.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/6b5d519f-128d-4f5a-9de2-c67923d408c6.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 11:45:00 GMT</pubDate>
+            <guid isPermaLink="false">c905d2eb-52d5-41a4-b93e-4934ac13d504</guid></item></channel>
             </rss>
