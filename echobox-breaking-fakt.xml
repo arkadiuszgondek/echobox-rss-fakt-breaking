@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 05:20:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 07:12:58 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
@@ -64,5 +64,11 @@
             <description>Krew zamachowca z Krakowa jednak została zabezpieczona. Jak ustalił &quot;Fakt&quot;, pobrano ją jeszcze na początku hospitalizacji Michała Oksińskiego. Materiał trafił do Zakładu Medycyny Sądowej Uniwersytetu Jagiellońskiego. Prokuratura ujawnia nam również, że podczas sekcji zwłok pobrano inny materiał biologiczny, który może mieć większą wartość w badaniach toksykologicznych.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/070ad80e-ce2e-4e31-927b-a6ed383f85c1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 05:20:00 GMT</pubDate>
-            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item></channel>
+            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item><item>
+            <title>Breaking Kolejna fala gołoledzi nad Polską. Niemal cały kraj w alertach IMGW. Zima nie odpuści łatwo</title>
+            <link>https://www.fakt.pl/wydarzenia/pogoda/nadciaga-kolejna-fala-gololedzi-a-pozniej-mozliwe-sniezyce-imgw-ostrzega/eh2qfmd</link>
+            <description>Po czwartkowej gołoledzi, która sparaliżowała ruch w wielu regionach Polski, nadciągają kolejne niebezpieczne zjawiska pogodowe. IMGW ostrzega przed gęstymi mgłami, a w weekend mogą powrócić marznące opady. Niepokojąco wyglądają również prognozy na przyszły tydzień. Dwa modele meteorologiczne wskazują na możliwość wystąpienia rozległych śnieżyc.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/49562677-8cb8-482e-97c1-e547e5d7d547.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 07:12:58 GMT</pubDate>
+            <guid isPermaLink="false">73e52e1e-7daf-4dee-ad39-f16bf2b40b57</guid></item></channel>
             </rss>
