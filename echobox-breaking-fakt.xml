@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 07:12:58 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 08:36:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
@@ -70,5 +70,11 @@
             <description>Po czwartkowej gołoledzi, która sparaliżowała ruch w wielu regionach Polski, nadciągają kolejne niebezpieczne zjawiska pogodowe. IMGW ostrzega przed gęstymi mgłami, a w weekend mogą powrócić marznące opady. Niepokojąco wyglądają również prognozy na przyszły tydzień. Dwa modele meteorologiczne wskazują na możliwość wystąpienia rozległych śnieżyc.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/49562677-8cb8-482e-97c1-e547e5d7d547.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 07:12:58 GMT</pubDate>
-            <guid isPermaLink="false">73e52e1e-7daf-4dee-ad39-f16bf2b40b57</guid></item></channel>
+            <guid isPermaLink="false">73e52e1e-7daf-4dee-ad39-f16bf2b40b57</guid></item><item>
+            <title>Breaking Napadli na kierowcę autobusu, bo stanął w obronie seniorki. Policja ustaliła sprawców</title>
+            <link>https://www.fakt.pl/wydarzenia/krakow-atak-na-kierowce-autobusu-sprawcy-w-rekach-policji/l5j0vk9</link>
+            <description>Policja ustaliła tożsamość sprawców, którzy w sobotę, 28 listopada, w nocy na pętli autobusowej w Krakowie zaatakowali kierowcę autobusu. Pan Adam stanął w obronie starszej kobiety, w którą grupa młodych osób rzucała śnieżkami. W wyniku napaści mężczyzna doznał otwartego złamania nogi. — Policjanci przesłuchują uczestników oraz ustalają jaka była rola każdego z nich w tym zdarzeniu — informuje krakowska policja.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/afae65bd-2bac-4d47-b37f-da68f73ab561.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 08:36:00 GMT</pubDate>
+            <guid isPermaLink="false">41ff0ed5-8316-45aa-8d53-4e4f368d82a9</guid></item></channel>
             </rss>
