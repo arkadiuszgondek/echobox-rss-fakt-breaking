@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 08:36:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 09:09:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
@@ -76,5 +76,11 @@
             <description>Policja ustaliła tożsamość sprawców, którzy w sobotę, 28 listopada, w nocy na pętli autobusowej w Krakowie zaatakowali kierowcę autobusu. Pan Adam stanął w obronie starszej kobiety, w którą grupa młodych osób rzucała śnieżkami. W wyniku napaści mężczyzna doznał otwartego złamania nogi. — Policjanci przesłuchują uczestników oraz ustalają jaka była rola każdego z nich w tym zdarzeniu — informuje krakowska policja.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/afae65bd-2bac-4d47-b37f-da68f73ab561.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 08:36:00 GMT</pubDate>
-            <guid isPermaLink="false">41ff0ed5-8316-45aa-8d53-4e4f368d82a9</guid></item></channel>
+            <guid isPermaLink="false">41ff0ed5-8316-45aa-8d53-4e4f368d82a9</guid></item><item>
+            <title>Breaking Sejm zdecydował o losie ministra. Tusk wbija szpilę PiS-owi</title>
+            <link>https://www.fakt.pl/polityka/sejm-zdecydowal-w-sprawie-wotum-nieufnosci-donald-tusk-kpi-z-pis/j0gjq5n</link>
+            <description>W piątek (4 grudnia) posłowie zdecydowali o losie ministra rolnictwa Stefana Krajewskiego. Jego odwołania domagało się Prawo i Sprawiedliwość. Podczas ostrej debaty Anna Gembicka zwróciła się do posłów, którzy zamierzali bronić polityka PSL. — Swojego głosu w jego obronie będziecie się jeszcze bardzo wstydzić — ostrzegła. Chwilę wcześniej premier zakpił z pustych ław posłów PiS.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 09:09:00 GMT</pubDate>
+            <guid isPermaLink="false">d85661eb-4baf-40e8-aeef-8c40e636ef39</guid></item></channel>
             </rss>
