@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 15:46:40 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 16:38:11 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
             <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
@@ -103,8 +103,14 @@
             <guid isPermaLink="false">11e1424a-e58b-4ec0-a1e7-d359a871b173</guid></item><item>
             <title>Breaking Tragedia na torach na Mazowszu. Osobówka zderzyła się z pociągiem pasażerskim</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/powazny-wypadek-pociagu-relacji-olsztyn-krakow-trwa-akcja-ratunkowa/rh02jj8</link>
-            <description>W Węszelówce na Mazowszu w czwartek po południu 4 grudnia doszło do poważnego wypadku na przejeździe kolejowym. Pociąg pasażerski relacji Olsztyn Główny — Kraków Główny zderzył się z samochodem osobowym. Na miejscu ciągle pracuje aż 11 zastępów straży pożarnej, policja oraz ratownicy medyczni. W akcji ratunkowej wykorzystano specjalistyczne narzędzia hydrauliczne, by wydostać zakleszczonego kierowcę auta. Według informacji przekazanych przez służby mężczyzna nie wykazuje oznak życia.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <description>W Węszelówce na Mazowszu w czwartek po południu 4 grudnia doszło do poważnego wypadku na przejeździe kolejowym. Pociąg pasażerski relacji Olsztyn Główny — Kraków Główny zderzył się z samochodem osobowym. Jak dowiedział się &quot;Fakt&quot; poszkodowany kierowca nie przeżył zdarzenia.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/2949bf74-91dc-4fad-90dc-318819bdb7bd.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 15:46:40 GMT</pubDate>
-            <guid isPermaLink="false">e61852a7-c8f5-407d-8e28-de09ef8302ac</guid></item></channel>
+            <guid isPermaLink="false">e61852a7-c8f5-407d-8e28-de09ef8302ac</guid></item><item>
+            <title>Breaking Dziewczynka wybiegła na klatkę. Wyrwała się śmierci. Przejmujące szczegóły tragedii w Wodzisławiu Śląskim</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/slask/wodzislaw-slaski-11-latka-uciekla-przed-smiercia-w-mieszkaniu-dwa-ciala/bql5f67</link>
+            <description>W mieszkaniu w centrum Wodzisławia Śląskiego wciąż pracują śledczy. To stamtąd uciekła 11-latka. Ranna dziewczyna w środku nocy wybiegła na klatkę schodową i szukała pomocy. Dziecko zauważył mężczyzna, który wychodził do pracy. Wezwał służby. – Mieszkanie było zamknięte. Żadne próby kontaktu nie dawały rezultatu. Musieliśmy wejść siłowo. W lokalu ujawniono dwa ciała – 27-latki i 4-latka – mówi &quot;Faktowi&quot; st. asp. Piotr Kaniuka z wodzisławskiej policji.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/53609427-2574-4dc0-a37e-fe23b7c69de9.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 16:38:11 GMT</pubDate>
+            <guid isPermaLink="false">81726922-6ca6-472a-bc29-12035dcbf322</guid></item></channel>
             </rss>
