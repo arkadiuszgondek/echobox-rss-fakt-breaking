@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 03 Dec 2026 18:06:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 05:20:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Dramat na basenie w Skierniewicach. &quot;Ewakuowano 52 osoby, pięć trafiło do szpitala&quot;</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/lodz/dramat-na-basenie-w-skierniewicach-ewakuowano-52-osoby-piec-trafilo-do-szpitala/mfme99s</link>
-            <description>Niepokojące informacje ze Skierniewic (woj. łódzkie). Z miejskiej pływalni trzeba było ewakuować kilkadziesiąt osób, pięć z nich trafiło do szpitala. To czworo nastolatków i mężczyzna w wieku 60 lat. Najprawdopodobniej doszło do wycieku znacznej ilości chloru. — Trwają działania służb mające na celu ustalenie przyczyn i okoliczności zdarzenia oraz zapewnienie bezpieczeństwa wszystkim osobom, które przebywały w obiekcie — przekazała &quot;Faktowi&quot; mł. asp. Aneta Placek z policji w Skierniewicach.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/29bd5495-6722-4eef-866d-3dace4e1324a.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 01 Dec 2026 18:40:00 GMT</pubDate>
-            <guid isPermaLink="false">2a895c46-6cf2-4436-860c-0c529c2ba412</guid></item><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
             <description>W Instytucie Przemysłu Organicznego — Sieć Badawcza Łukasiewicz w Warszawie, na parterze budynku, doszło do eksplozji. W rozmowie z Fakt.pl biuro prasowe warszawskiej straży pożarnej przekazuje, że poszkodowanych zostało pięć osób. Prezes sieci poinformował na briefingu, że ich życiu nic nie zagraża.</description>
@@ -64,5 +58,11 @@
             <description>Gołoledź nie odpuszcza, a sytuacja pogodowa w wielu częściach Polski pozostaje niebezpieczna. IMGW przedłużył ostrzeżenia przed marznącymi opadami, a dodatkowo wydał alerty dotyczące gęstej mgły. Najbliższe godziny przyniosą spadek temperatury, który może zamienić drogi i chodniki w lodowisko. Wiadomo, gdzie zagrożenie będzie największe.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/f9c41721-b8eb-4b10-9096-7b192c52c510.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 03 Dec 2026 18:06:00 GMT</pubDate>
-            <guid isPermaLink="false">13e5b0c7-4d64-4a5f-8422-7cf33f3afabc</guid></item></channel>
+            <guid isPermaLink="false">13e5b0c7-4d64-4a5f-8422-7cf33f3afabc</guid></item><item>
+            <title>Breaking Zwrot w śledztwie po zamachu w Krakowie. Prokuratura wyjaśnia</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/krakow/mieli-problem-z-krwia-zamachowca-teraz-ujawniaja-nowe-fakty/ze8fjxm</link>
+            <description>Krew zamachowca z Krakowa jednak została zabezpieczona. Jak ustalił &quot;Fakt&quot;, pobrano ją jeszcze na początku hospitalizacji Michała Oksińskiego. Materiał trafił do Zakładu Medycyny Sądowej Uniwersytetu Jagiellońskiego. Prokuratura ujawnia nam również, że podczas sekcji zwłok pobrano inny materiał biologiczny, który może mieć większą wartość w badaniach toksykologicznych.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/070ad80e-ce2e-4e31-927b-a6ed383f85c1.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 05:20:00 GMT</pubDate>
+            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item></channel>
             </rss>
