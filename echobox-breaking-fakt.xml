@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 09:09:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 04 Dec 2026 10:06:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wybuch w warszawskim instytucie! Pięć osób poszkodowanych</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/wybuch-w-instytucie-przemyslu-organicznego-sa-poszkodowani/j4s538k</link>
@@ -59,12 +59,6 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/f9c41721-b8eb-4b10-9096-7b192c52c510.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 03 Dec 2026 18:06:00 GMT</pubDate>
             <guid isPermaLink="false">13e5b0c7-4d64-4a5f-8422-7cf33f3afabc</guid></item><item>
-            <title>Breaking Zwrot w śledztwie po zamachu w Krakowie. Prokuratura wyjaśnia</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/krakow/mieli-problem-z-krwia-zamachowca-teraz-ujawniaja-nowe-fakty/ze8fjxm</link>
-            <description>Krew zamachowca z Krakowa jednak została zabezpieczona. Jak ustalił &quot;Fakt&quot;, pobrano ją jeszcze na początku hospitalizacji Michała Oksińskiego. Materiał trafił do Zakładu Medycyny Sądowej Uniwersytetu Jagiellońskiego. Prokuratura ujawnia nam również, że podczas sekcji zwłok pobrano inny materiał biologiczny, który może mieć większą wartość w badaniach toksykologicznych.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/070ad80e-ce2e-4e31-927b-a6ed383f85c1.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 04 Dec 2026 05:20:00 GMT</pubDate>
-            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item><item>
             <title>Breaking Kolejna fala gołoledzi nad Polską. Niemal cały kraj w alertach IMGW. Zima nie odpuści łatwo</title>
             <link>https://www.fakt.pl/wydarzenia/pogoda/nadciaga-kolejna-fala-gololedzi-a-pozniej-mozliwe-sniezyce-imgw-ostrzega/eh2qfmd</link>
             <description>Po czwartkowej gołoledzi, która sparaliżowała ruch w wielu regionach Polski, nadciągają kolejne niebezpieczne zjawiska pogodowe. IMGW ostrzega przed gęstymi mgłami, a w weekend mogą powrócić marznące opady. Niepokojąco wyglądają również prognozy na przyszły tydzień. Dwa modele meteorologiczne wskazują na możliwość wystąpienia rozległych śnieżyc.</description>
@@ -77,10 +71,16 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/afae65bd-2bac-4d47-b37f-da68f73ab561.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 08:36:00 GMT</pubDate>
             <guid isPermaLink="false">41ff0ed5-8316-45aa-8d53-4e4f368d82a9</guid></item><item>
-            <title>Breaking Sejm zdecydował o losie ministra. Tusk wbija szpilę PiS-owi</title>
+            <title>Breaking Sejm zdecydował o losie ministra. Tusk wbił szpilę PiS-owi. &quot;Puste ławy&quot;</title>
             <link>https://www.fakt.pl/polityka/sejm-zdecydowal-w-sprawie-wotum-nieufnosci-donald-tusk-kpi-z-pis/j0gjq5n</link>
             <description>W piątek (4 grudnia) posłowie zdecydowali o losie ministra rolnictwa Stefana Krajewskiego. Jego odwołania domagało się Prawo i Sprawiedliwość. Podczas ostrej debaty Anna Gembicka zwróciła się do posłów, którzy zamierzali bronić polityka PSL. — Swojego głosu w jego obronie będziecie się jeszcze bardzo wstydzić — ostrzegła. Chwilę wcześniej premier zakpił z pustych ław posłów PiS.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 04 Dec 2026 09:09:00 GMT</pubDate>
-            <guid isPermaLink="false">d85661eb-4baf-40e8-aeef-8c40e636ef39</guid></item></channel>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/4649d097-7b14-454b-838d-a6056f56e1e6.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 09:10:00 GMT</pubDate>
+            <guid isPermaLink="false">d85661eb-4baf-40e8-aeef-8c40e636ef39</guid></item><item>
+            <title>Breaking Zwrot w śledztwie po zamachu w Krakowie. Prokuratura wyjaśnia</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/krakow/mieli-problem-z-krwia-zamachowca-teraz-ujawniaja-nowe-fakty/ze8fjxm</link>
+            <description>Krew zamachowca z Krakowa jednak została zabezpieczona. Jak ustalił &quot;Fakt&quot;, pobrano ją jeszcze na początku hospitalizacji Michała Oksińskiego. Materiał trafił do Zakładu Medycyny Sądowej Uniwersytetu Jagiellońskiego. Prokuratura ujawnia nam również, że podczas sekcji zwłok pobrano inny materiał biologiczny, który może mieć większą wartość w badaniach toksykologicznych.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/070ad80e-ce2e-4e31-927b-a6ed383f85c1.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 04 Dec 2026 10:06:00 GMT</pubDate>
+            <guid isPermaLink="false">71158a55-4fa0-4bbb-bb08-d58b149d337c</guid></item></channel>
             </rss>
