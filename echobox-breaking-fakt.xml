@@ -3,20 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+              <lastBuildDate>Sat, 05 Dec 2026 09:09:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
-            <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
-            <description>Wszyscy optymistycznie patrzą na kwestię powstania stałej bazy USA w Polsce i po prostu czekają na decyzję Donalda Trumpa — poinformowała Magdalena Sobkowiak-Czarnecka po wizycie w Waszyngtonie. Z ustaleń Bloomberga wynika, że inwestycja może okazać się dużo droższa niż zakładano. — Pieniądze na to absolutnie się znajdą — zapewniła wiceszefowa MON.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/5f5f00fb-cf9b-4be9-b37b-fad296fb76b2.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Thu, 03 Dec 2026 08:18:34 GMT</pubDate>
-            <guid isPermaLink="false">e4c09560-4568-48a0-b44d-d903476a4cc1</guid></item><item>
-            <title>Breaking Tragedia w Drawsku Pomorskim. Ogień zabrał życie mężczyzny, dzieci w szpitalu</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/nocny-pozar-w-drawsku-pomorskim-strazacy-ewakuowali-kobiete-i-dzieci/09cvzlj</link>
-            <description>Noc ze środy na czwartek w Drawsku Pomorskim (woj. zachodniopomorskie) na długo pozostanie w pamięci mieszkańców Placu Gdańskiego. Tuż po godz. 3.30 ogień objął poddasze trzykondygnacyjnej kamienicy. Skutki są dramatyczne — nie żyje ponad 50-letni mężczyzna, a trzy osoby, w tym kobieta i dwoje dzieci, trafiły do szpitala.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/15b76b06-352a-4e89-97c3-52b5e5185a61.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Thu, 03 Dec 2026 08:56:35 GMT</pubDate>
-            <guid isPermaLink="false">b62b2207-bea4-468d-bd1b-07ecb3b13dd1</guid></item><item>
             <title>Breaking Katastrofalna &quot;szklanka&quot; na polskich drogach i chodnikach. Alarmujące doniesienia o gołoledzi</title>
             <link>https://www.fakt.pl/wydarzenia/polska/gololedz-na-drogach-i-chodnikach-w-calym-kraju-mnostwo-wypadkow/g8trl0x</link>
             <description>Marznący deszcz utrudnił w czwartek rano ruch w wielu częściach Polski. Na drogach i chodnikach miejscami utworzyła się istna &quot;szklanka&quot;. Jest bardzo ślisko. Z całego kraju napływają informacje o wypadkach. O ostrożność zaapelował w nagraniu na Facebooku premier Donald Tusk.</description>
@@ -124,5 +112,11 @@
             <description>Który jarmark bożonarodzeniowy w Polsce jest najlepszy w 2026 r.? Reporterzy &quot;Faktu&quot; odwiedzili 10 miast, by się o tym przekonać. Na jarmarkach świątecznych znaleźliśmy bułkę z homarem za 99 zł, ogórka kiszonego za 9 zł i kiełbasę za 45 zł. Zachwycały nas bajkowe iluminacje i regionalne przysmaki, ale rozczarowały brudne toalety, góry śmieci i jakość niektórych potraw.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/4fd76502-ce9e-4e33-b998-3ce9a7bad4de.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
-            <guid isPermaLink="false">8b4a9852-8bce-41c3-8f63-348fa875720a</guid></item></channel>
+            <guid isPermaLink="false">8b4a9852-8bce-41c3-8f63-348fa875720a</guid></item><item>
+            <title>Breaking Niemowlę z poważnymi obrażeniami głowy. Szpital powiadomił prokuraturę</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/lodz/niemowle-w-ciezkim-stanie-trafilo-do-szpitala-w-lodzi-rodzice-zatrzymani/nm80zqb</link>
+            <description>Do Instytutu Centrum Zdrowia Matki Polki w Łodzi trafiło czteromiesięczne niemowlę ze Strykowa z obrażeniami głowy. Chłopiec jest w ciężkim stanie. W sprawie zatrzymano rodziców dziecka. — Jeszcze dziś usłyszą zarzuty — powiedział &quot;Faktowi&quot; prok. Paweł Jasiak z Prokuratury Okręgowej w Łodzi.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/5e5b896a-15cc-4af4-8bbf-c0fd33edc2f5.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sat, 05 Dec 2026 09:09:00 GMT</pubDate>
+            <guid isPermaLink="false">6a4673f9-2bfd-45ff-888f-6adaa1770904</guid></item></channel>
             </rss>
