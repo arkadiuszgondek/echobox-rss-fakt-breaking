@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 04 Dec 2026 19:00:49 GMT</lastBuildDate>
+              <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Stała baza USA w Polsce może okazać się za droga? MON odpowiada</title>
             <link>https://www.fakt.pl/polityka/stala-baza-usa-w-polsce-bedzie-drozsza-mon-pieniadze-sie-znajda/9fg6pk9</link>
@@ -118,5 +118,11 @@
             <description>W środku nocy 11-latka wydostała się z mieszkania przy ul. Tysiąclecia. Wybiegła przed blok i dzwoniła domofonem do mieszkańców. Nikt jej nie otworzył. Dziewczynka wróciła do środka budynku, była zakrwawiona. – Dziecko przebywało kilka godzin na klatce schodowej. Jej stan zdrowia był stabilny, ale pojawiły się komplikacje – mówi &quot;Faktowi&quot; prok. Rafał Figura z wodzisławskiej prokuratury. W mieszkaniu w Wodzisławiu Śląskim, z którego uciekła 11-latka, służby znalazły ciała jej matki i młodszego brata.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/a1f08ea0-13d2-4d9c-9341-4bdb7c6b7f46.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 04 Dec 2026 19:00:49 GMT</pubDate>
-            <guid isPermaLink="false">4627863d-184d-4543-afa0-979b65466c7a</guid></item></channel>
+            <guid isPermaLink="false">4627863d-184d-4543-afa0-979b65466c7a</guid></item><item>
+            <title>Breaking Wielki ranking jarmarków świątecznych 2026. Słynni faworyci polegli. W pierwszej trójce same niespodzianki</title>
+            <link>https://www.fakt.pl/hobby/turystyka/ranking-jarmarkow-bozonarodzeniowych-2026-slynni-faworyci-polegli/xjse7lb</link>
+            <description>Który jarmark bożonarodzeniowy w Polsce jest najlepszy w 2026 r.? Reporterzy &quot;Faktu&quot; odwiedzili 10 miast, by się o tym przekonać. Na jarmarkach świątecznych znaleźliśmy bułkę z homarem za 99 zł, ogórka kiszonego za 9 zł i kiełbasę za 45 zł. Zachwycały nas bajkowe iluminacje i regionalne przysmaki, ale rozczarowały brudne toalety, góry śmieci i jakość niektórych potraw.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/4fd76502-ce9e-4e33-b998-3ce9a7bad4de.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+            <guid isPermaLink="false">8b4a9852-8bce-41c3-8f63-348fa875720a</guid></item></channel>
             </rss>
