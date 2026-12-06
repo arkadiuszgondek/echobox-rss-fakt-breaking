@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 06 Dec 2026 13:05:00 GMT</lastBuildDate>
+              <lastBuildDate>Sun, 06 Dec 2026 14:20:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Horror w Wodzisławiu Śląskim. Zakrwawiona dziewczynka wybiegła na klatkę</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/slask/wodzislaw-slaski-tragedia-w-bloku-nie-zyje-matka-i-4-letni-chlopiec/nsg3cfd</link>
-            <description>Wstrząsające odkrycie w jednym z budynków mieszkalnych w Wodzisławiu Śląskim. Nie żyje 4-letni chłopiec i jego matka. Wcześniej mieszkańców zaniepokoiły krzyki dobiegające z klatki schodowej. Gdy wyszli sprawdzić, co się dzieje, zobaczyli zakrwawioną 11-letnią dziewczynkę. Na miejscu pracują policjanci i prokuratorzy.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/8d25ac42-c20a-45c5-9328-7a2ea87e245a.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 04 Dec 2026 14:08:00 GMT</pubDate>
-            <guid isPermaLink="false">11e1424a-e58b-4ec0-a1e7-d359a871b173</guid></item><item>
             <title>Breaking Tragedia na torach na Mazowszu. Osobówka zderzyła się z pociągiem pasażerskim</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/powazny-wypadek-pociagu-relacji-olsztyn-krakow-trwa-akcja-ratunkowa/rh02jj8</link>
             <description>W Węszelówce na Mazowszu w czwartek po południu 4 grudnia doszło do poważnego wypadku na przejeździe kolejowym. Pociąg pasażerski relacji Olsztyn Główny — Kraków Główny zderzył się z samochodem osobowym. Jak dowiedział się &quot;Fakt&quot; poszkodowany kierowca nie przeżył zdarzenia.</description>
@@ -58,5 +52,11 @@
             <description>Prokuratura Okręgowa w Białymstoku zakończyła śledztwo dotyczące nieprawidłowości w liczeniu głosów podczas drugiej tury wyborów prezydenckich w 2025 r. Chodzi o jedną z komisji wyborczych na Podlasiu, gdzie zwyciężył Karol Nawrocki. Zarzuty usłyszało dziewięć osób. Śledczy skierowali do sądu wniosek dotyczący wszystkich podejrzanych.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/4fa086580c9c8c343492c4e9769db2a5.jpg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 06 Dec 2026 13:05:00 GMT</pubDate>
-            <guid isPermaLink="false">60757720-5bb1-4af8-93e4-9dea184f5553</guid></item></channel>
+            <guid isPermaLink="false">60757720-5bb1-4af8-93e4-9dea184f5553</guid></item><item>
+            <title>Breaking Marta Nawrocka ruszyła między stoiska. Tak pierwsza dama spędziła mikołajki [ZDJĘCIA]</title>
+            <link>https://www.fakt.pl/polityka/marta-nawrocka-na-kiermaszu-dobroczynnym-na-stadionie-narodowym/x2qh597</link>
+            <description>Marta Nawrocka w niedzielę (6 grudnia) pojawiła się na Stadionie Narodowym w Warszawie, gdzie odbywa się Międzynarodowy Kiermasz Dobroczynny SHOM. Pierwsza dama objęła wydarzenie honorowym patronatem, a już przed tygodniem zachęcała Polaków do wzięcia w nim udziału. Dochód z kiermaszu zostanie przeznaczony na pomoc potrzebującym.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/9d505869-7558-41c1-add6-cbd7b5cc5503.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sun, 06 Dec 2026 14:20:00 GMT</pubDate>
+            <guid isPermaLink="false">1f802dc4-505d-4a76-8d8f-dfe1ad5205fb</guid></item></channel>
             </rss>
