@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 06 Dec 2026 14:20:00 GMT</lastBuildDate>
+              <lastBuildDate>Sun, 06 Dec 2026 15:58:51 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Tragedia na torach na Mazowszu. Osobówka zderzyła się z pociągiem pasażerskim</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/warszawa/powazny-wypadek-pociagu-relacji-olsztyn-krakow-trwa-akcja-ratunkowa/rh02jj8</link>
-            <description>W Węszelówce na Mazowszu w czwartek po południu 4 grudnia doszło do poważnego wypadku na przejeździe kolejowym. Pociąg pasażerski relacji Olsztyn Główny — Kraków Główny zderzył się z samochodem osobowym. Jak dowiedział się &quot;Fakt&quot; poszkodowany kierowca nie przeżył zdarzenia.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/daa02cef-59aa-4f51-9e11-e0949abbd5e9.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 04 Dec 2026 15:46:40 GMT</pubDate>
-            <guid isPermaLink="false">e61852a7-c8f5-407d-8e28-de09ef8302ac</guid></item><item>
             <title>Breaking Dziewczynka wybiegła na klatkę. Wyrwała się śmierci. Przejmujące szczegóły tragedii w Wodzisławiu Śląskim</title>
             <link>https://www.fakt.pl/wydarzenia/polska/slask/wodzislaw-slaski-11-latka-uciekla-przed-smiercia-w-mieszkaniu-dwa-ciala/bql5f67</link>
             <description>W mieszkaniu w centrum Wodzisławia Śląskiego wciąż pracują śledczy. To stamtąd uciekła 11-latka. Ranna dziewczyna w środku nocy wybiegła na klatkę schodową i szukała pomocy. Dziecko zauważył mężczyzna, który wychodził do pracy. Wezwał służby. – Mieszkanie było zamknięte. Żadne próby kontaktu nie dawały rezultatu. Musieliśmy wejść siłowo. W lokalu ujawniono dwa ciała – 27-latki i 4-latka – mówi &quot;Faktowi&quot; st. asp. Piotr Kaniuka z wodzisławskiej policji.</description>
@@ -58,5 +52,11 @@
             <description>Marta Nawrocka w niedzielę (6 grudnia) pojawiła się na Stadionie Narodowym w Warszawie, gdzie odbywa się Międzynarodowy Kiermasz Dobroczynny SHOM. Pierwsza dama objęła wydarzenie honorowym patronatem, a już przed tygodniem zachęcała Polaków do wzięcia w nim udziału. Dochód z kiermaszu zostanie przeznaczony na pomoc potrzebującym.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/9d505869-7558-41c1-add6-cbd7b5cc5503.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 06 Dec 2026 14:20:00 GMT</pubDate>
-            <guid isPermaLink="false">1f802dc4-505d-4a76-8d8f-dfe1ad5205fb</guid></item></channel>
+            <guid isPermaLink="false">1f802dc4-505d-4a76-8d8f-dfe1ad5205fb</guid></item><item>
+            <title>Breaking Andrzej Duda w radzie programowej Rozwoju Plus. Morawiecki zapowiada wzmocnienie ugrupowania</title>
+            <link>https://www.fakt.pl/polityka/andrzej-duda-dolacza-do-rozwoju-plus-morawiecki-ujawnia-szczegoly/vcx01f5</link>
+            <description>Były premier Mateusz Morawiecki ogłosił w niedzielę, że Andrzej Duda dołączył do rady programowej ugrupowania Rozwój Plus. Decyzja ta ma wzmocnić pozycję formacji na polskiej scenie politycznej i podkreślić jej aspiracje do odgrywania kluczowej roli w debacie o przyszłości kraju.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Sun, 06 Dec 2026 15:58:51 GMT</pubDate>
+            <guid isPermaLink="false">7a586eab-20c1-489c-86d5-d79f0f69dc46</guid></item></channel>
             </rss>
