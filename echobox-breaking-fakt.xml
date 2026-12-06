@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 06 Dec 2026 10:10:29 GMT</lastBuildDate>
+              <lastBuildDate>Sun, 06 Dec 2026 12:13:32 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Donald Tusk krytykuje TVN. Premier nie szczędził słów po pytaniu o swojego ministra. &quot;Z ręką na sercu&quot;</title>
-            <link>https://www.fakt.pl/polityka/donald-tusk-krytykuje-tvn24-za-reportaz-o-marcinie-kierwinskim/sxp01v6</link>
-            <description>Donald Tusk w rozmowie z dziennikarzami w Sejmie odniósł się do reportażu TVN24 dotyczącego finansowania kampanii wyborczej Marcina Kierwińskiego. Premier zakwestionował rzetelność materiału przygotowanego przez dziennikarzy stacji. — Z ręką na sercu powiem, ja się dziwię — stwierdził szef rządu.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/6b5d519f-128d-4f5a-9de2-c67923d408c6.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 04 Dec 2026 11:45:00 GMT</pubDate>
-            <guid isPermaLink="false">c905d2eb-52d5-41a4-b93e-4934ac13d504</guid></item><item>
             <title>Breaking Prokurator spowodował kolizję w Jędrzejowie. Był pod wpływem alkoholu</title>
             <link>https://www.fakt.pl/polityka/swietokrzyskie-nietrzezwy-prokurator-spowodowal-kolizje-w-jedrzejowie/mxpp9k1</link>
             <description>Nietrzeźwy prokurator spowodował kolizję drogową w Jędrzejowie — poinformowała Prokuratura Okręgowa w Kielcach. Śledztwo w sprawie kierowania pod wpływem alkoholu trafi do Wydziału Spraw Wewnętrznych Prokuratury Krajowej.</description>
@@ -64,5 +58,11 @@
             <description>Dramatyczne wydarzenia rozegrały się w jednym z domów w Bronowie w gminie Czechowice-Dziedzice. Nie żyje mężczyzna, a jego ciężko ranna żona trafiła do szpitala w stanie krytycznym. W budynku przebywały również dwie córki małżeństwa, które zdołały wydostać się na zewnątrz. Okoliczności rodzinnej tragedii wyjaśnia Prokuratura Rejonowa w Pszczynie.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/304f5eae-74fa-4e48-9385-611e1167f0c3.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 06 Dec 2026 10:10:29 GMT</pubDate>
-            <guid isPermaLink="false">93480082-e209-4e00-ad0b-731026213fd9</guid></item></channel>
+            <guid isPermaLink="false">93480082-e209-4e00-ad0b-731026213fd9</guid></item><item>
+            <title>Breaking Przechwycenie rosyjskiego samolotu przez Wojsko Polskie. Szef MON o szczegółach</title>
+            <link>https://www.fakt.pl/polityka/przechwycenie-rosyjskiego-samolotu-przez-wojsko-polskie-szef-mon-o-szczegolach/46zhxp7</link>
+            <description>Minister obrony Władysław Kosiniak-Kamysz poinformował o przejęciu rosyjskiego samolotu rozpoznawczego niedaleko Polski. &quot;Nasza para dyżurna z Malborka przechwyciła rosyjską maszynę ok. 20 km na północny zachód od Ustki. Rosjanie nie naruszyli naszej strefy powietrznej, stanowili zagrożenie dla innych samolotów&quot; - napisał w serwisie X. Chodziło o samolot rozpoznawczy Ił-20. To kolejny taki incydent w ostatnich dniach i tygodniach.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Sun, 06 Dec 2026 12:13:32 GMT</pubDate>
+            <guid isPermaLink="false">f5a4ab36-10ad-4015-a404-3afd60ef2aaf</guid></item></channel>
             </rss>
