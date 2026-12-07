@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 07 Dec 2026 16:56:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 07 Dec 2026 18:45:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking W domu w Bronowie rozegrał się dramat. Kobieta walczy o życie. Córki uciekły i wezwały pomoc</title>
             <link>https://www.fakt.pl/wydarzenia/polska/slask/dramat-rodziny-w-bronowie-nie-zyje-mezczyzna-jego-zona-walczy-o-zycie/55tkyj2</link>
@@ -37,8 +37,14 @@
             <guid isPermaLink="false">8ec758ac-e93b-4622-a948-3396b5277125</guid></item><item>
             <title>Breaking W Tatrach znaleziono ciało w rejonie poszukiwań zaginionej turystki. &quot;Trwają czynności&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/cialo-znalezione-w-tatrach-w-tym-rejonie-zaginela-52-letnia-turystka/2lkvcht</link>
-            <description>W rejonie poszukiwań 52-letniej Iwony Rutki w Tatrach znaleziono ciało kobiety. Policja nie potwierdza na razie, czy to ciało zaginionej przed trzema dniami turystki. — Obecnie wykonujemy czynności na lądowisku. Na miejscu jest grupa oględzinowa i prokurator — powiedział &quot;Faktowi&quot; Roman Wieczorek, rzecznik prasowy policji w Zakopanem.</description>
+            <description>W rejonie poszukiwań 52-letniej Iwony Rutki w Tatrach znaleziono ciało kobiety. Policja nie potwierdza na razie, czy to ciało zaginionej przed trzema dniami turystki. Wiadomo natomiast, że odpowiada ono rysopisowi zaginionej. — Obecnie wykonujemy czynności na lądowisku. Na miejscu jest grupa oględzinowa i prokurator — powiedział &quot;Faktowi&quot; Roman Wieczorek, rzecznik prasowy policji w Zakopanem.</description>
             <enclosure url="http://ocdn.eu/images/pulscms/Mzc7MDA_/f329c6d3fbdc5e49e963a24c5c5e069c.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 07 Dec 2026 16:56:00 GMT</pubDate>
-            <guid isPermaLink="false">fbf246f2-108b-4d71-af56-68eb8f614bf6</guid></item></channel>
+            <guid isPermaLink="false">fbf246f2-108b-4d71-af56-68eb8f614bf6</guid></item><item>
+            <title>Breaking Alarmujący wpis Trumpa przed decyzją w sprawie stałej bazy w Polsce. &quot;Wycofam siły z całego świata&quot;</title>
+            <link>https://www.fakt.pl/polityka/donald-trump-o-wycofaniu-wojsk-usa-co-ze-stala-baza-w-polsce/7pmqtl8</link>
+            <description>Polska wciąż czeka na decyzję Donalda Trumpa w sprawie utworzenia na jej terytorium stałej bazy wojsk amerykańskich. Tymczasem prezydent USA ostrzega przed konsekwencjami ewentualnego zawieszenia działalności administracji federalnej. Wskazał m.in. na przyszłość amerykańskiej obecności wojskowej w Europie. &quot;Będziemy zmuszeni wycofać nasze wojska&quot; — napisał.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/1fdec78ccc9c4530f82a4d8a7f63c9e4.png" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 07 Dec 2026 18:45:00 GMT</pubDate>
+            <guid isPermaLink="false">e61590fd-a995-4305-a5f5-f74c6c6fa8f3</guid></item></channel>
             </rss>
