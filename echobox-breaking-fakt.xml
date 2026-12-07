@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 07 Dec 2026 09:53:22 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 07 Dec 2026 16:56:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Pan Jerzy nie żyje. Prezydent pokryje koszty pogrzebu. Rzecznik KPRP potwierdza</title>
-            <link>https://www.fakt.pl/polityka/zmarl-pan-jerzy-od-ktorego-kawalerke-kupil-karol-nawrocki-rzecznik-prezydenta/spwvl3f</link>
-            <description>Rzecznik prezydenta Rafał Leśkiewicz w rozmowie z &quot;Faktem&quot; potwierdził informacje o śmierci pana Jerzego z Gdańska, od którego mieszkanie kilka lat temu kupił Karol Nawrocki. Głowa państwa organizuje także pogrzeb mężczyzny, który ostatnie lata życia spędził w jednym z domów opieki społecznej. Prezydent zapłaci za wszystko z własnej kieszeni. Jako pierwszy informacje o śmierci pana Jerzego podał &quot;Super Express&quot;.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/9cf91edb-ba86-489b-9496-5271bce2d97d.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 05 Dec 2026 12:15:22 GMT</pubDate>
-            <guid isPermaLink="false">f4ead4fc-1d66-4e20-b057-952e47cd3f08</guid></item><item>
             <title>Breaking W domu w Bronowie rozegrał się dramat. Kobieta walczy o życie. Córki uciekły i wezwały pomoc</title>
             <link>https://www.fakt.pl/wydarzenia/polska/slask/dramat-rodziny-w-bronowie-nie-zyje-mezczyzna-jego-zona-walczy-o-zycie/55tkyj2</link>
             <description>Dramatyczne wydarzenia rozegrały się w jednym z domów w Bronowie w gminie Czechowice-Dziedzice. Nie żyje mężczyzna, a jego ciężko ranna żona trafiła do szpitala w stanie krytycznym. W budynku przebywały również dwie córki małżeństwa, które zdołały wydostać się na zewnątrz. Okoliczności rodzinnej tragedii wyjaśnia Prokuratura Rejonowa w Pszczynie.</description>
@@ -40,5 +34,11 @@
             <description>Internetowi znajomi Michała Oksińskiego znaleźli się w kręgu zainteresowania śledczych — dowiedział się &quot;Fakt&quot;. Prokuratura potwierdza, że bada ten wątek. Miesiąc po zamachu w Krakowie śledczy nadal nie mają pełnego dostępu do telefonu 24-latka. W postępowanie zaangażowanych jest aż pięć służb. — To wydarzenie bez precedensu w Polsce — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/43b1fb6d-0116-4d80-920d-46bb4017c721.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 07 Dec 2026 09:53:22 GMT</pubDate>
-            <guid isPermaLink="false">8ec758ac-e93b-4622-a948-3396b5277125</guid></item></channel>
+            <guid isPermaLink="false">8ec758ac-e93b-4622-a948-3396b5277125</guid></item><item>
+            <title>Breaking W Tatrach znaleziono ciało w rejonie poszukiwań zaginionej turystki. &quot;Trwają czynności&quot;</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/krakow/cialo-znalezione-w-tatrach-w-tym-rejonie-zaginela-52-letnia-turystka/2lkvcht</link>
+            <description>W rejonie poszukiwań 52-letniej Iwony Rutki w Tatrach znaleziono ciało kobiety. Policja nie potwierdza na razie, czy to ciało zaginionej przed trzema dniami turystki. — Obecnie wykonujemy czynności na lądowisku. Na miejscu jest grupa oględzinowa i prokurator — powiedział &quot;Faktowi&quot; Roman Wieczorek, rzecznik prasowy policji w Zakopanem.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/Mzc7MDA_/f329c6d3fbdc5e49e963a24c5c5e069c.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 07 Dec 2026 16:56:00 GMT</pubDate>
+            <guid isPermaLink="false">fbf246f2-108b-4d71-af56-68eb8f614bf6</guid></item></channel>
             </rss>
