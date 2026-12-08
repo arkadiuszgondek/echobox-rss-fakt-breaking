@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 13:31:44 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 15:07:09 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Marta Nawrocka ruszyła między stoiska. Tak pierwsza dama spędziła mikołajki [ZDJĘCIA]</title>
-            <link>https://www.fakt.pl/polityka/marta-nawrocka-na-kiermaszu-dobroczynnym-na-stadionie-narodowym/x2qh597</link>
-            <description>Marta Nawrocka w niedzielę (6 grudnia) pojawiła się na Stadionie Narodowym w Warszawie, gdzie odbywa się Międzynarodowy Kiermasz Dobroczynny SHOM. Pierwsza dama objęła wydarzenie honorowym patronatem, a już przed tygodniem zachęcała Polaków do wzięcia w nim udziału. Dochód z kiermaszu zostanie przeznaczony na pomoc potrzebującym.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/9d505869-7558-41c1-add6-cbd7b5cc5503.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 06 Dec 2026 14:20:00 GMT</pubDate>
-            <guid isPermaLink="false">1f802dc4-505d-4a76-8d8f-dfe1ad5205fb</guid></item><item>
             <title>Breaking Andrzej Duda w radzie programowej Rozwoju Plus. Morawiecki zapowiada wzmocnienie ugrupowania</title>
             <link>https://www.fakt.pl/polityka/andrzej-duda-dolacza-do-rozwoju-plus-morawiecki-ujawnia-szczegoly/vcx01f5</link>
             <description>Były premier Mateusz Morawiecki ogłosił w niedzielę, że Andrzej Duda dołączył do rady programowej ugrupowania Rozwój Plus. Decyzja ta ma wzmocnić pozycję formacji na polskiej scenie politycznej i podkreślić jej aspiracje do odgrywania kluczowej roli w debacie o przyszłości kraju.</description>
@@ -58,5 +52,11 @@
             <description>Karol Nawrocki stwierdził, że Anna Korwin-Piotrowska i inni sędziowie, którzy &quot;naszli&quot; Trybunał Konstytucyjny, chociaż nie złożyli ślubowania w obecności prezydenta, powinni zostać aresztowani. Waldemar Żurek uważa, że głowa państwa &quot;powinna ważyć słowa&quot;.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/d5e25268-5e91-4bdb-9138-aebb2ed5d605.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 13:31:44 GMT</pubDate>
-            <guid isPermaLink="false">fd276c3e-54a4-4ba0-ad31-e0ae090fbf76</guid></item></channel>
+            <guid isPermaLink="false">fd276c3e-54a4-4ba0-ad31-e0ae090fbf76</guid></item><item>
+            <title>Breaking W ich stary dom uderzyła rakieta. Do nowego wprowadzą się przed świętami</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/lublin/nowy-dom-wesolowskich-w-wyrykach-woli-mon-konczy-budowe/4zbje3g</link>
+            <description>Odbudowa domu państwa Wesołowskich w Wyrykach-Woli w woj. lubelskim zbliża się do końca. Rakieta uszkodziła budynek podczas wtargnięcia rosyjskich dronów nad Polskę we wrześniu 2025 r. Właściciele mają nadzieję zamieszkać w swoim nowym domu przed świętami. Koszty prac pokrywa Ministerstwo Obrony Narodowej.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/fc952059-ed5d-46f3-8078-cc4f0a3f38bc.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 15:07:09 GMT</pubDate>
+            <guid isPermaLink="false">d3315ef9-a95b-49e1-b37f-7303b98e6161</guid></item></channel>
             </rss>
