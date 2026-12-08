@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 08:31:20 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 11:58:12 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking W domu w Bronowie rozegrał się dramat. Kobieta walczy o życie. Córki uciekły i wezwały pomoc</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/slask/dramat-rodziny-w-bronowie-nie-zyje-mezczyzna-jego-zona-walczy-o-zycie/55tkyj2</link>
-            <description>Dramatyczne wydarzenia rozegrały się w jednym z domów w Bronowie w gminie Czechowice-Dziedzice. Nie żyje mężczyzna, a jego ciężko ranna żona trafiła do szpitala w stanie krytycznym. W budynku przebywały również dwie córki małżeństwa, które zdołały wydostać się na zewnątrz. Okoliczności rodzinnej tragedii wyjaśnia Prokuratura Rejonowa w Pszczynie.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/304f5eae-74fa-4e48-9385-611e1167f0c3.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 06 Dec 2026 10:10:29 GMT</pubDate>
-            <guid isPermaLink="false">93480082-e209-4e00-ad0b-731026213fd9</guid></item><item>
             <title>Breaking Źle policzyli głosy w bastionie Nawrockiego. Jest ruch prokuratury</title>
             <link>https://www.fakt.pl/polityka/komisja-zle-przeliczyla-glosy-karola-nawrockiego-i-rafala-trzaskowskiego/6bgyrk4</link>
             <description>Prokuratura Okręgowa w Białymstoku zakończyła śledztwo dotyczące nieprawidłowości w liczeniu głosów podczas drugiej tury wyborów prezydenckich w 2025 r. Chodzi o jedną z komisji wyborczych na Podlasiu, gdzie zwyciężył Karol Nawrocki. Zarzuty usłyszało dziewięć osób. Śledczy skierowali do sądu wniosek dotyczący wszystkich podejrzanych.</description>
@@ -58,5 +52,11 @@
             <description>W poniedziałek Donald Trump zagroził wycofaniem wojsk amerykańskich z całego świata w przypadku przerwy w finansowaniu rządu federalnego. Jim Townsend, były wysoki rangą urzędnik Pentagonu, powiedział Polskiej Agencji Prasowej, że ta groźba &quot;nie ma żadnego sensu&quot;.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/70cf694c-756c-4db3-9cfa-618a0407ddd2.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 08:31:20 GMT</pubDate>
-            <guid isPermaLink="false">11852388-1cab-47af-9edf-c91bf6d3f4b4</guid></item></channel>
+            <guid isPermaLink="false">11852388-1cab-47af-9edf-c91bf6d3f4b4</guid></item><item>
+            <title>Breaking Dramatyczny atak na Mokotowie. Policja zabezpieczyła nóż</title>
+            <link>https://www.fakt.pl/wydarzenia/awantura-w-zabce-i-atak-na-przechodnia-w-warszawie-trzy-osoby-zatrzymane/mftg0qc</link>
+            <description>Odmówił im papierosa i trafił do szpitala. We wtorek rano (8 grudnia) na ul. Konstruktorskiej w Warszawie trzej nietrzeźwi mężczyźni zaatakowali 31-latka. Jak ustalił &quot;Fakt&quot;, chwilę wcześniej mieli okraść pobliską Żabkę i grozić ekspedientce. Wszyscy trzej zostali zatrzymani. Policjanci zabezpieczyli &quot;narzędzie przypominające nóż&quot;, ale na razie nie potwierdzają, czy zostało ono użyte.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/16a54d14-a002-47d9-88b0-fffe03fe6258.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 11:58:12 GMT</pubDate>
+            <guid isPermaLink="false">673847d5-84d2-4397-b68a-ab7b1f1f7976</guid></item></channel>
             </rss>
