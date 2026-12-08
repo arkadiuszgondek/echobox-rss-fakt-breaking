@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 15:07:09 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 17:23:56 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Andrzej Duda w radzie programowej Rozwoju Plus. Morawiecki zapowiada wzmocnienie ugrupowania</title>
-            <link>https://www.fakt.pl/polityka/andrzej-duda-dolacza-do-rozwoju-plus-morawiecki-ujawnia-szczegoly/vcx01f5</link>
-            <description>Były premier Mateusz Morawiecki ogłosił w niedzielę, że Andrzej Duda dołączył do rady programowej ugrupowania Rozwój Plus. Decyzja ta ma wzmocnić pozycję formacji na polskiej scenie politycznej i podkreślić jej aspiracje do odgrywania kluczowej roli w debacie o przyszłości kraju.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/0f360eac-7382-4d89-b152-0d5e173c1488.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 06 Dec 2026 15:58:51 GMT</pubDate>
-            <guid isPermaLink="false">7a586eab-20c1-489c-86d5-d79f0f69dc46</guid></item><item>
             <title>Breaking Śledczy badają wątek internetowych znajomych zamachowca z Krakowa. Prokurator ujawnia skalę śledztwa</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/zamach-w-krakowie-prokurator-ujawnia-kolejny-watek-sledztwa/p1xft4z</link>
             <description>Internetowi znajomi Michała Oksińskiego znaleźli się w kręgu zainteresowania śledczych — dowiedział się &quot;Fakt&quot;. Prokuratura potwierdza, że bada ten wątek. Miesiąc po zamachu w Krakowie śledczy nadal nie mają pełnego dostępu do telefonu 24-latka. W postępowanie zaangażowanych jest aż pięć służb. — To wydarzenie bez precedensu w Polsce — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak.</description>
@@ -58,5 +52,11 @@
             <description>Odbudowa domu państwa Wesołowskich w Wyrykach-Woli w woj. lubelskim zbliża się do końca. Rakieta uszkodziła budynek podczas wtargnięcia rosyjskich dronów nad Polskę we wrześniu 2025 r. Właściciele mają nadzieję zamieszkać w swoim nowym domu przed świętami. Koszty prac pokrywa Ministerstwo Obrony Narodowej.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/fc952059-ed5d-46f3-8078-cc4f0a3f38bc.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 15:07:09 GMT</pubDate>
-            <guid isPermaLink="false">d3315ef9-a95b-49e1-b37f-7303b98e6161</guid></item></channel>
+            <guid isPermaLink="false">d3315ef9-a95b-49e1-b37f-7303b98e6161</guid></item><item>
+            <title>Breaking Pokazali kulisy akcji, którą żyje cały internet. Jest nagranie z ratowania dziewięciu żubrów</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/akcja-ratowania-zubrow-zakonczona-sukcesem-ujawnili-kulisy-interwencji/4vcgrxy</link>
+            <description>Ratowanie dziewięciu żubrów w okolicach Mirosławca wymagało współpracy strażaków, leśników i przyrodników. Zwierzęta ugrzęzły w podmokłym terenie, z którego nie potrafiły samodzielnie się wydostać. Teraz Zachodniopomorskie Towarzystwo Przyrodnicze opublikowało nagranie pokazujące przebieg trudnej interwencji. Wszystkie żubry udało się bezpiecznie uwolnić.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/68bf4289-959c-4b07-8b88-2e70be719178.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 17:23:56 GMT</pubDate>
+            <guid isPermaLink="false">bd2a5662-67f8-43f2-97ba-506329b251b0</guid></item></channel>
             </rss>
