@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 17:23:56 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 19:13:05 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Śledczy badają wątek internetowych znajomych zamachowca z Krakowa. Prokurator ujawnia skalę śledztwa</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/zamach-w-krakowie-prokurator-ujawnia-kolejny-watek-sledztwa/p1xft4z</link>
@@ -58,5 +58,11 @@
             <description>Ratowanie dziewięciu żubrów w okolicach Mirosławca wymagało współpracy strażaków, leśników i przyrodników. Zwierzęta ugrzęzły w podmokłym terenie, z którego nie potrafiły samodzielnie się wydostać. Teraz Zachodniopomorskie Towarzystwo Przyrodnicze opublikowało nagranie pokazujące przebieg trudnej interwencji. Wszystkie żubry udało się bezpiecznie uwolnić.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/68bf4289-959c-4b07-8b88-2e70be719178.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 17:23:56 GMT</pubDate>
-            <guid isPermaLink="false">bd2a5662-67f8-43f2-97ba-506329b251b0</guid></item></channel>
+            <guid isPermaLink="false">bd2a5662-67f8-43f2-97ba-506329b251b0</guid></item><item>
+            <title>Breaking Nowe, wstrząsające ustalenia na temat zamachowca z Krakowa. &quot;Twierdził, że to one są winne&quot;</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/krakow/zamach-w-krakowie-nowe-informacje-o-zyciu-i-motywach-michala-o/72712v0</link>
+            <description>Kim tak naprawdę był 24-letni Michał O., który dopuścił się tragicznego ataku w centrum Krakowa, i jakie były jego motywy? Dziennikarze &quot;Uwagi!&quot; TVN i Onetu dotarli do osób z jego otoczenia. Ich relacje odsłaniają niepokojące szczegóły dotyczące codzienności mężczyzny, jego poglądów i zainteresowań.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/9f0960fa-e046-4af2-b9a3-a98d06fcd998.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 19:13:05 GMT</pubDate>
+            <guid isPermaLink="false">8ebb8d1b-80b1-4dc4-8e9e-58226f1199c1</guid></item></channel>
             </rss>
