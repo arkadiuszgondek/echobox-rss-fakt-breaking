@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 19:13:05 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 22:06:42 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Śledczy badają wątek internetowych znajomych zamachowca z Krakowa. Prokurator ujawnia skalę śledztwa</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/zamach-w-krakowie-prokurator-ujawnia-kolejny-watek-sledztwa/p1xft4z</link>
@@ -64,5 +64,11 @@
             <description>Kim tak naprawdę był 24-letni Michał O., który dopuścił się tragicznego ataku w centrum Krakowa, i jakie były jego motywy? Dziennikarze &quot;Uwagi!&quot; TVN i Onetu dotarli do osób z jego otoczenia. Ich relacje odsłaniają niepokojące szczegóły dotyczące codzienności mężczyzny, jego poglądów i zainteresowań.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/9f0960fa-e046-4af2-b9a3-a98d06fcd998.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 19:13:05 GMT</pubDate>
-            <guid isPermaLink="false">8ebb8d1b-80b1-4dc4-8e9e-58226f1199c1</guid></item></channel>
+            <guid isPermaLink="false">8ebb8d1b-80b1-4dc4-8e9e-58226f1199c1</guid></item><item>
+            <title>Breaking Tragiczny finał samopodpalenia w Warszawie. &quot;Serce syna przestało bić&quot;. Matka Eduarda szuka ratownika</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/warszawa/nie-zyje-22-letni-eduard-podpalil-sie-w-warszawie/zzptfkq</link>
+            <description>Tragiczne wieści napłynęły z warszawskiego szpitala, w którym w stanie krytycznym walczył o życie 22-letni Eduard z Ukrainy, który dokonał samopodpalenia w Warszawie. — Wczoraj (poniedziałek, 7 grudnia — przyp. red.) serce naszego syna przestało bić — przekazała zrozpaczona matka młodego mężczyzny w rozmowie z &quot;Faktem&quot;. Bardzo zależy jej, by znaleźć ratownika, który jako pierwszy pomagał jej synowi. — Dał mi więcej czasu z moim dzieckiem — tłumaczy pani Helena.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/d891e3b6-5837-4ad7-a2e5-fc4d65015835.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 22:06:42 GMT</pubDate>
+            <guid isPermaLink="false">9e335be5-71d6-4a08-88e2-b7fb462c9784</guid></item></channel>
             </rss>
