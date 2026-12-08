@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 11:58:12 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 13:31:44 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Źle policzyli głosy w bastionie Nawrockiego. Jest ruch prokuratury</title>
-            <link>https://www.fakt.pl/polityka/komisja-zle-przeliczyla-glosy-karola-nawrockiego-i-rafala-trzaskowskiego/6bgyrk4</link>
-            <description>Prokuratura Okręgowa w Białymstoku zakończyła śledztwo dotyczące nieprawidłowości w liczeniu głosów podczas drugiej tury wyborów prezydenckich w 2025 r. Chodzi o jedną z komisji wyborczych na Podlasiu, gdzie zwyciężył Karol Nawrocki. Zarzuty usłyszało dziewięć osób. Śledczy skierowali do sądu wniosek dotyczący wszystkich podejrzanych.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/4fa086580c9c8c343492c4e9769db2a5.jpg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 06 Dec 2026 13:05:00 GMT</pubDate>
-            <guid isPermaLink="false">60757720-5bb1-4af8-93e4-9dea184f5553</guid></item><item>
             <title>Breaking Marta Nawrocka ruszyła między stoiska. Tak pierwsza dama spędziła mikołajki [ZDJĘCIA]</title>
             <link>https://www.fakt.pl/polityka/marta-nawrocka-na-kiermaszu-dobroczynnym-na-stadionie-narodowym/x2qh597</link>
             <description>Marta Nawrocka w niedzielę (6 grudnia) pojawiła się na Stadionie Narodowym w Warszawie, gdzie odbywa się Międzynarodowy Kiermasz Dobroczynny SHOM. Pierwsza dama objęła wydarzenie honorowym patronatem, a już przed tygodniem zachęcała Polaków do wzięcia w nim udziału. Dochód z kiermaszu zostanie przeznaczony na pomoc potrzebującym.</description>
@@ -58,5 +52,11 @@
             <description>Odmówił im papierosa i trafił do szpitala. We wtorek rano (8 grudnia) na ul. Konstruktorskiej w Warszawie trzej nietrzeźwi mężczyźni zaatakowali 31-latka. Jak ustalił &quot;Fakt&quot;, chwilę wcześniej mieli okraść pobliską Żabkę i grozić ekspedientce. Wszyscy trzej zostali zatrzymani. Policjanci zabezpieczyli &quot;narzędzie przypominające nóż&quot;, ale na razie nie potwierdzają, czy zostało ono użyte.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/16a54d14-a002-47d9-88b0-fffe03fe6258.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 11:58:12 GMT</pubDate>
-            <guid isPermaLink="false">673847d5-84d2-4397-b68a-ab7b1f1f7976</guid></item></channel>
+            <guid isPermaLink="false">673847d5-84d2-4397-b68a-ab7b1f1f7976</guid></item><item>
+            <title>Breaking &quot;Powinien ważyć słowa&quot;. Żurek reaguje na wywiad z Nawrockim</title>
+            <link>https://www.fakt.pl/polityka/karol-nawrocki-mowil-o-sedziach-tk-waldemar-zurek-reaguje/vsx4kz6</link>
+            <description>Karol Nawrocki stwierdził, że Anna Korwin-Piotrowska i inni sędziowie, którzy &quot;naszli&quot; Trybunał Konstytucyjny, chociaż nie złożyli ślubowania w obecności prezydenta, powinni zostać aresztowani. Waldemar Żurek uważa, że głowa państwa &quot;powinna ważyć słowa&quot;.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/d5e25268-5e91-4bdb-9138-aebb2ed5d605.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 13:31:44 GMT</pubDate>
+            <guid isPermaLink="false">fd276c3e-54a4-4ba0-ad31-e0ae090fbf76</guid></item></channel>
             </rss>
