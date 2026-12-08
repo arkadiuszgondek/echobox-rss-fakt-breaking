@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 07 Dec 2026 18:45:00 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 08 Dec 2026 07:00:35 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking W domu w Bronowie rozegrał się dramat. Kobieta walczy o życie. Córki uciekły i wezwały pomoc</title>
             <link>https://www.fakt.pl/wydarzenia/polska/slask/dramat-rodziny-w-bronowie-nie-zyje-mezczyzna-jego-zona-walczy-o-zycie/55tkyj2</link>
@@ -44,7 +44,13 @@
             <title>Breaking Alarmujący wpis Trumpa przed decyzją w sprawie stałej bazy w Polsce. &quot;Wycofam siły z całego świata&quot;</title>
             <link>https://www.fakt.pl/polityka/donald-trump-o-wycofaniu-wojsk-usa-co-ze-stala-baza-w-polsce/7pmqtl8</link>
             <description>Polska wciąż czeka na decyzję Donalda Trumpa w sprawie utworzenia na jej terytorium stałej bazy wojsk amerykańskich. Tymczasem prezydent USA ostrzega przed konsekwencjami ewentualnego zawieszenia działalności administracji federalnej. Wskazał m.in. na przyszłość amerykańskiej obecności wojskowej w Europie. &quot;Będziemy zmuszeni wycofać nasze wojska&quot; — napisał.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/1fdec78ccc9c4530f82a4d8a7f63c9e4.png" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/3f4b4d5b-22af-4c5e-9ba5-7ab7be88d11f.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 07 Dec 2026 18:45:00 GMT</pubDate>
-            <guid isPermaLink="false">e61590fd-a995-4305-a5f5-f74c6c6fa8f3</guid></item></channel>
+            <guid isPermaLink="false">e61590fd-a995-4305-a5f5-f74c6c6fa8f3</guid></item><item>
+            <title>Breaking Trump odpowiada Zełenskiemu. &quot;Nigdy nawet o tym nie pomyślałem&quot;</title>
+            <link>https://www.fakt.pl/polityka/donald-trump-o-braku-zaproszenia-dla-zelenskiego-na-g20-zaskakujace-slowa/d79gyx6</link>
+            <description>Pytany, dlaczego nie zaprosił Wołodymyra Zełenskiego na szczyt G20 w Miami, Donald Trump odpowiedział, że nigdy o tym nie pomyślał. — Ale wiecie, co? Jeśli zakończy tę wojnę, będzie pierwszym zaproszonym — stwierdził.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/ab811b76-5b89-499e-ac4d-349d5390ade2.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 08 Dec 2026 07:00:35 GMT</pubDate>
+            <guid isPermaLink="false">61bdc5d8-cde0-4570-8363-9073eee77e3e</guid></item></channel>
             </rss>
