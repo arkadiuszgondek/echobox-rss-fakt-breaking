@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 08 Dec 2026 22:06:42 GMT</lastBuildDate>
+              <lastBuildDate>Wed, 09 Dec 2026 11:45:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Śledczy badają wątek internetowych znajomych zamachowca z Krakowa. Prokurator ujawnia skalę śledztwa</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/krakow/zamach-w-krakowie-prokurator-ujawnia-kolejny-watek-sledztwa/p1xft4z</link>
-            <description>Internetowi znajomi Michała Oksińskiego znaleźli się w kręgu zainteresowania śledczych — dowiedział się &quot;Fakt&quot;. Prokuratura potwierdza, że bada ten wątek. Miesiąc po zamachu w Krakowie śledczy nadal nie mają pełnego dostępu do telefonu 24-latka. W postępowanie zaangażowanych jest aż pięć służb. — To wydarzenie bez precedensu w Polsce — mówi w rozmowie z &quot;Faktem&quot; prok. Eryk Stasielak.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/43b1fb6d-0116-4d80-920d-46bb4017c721.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Mon, 07 Dec 2026 09:53:22 GMT</pubDate>
-            <guid isPermaLink="false">8ec758ac-e93b-4622-a948-3396b5277125</guid></item><item>
             <title>Breaking W Tatrach znaleziono ciało w rejonie poszukiwań zaginionej turystki. &quot;Trwają czynności&quot;</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/cialo-znalezione-w-tatrach-w-tym-rejonie-zaginela-52-letnia-turystka/2lkvcht</link>
             <description>W rejonie poszukiwań 52-letniej Iwony Rutki w Tatrach znaleziono ciało kobiety. Policja nie potwierdza na razie, czy to ciało zaginionej przed trzema dniami turystki. Wiadomo natomiast, że odpowiada ono rysopisowi zaginionej. — Obecnie wykonujemy czynności na lądowisku. Na miejscu jest grupa oględzinowa i prokurator — powiedział &quot;Faktowi&quot; Roman Wieczorek, rzecznik prasowy policji w Zakopanem.</description>
@@ -67,8 +61,14 @@
             <guid isPermaLink="false">8ebb8d1b-80b1-4dc4-8e9e-58226f1199c1</guid></item><item>
             <title>Breaking Tragiczny finał samopodpalenia w Warszawie. &quot;Serce syna przestało bić&quot;. Matka Eduarda szuka ratownika</title>
             <link>https://www.fakt.pl/wydarzenia/polska/warszawa/nie-zyje-22-letni-eduard-podpalil-sie-w-warszawie/zzptfkq</link>
-            <description>Tragiczne wieści napłynęły z warszawskiego szpitala, w którym w stanie krytycznym walczył o życie 22-letni Eduard z Ukrainy, który dokonał samopodpalenia w Warszawie. — Wczoraj (poniedziałek, 7 grudnia — przyp. red.) serce naszego syna przestało bić — przekazała zrozpaczona matka młodego mężczyzny w rozmowie z &quot;Faktem&quot;. Bardzo zależy jej, by znaleźć ratownika, który jako pierwszy pomagał jej synowi. — Dał mi więcej czasu z moim dzieckiem — tłumaczy pani Helena.</description>
+            <description>Nie żyje 22-letni Eduard z Ukrainy, który pod koniec listopada dokonał samopodpalenia w Warszawie. — Serce syna przestało bić — przekazała &quot;Faktowi&quot; zrozpaczona matka młodego mężczyzny. Bardzo zależy jej teraz, by odnaleźć ratownika, który jako pierwszy pomagał jej synowi. — Dał mi więcej czasu z moim dzieckiem — tłumaczy pani Helena.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/d891e3b6-5837-4ad7-a2e5-fc4d65015835.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 08 Dec 2026 22:06:42 GMT</pubDate>
-            <guid isPermaLink="false">9e335be5-71d6-4a08-88e2-b7fb462c9784</guid></item></channel>
+            <guid isPermaLink="false">9e335be5-71d6-4a08-88e2-b7fb462c9784</guid></item><item>
+            <title>Breaking Myślała, że to prawdziwa rekrutacja. Niepojęte, z kim rozmawiała. Ekspert ostrzega Polaków</title>
+            <link>https://www.fakt.pl/pieniadze/ai-w-rekach-oszustow-stracila-tysiace-na-fikcyjnej-rozmowie-ekspert-ostrzega/ffjectm</link>
+            <description>Przestępcy na coraz większą skalę używają AI, żeby okradać ludzi z pieniędzy i danych. Ekspert bezpieczeństwa, Łukasz Ozimek, przytacza historię swojej koleżanki, która do końca była przekonana, że uczestniczy w prawdziwej rozmowie kwalifikacyjnej. Straciła kilkanaście tys. zł. To niejedyna niewiarygodna sytuacja opowiedziana przez eksperta. To może spotkać każdego, a uchronić można się tylko w jeden sposób.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/cf9dcddf-dac9-4624-bdf8-244e6ae1e022.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Wed, 09 Dec 2026 11:45:00 GMT</pubDate>
+            <guid isPermaLink="false">f182302b-c84a-465c-8990-9a8018b639b9</guid></item></channel>
             </rss>
