@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 10 Dec 2026 10:40:00 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 10 Dec 2026 10:52:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Dramatyczny atak na Mokotowie. Policja zabezpieczyła nóż</title>
-            <link>https://www.fakt.pl/wydarzenia/awantura-w-zabce-i-atak-na-przechodnia-w-warszawie-trzy-osoby-zatrzymane/mftg0qc</link>
-            <description>Odmówił im papierosa i trafił do szpitala. We wtorek rano (8 grudnia) na ul. Konstruktorskiej w Warszawie trzej nietrzeźwi mężczyźni zaatakowali 31-latka. Jak ustalił &quot;Fakt&quot;, chwilę wcześniej mieli okraść pobliską Żabkę i grozić ekspedientce. Wszyscy trzej zostali zatrzymani. Policjanci zabezpieczyli &quot;narzędzie przypominające nóż&quot;, ale na razie nie potwierdzają, czy zostało ono użyte.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/16a54d14-a002-47d9-88b0-fffe03fe6258.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 08 Dec 2026 11:58:12 GMT</pubDate>
-            <guid isPermaLink="false">673847d5-84d2-4397-b68a-ab7b1f1f7976</guid></item><item>
             <title>Breaking &quot;Powinien ważyć słowa&quot;. Żurek reaguje na wywiad z Nawrockim</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-mowil-o-sedziach-tk-waldemar-zurek-reaguje/vsx4kz6</link>
             <description>Karol Nawrocki stwierdził, że Anna Korwin-Piotrowska i inni sędziowie, którzy &quot;naszli&quot; Trybunał Konstytucyjny, chociaż nie złożyli ślubowania w obecności prezydenta, powinni zostać aresztowani. Waldemar Żurek uważa, że głowa państwa &quot;powinna ważyć słowa&quot;.</description>
@@ -56,7 +50,13 @@
             <title>Breaking Jest decyzja komisji Parlamentu Europejskiego w sprawie Mariusza Kamińskiego </title>
             <link>https://www.fakt.pl/polityka/mariusz-kaminski-moze-stracic-immunitet-komisja-pe-zdecydowala/6yx2fg9</link>
             <description>Komisja prawna Parlamentu Europejskiego opowiedziała się za uchyleniem immunitetu Mariuszowi Kamińskiemu. O zgodę na pociągnięcie europosła PiS do odpowiedzialności karnej wystąpił w marcu prokurator generalny Waldemar Żurek. Sprawa dotyczy okresu, w którym polityk kierował CBA.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <enclosure url="http://ocdn.eu/images/pulscms/OGM7MDA_/63e29f62-ce67-4116-955c-0b46e32753f5.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 10 Dec 2026 10:40:00 GMT</pubDate>
-            <guid isPermaLink="false">89c1530a-1255-4da1-8f3a-535ec9aae597</guid></item></channel>
+            <guid isPermaLink="false">89c1530a-1255-4da1-8f3a-535ec9aae597</guid></item><item>
+            <title>Breaking Cichy pogrzeb pana Jerzego. Znamy szczegóły uroczystości</title>
+            <link>https://www.fakt.pl/wydarzenia/pogrzeb-jerzego-z-w-gdansku-znamy-szczegoly-uroczystosci/bqsr17n</link>
+            <description>Znamy szczegóły pogrzebu Jerzego Ż., 82-letniego Gdańszczanina, którego historia stała się jednym z najgłośniejszych tematów kampanii prezydenckiej Karola Nawrockiego. Jak ustalił &quot;Fakt&quot;, mężczyzna zostanie pochowany w piątek, 11 grudnia, w Gdańsku. Uroczystości pogrzebowe rozpoczną się wcześniej mszą żałobną.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/7248e535-cf3e-4271-95d7-8ecc64dbdd28.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 10 Dec 2026 10:52:00 GMT</pubDate>
+            <guid isPermaLink="false">962c8d5b-77f8-4b31-b54d-9e3cc79d547e</guid></item></channel>
             </rss>
