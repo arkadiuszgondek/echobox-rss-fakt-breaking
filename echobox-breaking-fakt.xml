@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Thu, 10 Dec 2026 06:45:00 GMT</lastBuildDate>
+              <lastBuildDate>Thu, 10 Dec 2026 10:40:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Eksperci ostro o groźbie Trumpa. &quot;Nie ma żadnego sensu&quot;</title>
-            <link>https://www.fakt.pl/polityka/trump-grozi-wycofaniem-wojsk-usa-z-europy-eksperci-nie-maja-zludzen/fhhtrgb</link>
-            <description>W poniedziałek Donald Trump zagroził wycofaniem wojsk amerykańskich z całego świata w przypadku przerwy w finansowaniu rządu federalnego. Jim Townsend, były wysoki rangą urzędnik Pentagonu, powiedział Polskiej Agencji Prasowej, że ta groźba &quot;nie ma żadnego sensu&quot;.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/70cf694c-756c-4db3-9cfa-618a0407ddd2.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Tue, 08 Dec 2026 08:31:20 GMT</pubDate>
-            <guid isPermaLink="false">11852388-1cab-47af-9edf-c91bf6d3f4b4</guid></item><item>
             <title>Breaking Dramatyczny atak na Mokotowie. Policja zabezpieczyła nóż</title>
             <link>https://www.fakt.pl/wydarzenia/awantura-w-zabce-i-atak-na-przechodnia-w-warszawie-trzy-osoby-zatrzymane/mftg0qc</link>
             <description>Odmówił im papierosa i trafił do szpitala. We wtorek rano (8 grudnia) na ul. Konstruktorskiej w Warszawie trzej nietrzeźwi mężczyźni zaatakowali 31-latka. Jak ustalił &quot;Fakt&quot;, chwilę wcześniej mieli okraść pobliską Żabkę i grozić ekspedientce. Wszyscy trzej zostali zatrzymani. Policjanci zabezpieczyli &quot;narzędzie przypominające nóż&quot;, ale na razie nie potwierdzają, czy zostało ono użyte.</description>
@@ -52,5 +46,17 @@
             <description>Przestępcy na coraz większą skalę używają AI, żeby okradać ludzi z pieniędzy i danych. Ekspert bezpieczeństwa, Łukasz Ozimek, przytacza historię swojej koleżanki, która do końca była przekonana, że uczestniczy w prawdziwej rozmowie kwalifikacyjnej. Straciła kilkanaście tys. zł. To może spotkać każdego, a uchronić można się tylko w jeden sposób.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/cf9dcddf-dac9-4624-bdf8-244e6ae1e022.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 10 Dec 2026 06:45:00 GMT</pubDate>
-            <guid isPermaLink="false">f182302b-c84a-465c-8990-9a8018b639b9</guid></item></channel>
+            <guid isPermaLink="false">f182302b-c84a-465c-8990-9a8018b639b9</guid></item><item>
+            <title>Breaking Kaczyński grzmiał na miesięcznicy. &quot;Wyeliminowani z życia publicznego i normalnego&quot;</title>
+            <link>https://www.fakt.pl/polityka/jaroslaw-kaczynski-ostro-na-miesiecznicy-smolenskiej-zapowiada-rozliczenia/rrn55sy</link>
+            <description>Jarosław Kaczyński podczas miesięcznicy smoleńskiej odniósł się do osób zakłócających uroczystość pod pomnikiem Ofiar Tragedii Smoleńskiej. W czasie jego przemówienia przez megafon słychać było m.in. okrzyki &quot;hańba&quot;. Prezes PiS zapowiedział, że &quot;przyjdzie czas&quot;, gdy wobec uczestników takich akcji zostaną wyciągnięte konsekwencje. Padły wyjątkowo mocne słowa.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b7b14af1-ea0d-4d43-a275-9f30688ebfb2.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 10 Dec 2026 08:30:00 GMT</pubDate>
+            <guid isPermaLink="false">0a527a26-ddf8-4098-8c16-ae21d88fd082</guid></item><item>
+            <title>Breaking Jest decyzja komisji Parlamentu Europejskiego w sprawie Mariusza Kamińskiego </title>
+            <link>https://www.fakt.pl/polityka/mariusz-kaminski-moze-stracic-immunitet-komisja-pe-zdecydowala/6yx2fg9</link>
+            <description>Komisja prawna Parlamentu Europejskiego opowiedziała się za uchyleniem immunitetu Mariuszowi Kamińskiemu. O zgodę na pociągnięcie europosła PiS do odpowiedzialności karnej wystąpił w marcu prokurator generalny Waldemar Żurek. Sprawa dotyczy okresu, w którym polityk kierował CBA.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Thu, 10 Dec 2026 10:40:00 GMT</pubDate>
+            <guid isPermaLink="false">89c1530a-1255-4da1-8f3a-535ec9aae597</guid></item></channel>
             </rss>
