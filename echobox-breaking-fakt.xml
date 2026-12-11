@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 11 Dec 2026 09:51:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 11 Dec 2026 11:56:30 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wciśniesz jeden przycisk i pieniądze znikają. Ekspert ostrzega przed AI: jest sposób</title>
             <link>https://www.fakt.pl/pieniadze/ai-w-rekach-oszustow-stracila-tysiace-na-fikcyjnej-rozmowie-ekspert-ostrzega/ffjectm</link>
@@ -47,10 +47,22 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/c961f44f-63c1-4fa2-bb97-571d33780457.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 08:54:00 GMT</pubDate>
             <guid isPermaLink="false">9c1e50bd-3a26-4ce5-b766-987c9c5bc3e2</guid></item><item>
-            <title>Breaking Pogrzeb Jerzego Ż. W kościele ogromny wieniec od Karola Nawrockiego</title>
+            <title>Breaking Pogrzeb Jerzego Ż. Karol Nawrocki przyjechał na mszę</title>
             <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/pogrzeb-jerzego-z-w-gdansku-karol-nawrocki-zlozyl-ogromny-wieniec/cn43ycs</link>
-            <description>Na Cmentarzu Łostowickim w Gdańsku zostanie pochowany 82-letni Jerzy Ż., który stał się głównym bohaterem kampanii prezydenckiej Karola Nawrockiego. Pochówek seniora, który ostatnie lata życia spędził w Domu Pomocy Społecznej, został zorganizowany przez prezydenta RP. W kaplicy jest już duży wieniec złożony przez głowę państwa.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/5b51c4bc-5d06-4580-9d46-ac6a5e76b344.jpeg" length="0" type="image/jpeg"/>
+            <description>Na Cmentarzu Łostowickim w Gdańsku został pochowany 79-letni Jerzy Ż., który stał się głównym bohaterem kampanii prezydenckiej Karola Nawrockiego. Pochówek seniora, który ostatnie lata życia spędził w Domu Pomocy Społecznej, został zorganizowany przez prezydenta RP. Karol Nawrocki pojawił się na uroczystościach w obstawie funkcjonariuszy SOP. Nie było z nim pierwszej damy.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/0d078fda-5c62-4505-aa54-9d88a6655a57.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 09:51:00 GMT</pubDate>
-            <guid isPermaLink="false">8ba393b7-e550-4756-ae74-4661a7ec748e</guid></item></channel>
+            <guid isPermaLink="false">8ba393b7-e550-4756-ae74-4661a7ec748e</guid></item><item>
+            <title>Breaking Samopodpalenie Eduarda. Prokuratura odmawia podania wyników badania</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/warszawa/sekcja-zwlok-eduarda-prokuratura-nie-poda-wynikow-rodzina-czeka-na-cialo/meb1ztk</link>
+            <description>Wciąż nie wiadomo, kiedy odbędzie się pogrzeb Eduarda z Ukrainy, który podpalił się w Warszawie i zmarł. Rodzice czekają na wydanie ciała syna. — Trwa sekcja zwłok. O jej wynikach nie będziemy informować — powiedział &quot;Faktowi&quot; prok. Piotr Antoni Skiba z Prokuratury Okręgowej w Warszawie.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/d891e3b6-5837-4ad7-a2e5-fc4d65015835.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 11 Dec 2026 11:05:18 GMT</pubDate>
+            <guid isPermaLink="false">cea09e36-f346-41f7-9837-8658d8efb296</guid></item><item>
+            <title>Breaking ZUS wydał pilny komunikat dla wdów i wdowców. Chodzi o pieniądze</title>
+            <link>https://www.fakt.pl/pieniadze/renta-wdowia-2027-zus-przeliczy-swiadczenia-wazny-komunikat/6qc4399</link>
+            <description>Tysiące wdów i wdowców szykują się na podwyżkę renty wdowiej. Wielu z nich chce iść do ZUS i składać kolejne wnioski, ale urzędnicy apelują: nie ma takiej potrzeby. Od stycznia 2027 r. świadczenia zostaną przeliczone automatycznie, a wyższe wypłaty trafią na konta bez dodatkowych formalności.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/8cbfcde6-5e59-45d3-bfe5-f0233102dd06.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 11 Dec 2026 11:56:30 GMT</pubDate>
+            <guid isPermaLink="false">cc93da15-a76d-4eac-af3c-f9ac70ca7417</guid></item></channel>
             </rss>
