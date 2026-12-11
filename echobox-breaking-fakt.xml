@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 11 Dec 2026 08:15:17 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 11 Dec 2026 08:26:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wciśniesz jeden przycisk i pieniądze znikają. Ekspert ostrzega przed AI: jest sposób</title>
             <link>https://www.fakt.pl/pieniadze/ai-w-rekach-oszustow-stracila-tysiace-na-fikcyjnej-rozmowie-ekspert-ostrzega/ffjectm</link>
@@ -29,16 +29,16 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/7248e535-cf3e-4271-95d7-8ecc64dbdd28.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Thu, 10 Dec 2026 10:52:00 GMT</pubDate>
             <guid isPermaLink="false">962c8d5b-77f8-4b31-b54d-9e3cc79d547e</guid></item><item>
-            <title>Breaking Zimowy armagedon w Polsce! Tu w nocy było najgorzej. IMGW alarmuje: to jeszcze nie koniec</title>
-            <link>https://www.fakt.pl/wydarzenia/pogoda/pogoda-w-polsce-zaskoczyla-kierowcow-sliskie-drogi-i-sniezyce-na-wschodzie/jldsxtp</link>
-            <description>Piątek, 11 grudnia, przyniósł kolejne uderzenie zimowej pogody. W minioną noc przez Polskę przeszły opady deszczu, deszczu ze śniegiem i śniegu, a w niektórych regionach przybyło nawet kilkanaście centymetrów białego puchu. Niebezpiecznie było również na drogach. Dziś pogoda nadal nie odpuści, a silny wiatr w górach może osiągać w porywach nawet 100 km na godz.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/a460d747-3241-4009-8a56-85815d4a912b.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Fri, 11 Dec 2026 05:16:00 GMT</pubDate>
-            <guid isPermaLink="false">2d9fcb7b-e4f1-4fe8-bf11-ec06a64d1609</guid></item><item>
             <title>Breaking Bliski współpracownik żony Ziobry zatrzymany przez CBA</title>
             <link>https://www.fakt.pl/polityka/afera-funduszu-sprawiedliwosci-cba-zatrzymalo-milosza-h-to-wspolpracownik-patrycji/62b0c80</link>
             <description>Współpracownik Patrycji Koteckiej Ziobro Miłosz H. został zatrzymany przez funkcjonariuszy CBA — podała 11 grudnia &quot;Rzeczpospolita&quot;. Razem z nim zarzuty usłyszał Mariusz B., a sprawa dotyczy afery Funduszu Sprawiedliwości. Sąd zgodził się na poręczenia majątkowe, a prokuratura złożyła odwołanie.</description>
             <enclosure url="http://ocdn.eu/images/pulscms/NTc7MDA_/b0947eda-50d2-46c3-ac55-6f250bc01922.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 08:15:17 GMT</pubDate>
-            <guid isPermaLink="false">701c05f0-a577-42ed-b06b-5d96860caeb8</guid></item></channel>
+            <guid isPermaLink="false">701c05f0-a577-42ed-b06b-5d96860caeb8</guid></item><item>
+            <title>Breaking Zimowy armagedon w Polsce! Tu w nocy było najgorzej. IMGW alarmuje: to jeszcze nie koniec</title>
+            <link>https://www.fakt.pl/wydarzenia/pogoda/pogoda-w-polsce-zaskoczyla-kierowcow-sliskie-drogi-i-sniezyce-na-wschodzie/jldsxtp</link>
+            <description>Piątek, 11 grudnia, przyniósł kolejne uderzenie zimowej pogody. W minioną noc przez Polskę przeszły opady deszczu, deszczu ze śniegiem i śniegu, a w niektórych regionach przybyło nawet kilkanaście centymetrów białego puchu. Niebezpiecznie było również na drogach. Dziś pogoda nadal nie odpuści, a silny wiatr w górach może osiągać w porywach nawet 100 km na godz.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/483d892e-1c52-4a42-8759-21e81939b6a4.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 11 Dec 2026 08:26:00 GMT</pubDate>
+            <guid isPermaLink="false">2d9fcb7b-e4f1-4fe8-bf11-ec06a64d1609</guid></item></channel>
             </rss>
