@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 11 Dec 2026 11:56:30 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 11 Dec 2026 13:14:53 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wciśniesz jeden przycisk i pieniądze znikają. Ekspert ostrzega przed AI: jest sposób</title>
             <link>https://www.fakt.pl/pieniadze/ai-w-rekach-oszustow-stracila-tysiace-na-fikcyjnej-rozmowie-ekspert-ostrzega/ffjectm</link>
@@ -50,7 +50,7 @@
             <title>Breaking Pogrzeb Jerzego Ż. Karol Nawrocki przyjechał na mszę</title>
             <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/pogrzeb-jerzego-z-w-gdansku-karol-nawrocki-zlozyl-ogromny-wieniec/cn43ycs</link>
             <description>Na Cmentarzu Łostowickim w Gdańsku został pochowany 79-letni Jerzy Ż., który stał się głównym bohaterem kampanii prezydenckiej Karola Nawrockiego. Pochówek seniora, który ostatnie lata życia spędził w Domu Pomocy Społecznej, został zorganizowany przez prezydenta RP. Karol Nawrocki pojawił się na uroczystościach w obstawie funkcjonariuszy SOP. Nie było z nim pierwszej damy.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/0d078fda-5c62-4505-aa54-9d88a6655a57.jpeg" length="0" type="image/jpeg"/>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/44ba515e-e4d4-4751-8aab-9b1138f31e40.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 09:51:00 GMT</pubDate>
             <guid isPermaLink="false">8ba393b7-e550-4756-ae74-4661a7ec748e</guid></item><item>
             <title>Breaking Samopodpalenie Eduarda. Prokuratura odmawia podania wyników badania</title>
@@ -64,5 +64,11 @@
             <description>Tysiące wdów i wdowców szykują się na podwyżkę renty wdowiej. Wielu z nich chce iść do ZUS i składać kolejne wnioski, ale urzędnicy apelują: nie ma takiej potrzeby. Od stycznia 2027 r. świadczenia zostaną przeliczone automatycznie, a wyższe wypłaty trafią na konta bez dodatkowych formalności.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/8cbfcde6-5e59-45d3-bfe5-f0233102dd06.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 11:56:30 GMT</pubDate>
-            <guid isPermaLink="false">cc93da15-a76d-4eac-af3c-f9ac70ca7417</guid></item></channel>
+            <guid isPermaLink="false">cc93da15-a76d-4eac-af3c-f9ac70ca7417</guid></item><item>
+            <title>Breaking Co dalej z nocą prohibicją? Jest decyzja prezydenta</title>
+            <link>https://www.fakt.pl/polityka/karol-nawrocki-zdecydowal-w-sprawie-dziewieciu-ustaw-w-tym-o-nocnej-prohibicji/wjt6hm4</link>
+            <description>Prezydent Karol Nawrocki 11 grudnia ogłosił decyzję w sprawie dziewięciu ustaw, które w ostatnich tygodniach trafiły na jego biurko. Chodziło o prawo dotyczące m.in. zabezpieczeniu społecznym osób wykonujących zawód artystyczny oraz nocnej prohibicji.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/3bfa88f9-3b8b-4c1e-9fd6-8d124197ce7f.png" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 11 Dec 2026 13:14:53 GMT</pubDate>
+            <guid isPermaLink="false">4d4abef8-51ee-4d10-8489-95d68b221ad1</guid></item></channel>
             </rss>
