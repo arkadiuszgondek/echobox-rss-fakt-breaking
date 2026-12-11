@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Fri, 11 Dec 2026 08:54:00 GMT</lastBuildDate>
+              <lastBuildDate>Fri, 11 Dec 2026 09:51:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wciśniesz jeden przycisk i pieniądze znikają. Ekspert ostrzega przed AI: jest sposób</title>
             <link>https://www.fakt.pl/pieniadze/ai-w-rekach-oszustow-stracila-tysiace-na-fikcyjnej-rozmowie-ekspert-ostrzega/ffjectm</link>
@@ -46,5 +46,11 @@
             <description>Poważne utrudnienia dla kierowców podróżujących drogą ekspresową S6 w województwie zachodniopomorskim. Na wysokości miejscowości Gorawino zderzyły się trzy pojazdy, w tym samochód ciężarowy. Jezdnia w kierunku Szczecina jest całkowicie nieprzejezdna.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/c961f44f-63c1-4fa2-bb97-571d33780457.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Fri, 11 Dec 2026 08:54:00 GMT</pubDate>
-            <guid isPermaLink="false">9c1e50bd-3a26-4ce5-b766-987c9c5bc3e2</guid></item></channel>
+            <guid isPermaLink="false">9c1e50bd-3a26-4ce5-b766-987c9c5bc3e2</guid></item><item>
+            <title>Breaking Pogrzeb Jerzego Ż. W kościele ogromny wieniec od Karola Nawrockiego</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/trojmiasto/pogrzeb-jerzego-z-w-gdansku-karol-nawrocki-zlozyl-ogromny-wieniec/cn43ycs</link>
+            <description>Na Cmentarzu Łostowickim w Gdańsku zostanie pochowany 82-letni Jerzy Ż., który stał się głównym bohaterem kampanii prezydenckiej Karola Nawrockiego. Pochówek seniora, który ostatnie lata życia spędził w Domu Pomocy Społecznej, został zorganizowany przez prezydenta RP. W kaplicy jest już duży wieniec złożony przez głowę państwa.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/5b51c4bc-5d06-4580-9d46-ac6a5e76b344.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Fri, 11 Dec 2026 09:51:00 GMT</pubDate>
+            <guid isPermaLink="false">8ba393b7-e550-4756-ae74-4661a7ec748e</guid></item></channel>
             </rss>
