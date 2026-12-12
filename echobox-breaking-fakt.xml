@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sat, 12 Dec 2026 11:02:43 GMT</lastBuildDate>
+              <lastBuildDate>Sat, 12 Dec 2026 14:37:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Media: bliski współpracownik żony Ziobry zatrzymany przez CBA</title>
             <link>https://www.fakt.pl/polityka/afera-funduszu-sprawiedliwosci-cba-zatrzymalo-milosza-h-to-wspolpracownik-patrycji/62b0c80</link>
@@ -53,10 +53,22 @@
             <enclosure url="https://ocdn.eu/pulscms/MDA_/0ade5b92-66ed-44f9-95a3-6ea9df2b2363.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sat, 12 Dec 2026 08:11:49 GMT</pubDate>
             <guid isPermaLink="false">105be7f3-c144-4f8e-9f76-b943a55c6518</guid></item><item>
+            <title>Breaking Tusk z apelem do Polaków. Pokazał, jak spędza mroźny poranek</title>
+            <link>https://www.fakt.pl/polityka/donald-tusk-opublikowal-nagranie-o-poranku-zwrocil-sie-do-polakow/d67yzq7</link>
+            <description>W Polsce coraz wyraźniej daje o sobie znać zimowa aura. W wielu miejscach pojawił się już śnieg, a temperatury przypominają o zbliżającej się najchłodniejszej porze roku. Do panujących warunków pogodowych odniósł się Donald Tusk. Premier zachęca Polaków, by mimo chłodu nie rezygnowali z aktywności fizycznej.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/4f288df8-4cfe-4db8-a4b8-7935ee0b591c.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sat, 12 Dec 2026 10:07:44 GMT</pubDate>
+            <guid isPermaLink="false">345516a1-0e8c-4bbf-9bad-f4ab2789a7d1</guid></item><item>
             <title>Breaking Prezydent Nawrocki leci na szczyt G20. Pałac wskazał najważniejsze cele</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-leci-na-szczyt-g20-palac-wskazal-najwazniejsze-cele/2257z8c</link>
-            <description>Prezydent Karol Nawrocki weźmie udział w szczycie przywódców państw grupy G20 w Miami na Florydzie. Przed wylotem głowy państwa do Stanów Zjednoczonych głos zabrał rzecznik prezydenta Rafał Leśkiewicz, który wskazał najważniejsze cele wizyty.</description>
+            <description>Prezydent Karol Nawrocki weźmie udział w szczycie przywódców państw grupy G20 w Miami na Florydzie. Przed wylotem głowy państwa do Stanów Zjednoczonych głos zabrał rzecznik prezydenta Rafał Leśkiewicz, który wskazał najważniejsze cele wizyty. Podczas historycznego szczytu prezydentowi towarzyszyć będzie &quot;Fakt&quot;. Według ustaleń naszej redakcji Karol Nawrocki zatrzyma się w luksusowym hotelu Elser, położonym w samym sercu Miami.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/aab7b0c9-40d7-4596-b57a-203b6d8ad5e7.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sat, 12 Dec 2026 11:02:43 GMT</pubDate>
-            <guid isPermaLink="false">e08cede6-e369-4ec5-b960-f6c547e5f610</guid></item></channel>
+            <guid isPermaLink="false">e08cede6-e369-4ec5-b960-f6c547e5f610</guid></item><item>
+            <title>Breaking Brak narkotyków, alkoholu i śladów walki. Mimo to 19-latek nie żyje. Zaskakujące ustalenia ze Świnoujścia</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/swinoujscie-cialo-19-latka-w-apartamencie-policja-zatrzymala-trzech-mlodych-mezczyzn/hwgs6rn</link>
+            <description>W apartamencie przy ul. Bogusławskiego w Świnoujściu (woj. zachodniopomorskie) znaleziono ciało 19-letniego mężczyzny. Policja zatrzymała trzech młodych mężczyzn, którzy wcześniej przebywali z nim w lokalu. — Partnerka przyszła do apartamentu, gdzie zastała swojego partnera bez oznak życia. Kobieta przekazała nam informacje, dzięki którym dotarliśmy do tych mężczyzn pod adresami ich zamieszkania — mówi w rozmowie z &quot;Faktem&quot; mł. asp. Alicja Biernat, oficer prasowa Komendy Miejskiej Policji w Świnoujściu.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/8d3483d3-52b3-4698-92fc-d14e6ae2777e.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sat, 12 Dec 2026 14:37:00 GMT</pubDate>
+            <guid isPermaLink="false">63b4a901-c57c-477d-87dc-05c056a54909</guid></item></channel>
             </rss>
