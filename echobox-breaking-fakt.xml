@@ -3,20 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sat, 12 Dec 2026 08:11:49 GMT</lastBuildDate>
+              <lastBuildDate>Sat, 12 Dec 2026 11:02:43 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Jest decyzja komisji Parlamentu Europejskiego w sprawie Mariusza Kamińskiego </title>
-            <link>https://www.fakt.pl/polityka/mariusz-kaminski-moze-stracic-immunitet-komisja-pe-zdecydowala/6yx2fg9</link>
-            <description>Komisja prawna Parlamentu Europejskiego opowiedziała się za uchyleniem immunitetu Mariuszowi Kamińskiemu. O zgodę na pociągnięcie europosła PiS do odpowiedzialności karnej wystąpił w marcu prokurator generalny Waldemar Żurek. Sprawa dotyczy okresu, w którym polityk kierował CBA.</description>
-            <enclosure url="http://ocdn.eu/images/pulscms/OGM7MDA_/63e29f62-ce67-4116-955c-0b46e32753f5.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Thu, 10 Dec 2026 10:40:00 GMT</pubDate>
-            <guid isPermaLink="false">89c1530a-1255-4da1-8f3a-535ec9aae597</guid></item><item>
-            <title>Breaking Cichy pogrzeb pana Jerzego. Znamy szczegóły uroczystości</title>
-            <link>https://www.fakt.pl/wydarzenia/pogrzeb-jerzego-z-w-gdansku-znamy-szczegoly-uroczystosci/bqsr17n</link>
-            <description>Znamy szczegóły pogrzebu Jerzego Ż., 82-letniego Gdańszczanina, którego historia stała się jednym z najgłośniejszych tematów kampanii prezydenckiej Karola Nawrockiego. Jak ustalił &quot;Fakt&quot;, mężczyzna zostanie pochowany w piątek, 11 grudnia, w Gdańsku. Uroczystości pogrzebowe rozpoczną się wcześniej mszą żałobną.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/7248e535-cf3e-4271-95d7-8ecc64dbdd28.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Thu, 10 Dec 2026 10:52:00 GMT</pubDate>
-            <guid isPermaLink="false">962c8d5b-77f8-4b31-b54d-9e3cc79d547e</guid></item><item>
             <title>Breaking Media: bliski współpracownik żony Ziobry zatrzymany przez CBA</title>
             <link>https://www.fakt.pl/polityka/afera-funduszu-sprawiedliwosci-cba-zatrzymalo-milosza-h-to-wspolpracownik-patrycji/62b0c80</link>
             <description>Współpracownik Patrycji Koteckiej Ziobro Miłosz H. został zatrzymany przez funkcjonariuszy CBA — podała 11 grudnia &quot;Rzeczpospolita&quot;. Razem z nim zarzuty usłyszał Mariusz B., a sprawa dotyczy afery Funduszu Sprawiedliwości. Sąd zgodził się na poręczenia majątkowe, a prokuratura złożyła odwołanie.</description>
@@ -64,5 +52,11 @@
             <description>Prezydent Karol Nawrocki wraz z małżonką Martą włączyli się w akcję &quot;Szlachetna Paczka&quot;. Para prezydencka przygotowała prezenty dla potrzebującej rodziny, która w wyniku pożaru straciła dom.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/0ade5b92-66ed-44f9-95a3-6ea9df2b2363.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sat, 12 Dec 2026 08:11:49 GMT</pubDate>
-            <guid isPermaLink="false">105be7f3-c144-4f8e-9f76-b943a55c6518</guid></item></channel>
+            <guid isPermaLink="false">105be7f3-c144-4f8e-9f76-b943a55c6518</guid></item><item>
+            <title>Breaking Prezydent Nawrocki leci na szczyt G20. Pałac wskazał najważniejsze cele</title>
+            <link>https://www.fakt.pl/polityka/karol-nawrocki-leci-na-szczyt-g20-palac-wskazal-najwazniejsze-cele/2257z8c</link>
+            <description>Prezydent Karol Nawrocki weźmie udział w szczycie przywódców państw grupy G20 w Miami na Florydzie. Przed wylotem głowy państwa do Stanów Zjednoczonych głos zabrał rzecznik prezydenta Rafał Leśkiewicz, który wskazał najważniejsze cele wizyty.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/aab7b0c9-40d7-4596-b57a-203b6d8ad5e7.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Sat, 12 Dec 2026 11:02:43 GMT</pubDate>
+            <guid isPermaLink="false">e08cede6-e369-4ec5-b960-f6c547e5f610</guid></item></channel>
             </rss>
