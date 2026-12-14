@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 12:22:12 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 15:08:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Ciało w apartamencie w Świnoujściu. Brak śladów walki, mimo to 19-latek nie żyje</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/swinoujscie-cialo-19-latka-w-apartamencie-policja-zatrzymala-trzech-mlodych-mezczyzn/hwgs6rn</link>
-            <description>W apartamencie przy ul. Bogusławskiego w Świnoujściu (woj. zachodniopomorskie) znaleziono ciało 19-letniego mężczyzny. — Partnerka przyszła do apartamentu, gdzie zastała swojego partnera bez oznak życia. Kobieta przekazała nam informacje, dzięki którym dotarliśmy do trzech mężczyzn pod adresami ich zamieszkania — mówi w rozmowie z &quot;Faktem&quot; mł. asp. Alicja Biernat, oficer prasowa Komendy Miejskiej Policji w Świnoujściu.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/8d3483d3-52b3-4698-92fc-d14e6ae2777e.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 12 Dec 2026 14:37:00 GMT</pubDate>
-            <guid isPermaLink="false">63b4a901-c57c-477d-87dc-05c056a54909</guid></item><item>
             <title>Breaking O 21 wyszła z pensjonatu, 45 minut później Julię nagrały kamery. Teraz takie informacje</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/zaginiecie-22-letniej-julii-sikorskiej-w-zakopanem-policja-prosi-o-pilny-kontakt/zlrt1xw</link>
             <description>W Zakopanem (woj. małopolskie) trwały poszukiwania 22-letniej Julii. Kobieta opuściła pensjonat w piątek, 11 grudnia, wieczorem i nie dawała znaku życia. Teraz policjanci przekazali nowe informacje. 22-latka została odnaleziona cała i zdrowa w Rabce-Zdroju.</description>
@@ -52,5 +46,17 @@
             <description>Oblodzona sieć trakcyjna zakłóciła w poniedziałek rano ruch pociągów na Dolnym Śląsku. Pasażerowie muszą liczyć się z odwołanymi kursami i dużymi opóźnieniami. Na części tras przewoźnik uruchomił autobusy zastępcze. W rozmowie z Fakt.pl rzecznik Kolei Dolnośląskich wyjaśnił, że choć sytuacja się poprawia, to utrudnienia mogą wystąpić do końca dnia.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/6f5e334f-19c5-4eb7-9794-3a5edb42b802.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 12:22:12 GMT</pubDate>
-            <guid isPermaLink="false">bc608472-b81f-4d5c-bcf8-ed2bac031afb</guid></item></channel>
+            <guid isPermaLink="false">bc608472-b81f-4d5c-bcf8-ed2bac031afb</guid></item><item>
+            <title>Breaking Śmierć pana Jerzego. Co ze sprawą kawalerki? Prokuratura czeka na ruch prezydenta</title>
+            <link>https://www.fakt.pl/polityka/kawalerka-pana-jerzego-prokuratura-czeka-na-ruch-prezydenta-karola-nawrockiego/4fqsf7c</link>
+            <description>Śmierć Jerzego Ż. nie kończy śledztwa w sprawie kawalerki, którą przejął Karol Nawrocki. Prokuratura chce przesłuchać prezydenta w charakterze świadka. Na razie jednak nie ma odpowiedzi ze strony głowy państwa.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/785409f5-1113-4917-92e5-22e6d279ecfd.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 12:28:33 GMT</pubDate>
+            <guid isPermaLink="false">27207a3f-ca9d-4e91-8f79-c893ea085ab5</guid></item><item>
+            <title>Breaking Pilne ostrzeżenia dla większości kraju. Zacznie się o 22.00</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/ostrzezenia-pogodowe-dla-13-wojewodztw-zacznie-sie-o-22/bt0tn6g</link>
+            <description>Niemal cała Polska na żółto. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia pierwszego stopnia dla trzynastu województw. W większości kraju wystąpią marznące opady i intensywne opady śniegu, a temperatura spadnie mocno poniżej zera. Najtrudniejsze mają być już najbliższe godziny.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/2944298c-d387-4227-834d-239541f28f0c.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 15:08:00 GMT</pubDate>
+            <guid isPermaLink="false">60750428-47d9-4d3b-a7b5-bf6cb9daac57</guid></item></channel>
             </rss>
