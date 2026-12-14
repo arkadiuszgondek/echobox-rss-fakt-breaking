@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 15:08:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 18:45:23 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking O 21 wyszła z pensjonatu, 45 minut później Julię nagrały kamery. Teraz takie informacje</title>
             <link>https://www.fakt.pl/wydarzenia/polska/krakow/zaginiecie-22-letniej-julii-sikorskiej-w-zakopanem-policja-prosi-o-pilny-kontakt/zlrt1xw</link>
@@ -58,5 +58,11 @@
             <description>Niemal cała Polska na żółto. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia pierwszego stopnia dla trzynastu województw. W większości kraju wystąpią marznące opady i intensywne opady śniegu, a temperatura spadnie mocno poniżej zera. Najtrudniejsze mają być już najbliższe godziny.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/2944298c-d387-4227-834d-239541f28f0c.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 15:08:00 GMT</pubDate>
-            <guid isPermaLink="false">60750428-47d9-4d3b-a7b5-bf6cb9daac57</guid></item></channel>
+            <guid isPermaLink="false">60750428-47d9-4d3b-a7b5-bf6cb9daac57</guid></item><item>
+            <title>Breaking Cały świat widział, jak ratowali żubry z bagna. Teraz sami proszą o pomoc</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/akcja-ratowania-zubrow-przyrodnicy-sami-potrzebuja-pomocy/gdb3r1r</link>
+            <description>Przyrodnicy, którzy razem ze strażakami i leśnikami ratowali żubry pod Mirosławcem w Zachodniopomorskiem, proszą o wsparcie. Akcję pokazały media na całym świecie. Teraz opiekunowie zwierząt chcą wykorzystać to zainteresowanie, by zdobyć fundusze na codzienną pracę.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/359f9641-a52e-4527-9ff7-3eb3f682dbbf.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 18:45:23 GMT</pubDate>
+            <guid isPermaLink="false">e358c5d3-2030-42f6-81b6-f4a41658e2a2</guid></item></channel>
             </rss>
