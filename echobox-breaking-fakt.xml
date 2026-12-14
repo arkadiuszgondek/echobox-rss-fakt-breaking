@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 10:21:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 12:22:12 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Ciało w apartamencie w Świnoujściu. Brak śladów walki, mimo to 19-latek nie żyje</title>
             <link>https://www.fakt.pl/wydarzenia/polska/szczecin/swinoujscie-cialo-19-latka-w-apartamencie-policja-zatrzymala-trzech-mlodych-mezczyzn/hwgs6rn</link>
@@ -46,5 +46,11 @@
             <description>Szczątki 30-letniej Jowity Zielińskiej odnaleziono po dwóch latach poszukiwań w płytkim grobie w lesie w Lisinach (woj. kujawsko-pomorskie), zaledwie 500 m od jej domu. Wokół śmierci kobiety wciąż więcej jest pytań niż odpowiedzi. Teraz, jak ustaliła Wirtualna Polska, Biuro Spraw Wewnętrznych Policji wzięło pod lupę działania funkcjonariuszy z Rypina. Okazuje się, że mieli oni m.in. wyrzucić do śmieci ubrania, na których mogło znajdować się DNA sprawcy.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/e25fa4f0-578c-4583-b748-a06fa73a0ba1.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 10:21:00 GMT</pubDate>
-            <guid isPermaLink="false">c5900b10-8fa1-4c6d-b574-381cdb59f5d2</guid></item></channel>
+            <guid isPermaLink="false">c5900b10-8fa1-4c6d-b574-381cdb59f5d2</guid></item><item>
+            <title>Breaking Atak zimy na sieć kolejową. Opóźnienia i odwołane pociągi. Problemy w całym regionie</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/wroclaw/oblodzona-siec-paralizuje-kolej-na-dolnym-slasku-opoznienia-pociagow/jp2ghzp</link>
+            <description>Oblodzona sieć trakcyjna zakłóciła w poniedziałek rano ruch pociągów na Dolnym Śląsku. Pasażerowie muszą liczyć się z odwołanymi kursami i dużymi opóźnieniami. Na części tras przewoźnik uruchomił autobusy zastępcze. W rozmowie z Fakt.pl rzecznik Kolei Dolnośląskich wyjaśnił, że choć sytuacja się poprawia, to utrudnienia mogą wystąpić do końca dnia.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/6f5e334f-19c5-4eb7-9794-3a5edb42b802.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 12:22:12 GMT</pubDate>
+            <guid isPermaLink="false">bc608472-b81f-4d5c-bcf8-ed2bac031afb</guid></item></channel>
             </rss>
