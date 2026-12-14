@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 06:18:16 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 08:10:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Wyjątkowy gest Nawrockich. Wsparli rodzinę po wielkiej tragedii</title>
-            <link>https://www.fakt.pl/polityka/prezydent-karol-nawrocki-z-zona-pomogli-rodzinie-po-tragedii/er8gfcv</link>
-            <description>Prezydent Karol Nawrocki wraz z małżonką Martą włączyli się w akcję &quot;Szlachetna Paczka&quot;. Para prezydencka przygotowała prezenty dla potrzebującej rodziny, która w wyniku pożaru straciła dom.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/0ade5b92-66ed-44f9-95a3-6ea9df2b2363.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 12 Dec 2026 08:11:49 GMT</pubDate>
-            <guid isPermaLink="false">105be7f3-c144-4f8e-9f76-b943a55c6518</guid></item><item>
             <title>Breaking Tusk z apelem do Polaków. Pokazał, jak spędza mroźny poranek</title>
             <link>https://www.fakt.pl/polityka/donald-tusk-opublikowal-nagranie-o-poranku-zwrocil-sie-do-polakow/d67yzq7</link>
             <description>W Polsce coraz wyraźniej daje o sobie znać zimowa aura. W wielu miejscach pojawił się już śnieg, a temperatury przypominają o zbliżającej się najchłodniejszej porze roku. Do panujących warunków pogodowych odniósł się Donald Tusk. Premier zachęca Polaków, by mimo chłodu nie rezygnowali z aktywności fizycznej.</description>
@@ -46,5 +40,11 @@
             <description>Karol Nawrocki pojechał do USA, gdzie weźmie udział w szczycie państw G20. Wcześniej jednak spotkał się z przedstawicielami polskiego biznesu na tarasie Lawn Deck.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/9f6c1030-b785-4c3e-b99d-628c308865be.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 06:18:16 GMT</pubDate>
-            <guid isPermaLink="false">b45cbb4f-707d-4038-8cb3-936d0e428696</guid></item></channel>
+            <guid isPermaLink="false">b45cbb4f-707d-4038-8cb3-936d0e428696</guid></item><item>
+            <title>Breaking Śnieg zasypie część Polski. Na radarze widać dwie niebezpieczne strefy opadów</title>
+            <link>https://www.fakt.pl/wydarzenia/pogoda/artyczne-powietrze-nad-polska-gdzie-pojawia-sie-najwieksze-opady-sniegu/tmnw5hp</link>
+            <description>Poniedziałek przyniesie kolejne opady śniegu, a na mapach pogodowych widać dwie wyraźne strefy, które obejmą różne części kraju. Lokalnie może zrobić się naprawdę biało, a intensywniejsze opady mogą utrudnić widoczność na drogach. Synoptycy ostrzegają, że miejscami pokrywa śnieżna zwiększy się nawet o 10 centymetrów.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/2ce90680-dc52-444d-9af8-9f7df02d7e30.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 08:10:00 GMT</pubDate>
+            <guid isPermaLink="false">228e1feb-65f0-4796-8f6d-e5534440008e</guid></item></channel>
             </rss>
