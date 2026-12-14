@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Sun, 13 Dec 2026 15:46:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 06:18:16 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking Wyjątkowy gest Nawrockich. Wsparli rodzinę po wielkiej tragedii</title>
             <link>https://www.fakt.pl/polityka/prezydent-karol-nawrocki-z-zona-pomogli-rodzinie-po-tragedii/er8gfcv</link>
@@ -37,8 +37,14 @@
             <guid isPermaLink="false">6eb3e982-d991-466d-a9a7-7f80be4ff080</guid></item><item>
             <title>Breaking MSZ przekazało tragiczne wieści po wypadku Flixbusa. Chodzi o pasażerów z Polski</title>
             <link>https://www.fakt.pl/wydarzenia/wypadek-flixbusa-na-autostradzie-a24-polak-nie-zyje-sa-ranni/1wzzdmj</link>
-            <description>Tragiczne wieści po wypadku Flixbusa na niemieckiej autostradzie A24. Jeden obywatel Polski zginął, kolejny przebywa w szpitalu w stanie ciężkim, a kilku innych odniosło lekkie obrażenia. Najnowszy bilans przekazał rzecznik MSZ Maciej Wiewiór.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <description>Tragiczne wieści po wypadku Flixbusa na niemieckiej autostradzie A24. Jeden obywatel Polski zginął, kolejny przebywa w szpitalu w stanie ciężkim, a kilku innych odniosło lekkie obrażenia. Najnowszy bilans przekazał w rozmowie z &quot;Faktem&quot; rzecznik MSZ Maciej Wewiór.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/30e36503-4fa3-437d-8b1b-c6a8b1fd00d2.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Sun, 13 Dec 2026 15:46:00 GMT</pubDate>
-            <guid isPermaLink="false">6be72499-606f-4609-8a57-c36e34e43ca3</guid></item></channel>
+            <guid isPermaLink="false">6be72499-606f-4609-8a57-c36e34e43ca3</guid></item><item>
+            <title>Breaking Karol Nawrocki w USA. Przed szczytem G20 wziął udział w ważnym spotkaniu</title>
+            <link>https://www.fakt.pl/polityka/karol-nawrocki-w-usa-przed-szczytem-g20-prezydent-odbyl-wazne-spotkanie/k8f85qt</link>
+            <description>Karol Nawrocki pojechał do USA, gdzie weźmie udział w szczycie państw G20. Wcześniej jednak spotkał się z przedstawicielami polskiego biznesu na tarasie Lawn Deck.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/9f6c1030-b785-4c3e-b99d-628c308865be.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 06:18:16 GMT</pubDate>
+            <guid isPermaLink="false">b45cbb4f-707d-4038-8cb3-936d0e428696</guid></item></channel>
             </rss>
