@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 09:55:45 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 10:21:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Prezydent Nawrocki leci na szczyt G20. Pałac wskazał najważniejsze cele</title>
-            <link>https://www.fakt.pl/polityka/karol-nawrocki-leci-na-szczyt-g20-palac-wskazal-najwazniejsze-cele/2257z8c</link>
-            <description>Prezydent Karol Nawrocki weźmie udział w szczycie przywódców państw grupy G20 w Miami na Florydzie. Przed wylotem głowy państwa do Stanów Zjednoczonych głos zabrał rzecznik prezydenta Rafał Leśkiewicz, który wskazał najważniejsze cele wizyty. Podczas historycznego szczytu prezydentowi towarzyszyć będzie &quot;Fakt&quot;. Według ustaleń naszej redakcji Karol Nawrocki zatrzyma się w luksusowym hotelu Elser, położonym w samym sercu Miami.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/aab7b0c9-40d7-4596-b57a-203b6d8ad5e7.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 12 Dec 2026 11:02:43 GMT</pubDate>
-            <guid isPermaLink="false">e08cede6-e369-4ec5-b960-f6c547e5f610</guid></item><item>
             <title>Breaking Ciało w apartamencie w Świnoujściu. Brak śladów walki, mimo to 19-latek nie żyje</title>
             <link>https://www.fakt.pl/wydarzenia/polska/szczecin/swinoujscie-cialo-19-latka-w-apartamencie-policja-zatrzymala-trzech-mlodych-mezczyzn/hwgs6rn</link>
             <description>W apartamencie przy ul. Bogusławskiego w Świnoujściu (woj. zachodniopomorskie) znaleziono ciało 19-letniego mężczyzny. — Partnerka przyszła do apartamentu, gdzie zastała swojego partnera bez oznak życia. Kobieta przekazała nam informacje, dzięki którym dotarliśmy do trzech mężczyzn pod adresami ich zamieszkania — mówi w rozmowie z &quot;Faktem&quot; mł. asp. Alicja Biernat, oficer prasowa Komendy Miejskiej Policji w Świnoujściu.</description>
@@ -46,5 +40,11 @@
             <description>— Czas świąt to moment, który poświęcam na wyciszenie się od codziennego zgiełku i uczczenie pamięci moich najbliższych — powiedział Jarosław Kaczyński. Prezes PiS zdradził również, jak zamierza spędzić świąteczną przerwę.</description>
             <enclosure url="http://ocdn.eu/images/pulscms/ODE7MDA_/925a12fc-aea5-46b4-bb80-4f07237a3d4e.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 09:55:45 GMT</pubDate>
-            <guid isPermaLink="false">9212e31a-e753-40b8-a878-0a43f31d4b9d</guid></item></channel>
+            <guid isPermaLink="false">9212e31a-e753-40b8-a878-0a43f31d4b9d</guid></item><item>
+            <title>Breaking Śmierć Jowity Zielińskiej. &quot;Ubrania trafiły do śmieci&quot;. Działania policji pod lupą </title>
+            <link>https://www.fakt.pl/wydarzenia/sprawa-jowity-zielinskiej-dzialania-policjantow-z-rypina-pod-lupa-bswp/enqp44m</link>
+            <description>Szczątki 30-letniej Jowity Zielińskiej odnaleziono po dwóch latach poszukiwań w płytkim grobie w lesie w Lisinach (woj. kujawsko-pomorskie), zaledwie 500 m od jej domu. Wokół śmierci kobiety wciąż więcej jest pytań niż odpowiedzi. Teraz, jak ustaliła Wirtualna Polska, Biuro Spraw Wewnętrznych Policji wzięło pod lupę działania funkcjonariuszy z Rypina. Okazuje się, że mieli oni m.in. wyrzucić do śmieci ubrania, na których mogło znajdować się DNA sprawcy.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/e25fa4f0-578c-4583-b748-a06fa73a0ba1.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 10:21:00 GMT</pubDate>
+            <guid isPermaLink="false">c5900b10-8fa1-4c6d-b574-381cdb59f5d2</guid></item></channel>
             </rss>
