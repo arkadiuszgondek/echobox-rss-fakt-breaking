@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 08:10:00 GMT</lastBuildDate>
+              <lastBuildDate>Mon, 14 Dec 2026 09:55:45 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Tusk z apelem do Polaków. Pokazał, jak spędza mroźny poranek</title>
-            <link>https://www.fakt.pl/polityka/donald-tusk-opublikowal-nagranie-o-poranku-zwrocil-sie-do-polakow/d67yzq7</link>
-            <description>W Polsce coraz wyraźniej daje o sobie znać zimowa aura. W wielu miejscach pojawił się już śnieg, a temperatury przypominają o zbliżającej się najchłodniejszej porze roku. Do panujących warunków pogodowych odniósł się Donald Tusk. Premier zachęca Polaków, by mimo chłodu nie rezygnowali z aktywności fizycznej.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/4f288df8-4cfe-4db8-a4b8-7935ee0b591c.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sat, 12 Dec 2026 10:07:44 GMT</pubDate>
-            <guid isPermaLink="false">345516a1-0e8c-4bbf-9bad-f4ab2789a7d1</guid></item><item>
             <title>Breaking Prezydent Nawrocki leci na szczyt G20. Pałac wskazał najważniejsze cele</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-leci-na-szczyt-g20-palac-wskazal-najwazniejsze-cele/2257z8c</link>
             <description>Prezydent Karol Nawrocki weźmie udział w szczycie przywódców państw grupy G20 w Miami na Florydzie. Przed wylotem głowy państwa do Stanów Zjednoczonych głos zabrał rzecznik prezydenta Rafał Leśkiewicz, który wskazał najważniejsze cele wizyty. Podczas historycznego szczytu prezydentowi towarzyszyć będzie &quot;Fakt&quot;. Według ustaleń naszej redakcji Karol Nawrocki zatrzyma się w luksusowym hotelu Elser, położonym w samym sercu Miami.</description>
@@ -46,5 +40,11 @@
             <description>Poniedziałek przyniesie kolejne opady śniegu, a na mapach pogodowych widać dwie wyraźne strefy, które obejmą różne części kraju. Lokalnie może zrobić się naprawdę biało, a intensywniejsze opady mogą utrudnić widoczność na drogach. Synoptycy ostrzegają, że miejscami pokrywa śnieżna zwiększy się nawet o 10 centymetrów.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/2ce90680-dc52-444d-9af8-9f7df02d7e30.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 08:10:00 GMT</pubDate>
-            <guid isPermaLink="false">228e1feb-65f0-4796-8f6d-e5534440008e</guid></item></channel>
+            <guid isPermaLink="false">228e1feb-65f0-4796-8f6d-e5534440008e</guid></item><item>
+            <title>Breaking Jak Jarosław Kaczyński spędzi święta? Prezes PiS ujawnił, jakie ma plany </title>
+            <link>https://www.fakt.pl/polityka/tak-jaroslaw-kaczynski-spedzi-boze-narodzenie-prezes-pis-ujawnia/1tzs9vj</link>
+            <description>— Czas świąt to moment, który poświęcam na wyciszenie się od codziennego zgiełku i uczczenie pamięci moich najbliższych — powiedział Jarosław Kaczyński. Prezes PiS zdradził również, jak zamierza spędzić świąteczną przerwę.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/ODE7MDA_/925a12fc-aea5-46b4-bb80-4f07237a3d4e.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Mon, 14 Dec 2026 09:55:45 GMT</pubDate>
+            <guid isPermaLink="false">9212e31a-e753-40b8-a878-0a43f31d4b9d</guid></item></channel>
             </rss>
