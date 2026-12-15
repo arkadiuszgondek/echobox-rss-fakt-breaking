@@ -3,7 +3,7 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 15 Dec 2026 09:14:21 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 15 Dec 2026 10:45:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
             <title>Breaking MSZ przekazało tragiczne wieści po wypadku Flixbusa. Chodzi o pasażerów z Polski</title>
             <link>https://www.fakt.pl/wydarzenia/wypadek-flixbusa-na-autostradzie-a24-polak-nie-zyje-sa-ranni/1wzzdmj</link>
@@ -61,8 +61,14 @@
             <guid isPermaLink="false">e358c5d3-2030-42f6-81b6-f4a41658e2a2</guid></item><item>
             <title>Breaking To już pewne. Pod Darłowem znaleziono ciało Emilii Koprowskiej. Śledczy ujawniają szczegóły</title>
             <link>https://www.fakt.pl/wydarzenia/polska/szczecin/pod-darlowem-znaleziono-cialo-emilii-koprowskiej-nowe-ustalenia-prokuratury/fyh71st</link>
-            <description>Po miesiącu od znalezienia ciała kobiety w trudno dostępnym terenie w Palczewicach pod Darłowem (woj. zachodniopomorskie) koszalińska prokuratura przekazała wyniki badań DNA. Już nie ma wątpliwości. Jak przekazała prok. Ewa Dziadczyk na konferencji prasowej, na której był obecny reporter &quot;Faktu&quot;, odnalezione ciało należy do zaginionej Emilii Koprowskiej.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/3bfa88f9-3b8b-4c1e-9fd6-8d124197ce7f.png" length="0" type="image/jpeg"/>
+            <description>Po miesiącu od znalezienia ciała kobiety w trudno dostępnym terenie w Palczewicach pod Darłowem (woj. zachodniopomorskie) koszalińska prokuratura przekazała wyniki badań DNA. Już nie ma wątpliwości. Jak poinformowała prok. Ewa Dziadczyk na konferencji prasowej, na której był obecny reporter &quot;Faktu&quot;, odnaleziono ciało zaginionej Emilii Koprowskiej. W trakcie spotkania z dziennikarzami padły pytania o męża zaginionej.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/d4f72a99-5bbf-41a3-8019-b88808ee8245.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 15 Dec 2026 09:14:21 GMT</pubDate>
-            <guid isPermaLink="false">f95f45a3-04a6-4fae-923b-6c97aa57d216</guid></item></channel>
+            <guid isPermaLink="false">f95f45a3-04a6-4fae-923b-6c97aa57d216</guid></item><item>
+            <title>Breaking Rok temu jej dramat wstrząsnął Polską. Teraz Mirella ze Świętochłowic ma coś do przekazania</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/slask/mirella-ze-swietochlowic-nie-do-poznania-przeszla-niezwykla-metamorfoze/3gh4rxz</link>
+            <description>Rok temu jej historia wstrząsnęła Polską. Skrajnie zaniedbana, wychudzona, odizolowana od świata Mirella ze Świętochłowic (44 l.) została wyprowadzona przez ratowników z mieszkania rodziców. Dziś trudno ją rozpoznać. Jest uśmiechnięta i zadbana. Kobieta, o której los walczyły tysiące Polaków, odzyskuje swoje życie. Przed nią wyjątkowe święta Bożego Narodzenia. Za pośrednictwem &quot;Faktu&quot; Mirella chce przekazać podziękowania wszystkim, którzy w nią uwierzyli.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/d11bb1e1-4866-4a55-b52e-a1de4fbdc9a3.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 15 Dec 2026 10:45:00 GMT</pubDate>
+            <guid isPermaLink="false">434c8ef7-a8fa-4a06-88ed-17c975fc7f60</guid></item></channel>
             </rss>
