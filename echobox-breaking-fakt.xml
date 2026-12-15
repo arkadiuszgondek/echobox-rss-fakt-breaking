@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Tue, 15 Dec 2026 10:45:00 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 15 Dec 2026 16:22:15 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking MSZ przekazało tragiczne wieści po wypadku Flixbusa. Chodzi o pasażerów z Polski</title>
-            <link>https://www.fakt.pl/wydarzenia/wypadek-flixbusa-na-autostradzie-a24-polak-nie-zyje-sa-ranni/1wzzdmj</link>
-            <description>Tragiczne wieści po wypadku Flixbusa na niemieckiej autostradzie A24. Jeden obywatel Polski zginął, kolejny przebywa w szpitalu w stanie ciężkim, a kilku innych odniosło lekkie obrażenia. Najnowszy bilans przekazał w rozmowie z &quot;Faktem&quot; rzecznik MSZ Maciej Wewiór.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/30e36503-4fa3-437d-8b1b-c6a8b1fd00d2.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 13 Dec 2026 15:46:00 GMT</pubDate>
-            <guid isPermaLink="false">6be72499-606f-4609-8a57-c36e34e43ca3</guid></item><item>
             <title>Breaking Karol Nawrocki w USA. Przed szczytem G20 wziął udział w ważnym spotkaniu</title>
             <link>https://www.fakt.pl/polityka/karol-nawrocki-w-usa-przed-szczytem-g20-prezydent-odbyl-wazne-spotkanie/k8f85qt</link>
             <description>Karol Nawrocki pojechał do USA, gdzie weźmie udział w szczycie państw G20. Wcześniej jednak spotkał się z przedstawicielami polskiego biznesu na tarasie Lawn Deck.</description>
@@ -61,7 +55,7 @@
             <guid isPermaLink="false">e358c5d3-2030-42f6-81b6-f4a41658e2a2</guid></item><item>
             <title>Breaking To już pewne. Pod Darłowem znaleziono ciało Emilii Koprowskiej. Śledczy ujawniają szczegóły</title>
             <link>https://www.fakt.pl/wydarzenia/polska/szczecin/pod-darlowem-znaleziono-cialo-emilii-koprowskiej-nowe-ustalenia-prokuratury/fyh71st</link>
-            <description>Po miesiącu od znalezienia ciała kobiety w trudno dostępnym terenie w Palczewicach pod Darłowem (woj. zachodniopomorskie) koszalińska prokuratura przekazała wyniki badań DNA. Już nie ma wątpliwości. Jak poinformowała prok. Ewa Dziadczyk na konferencji prasowej, na której był obecny reporter &quot;Faktu&quot;, odnaleziono ciało zaginionej Emilii Koprowskiej. W trakcie spotkania z dziennikarzami padły pytania o męża zaginionej.</description>
+            <description>Po miesiącu od znalezienia ciała kobiety w trudno dostępnym terenie w Palczewicach pod Darłowem (woj. zachodniopomorskie) koszalińska prokuratura przekazała wyniki badań DNA. Już nie ma wątpliwości. Jak poinformowała prok. Ewa Dziadczyk na konferencji prasowej, na której był obecny reporter &quot;Faktu&quot;, odnaleziono ciało zaginionej Emilii Koprowskiej. W trakcie spotkania z dziennikarzami padły pytania o męża zmarłej 37-latki.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/d4f72a99-5bbf-41a3-8019-b88808ee8245.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 15 Dec 2026 09:14:21 GMT</pubDate>
             <guid isPermaLink="false">f95f45a3-04a6-4fae-923b-6c97aa57d216</guid></item><item>
@@ -70,5 +64,11 @@
             <description>Rok temu jej historia wstrząsnęła Polską. Skrajnie zaniedbana, wychudzona, odizolowana od świata Mirella ze Świętochłowic (44 l.) została wyprowadzona przez ratowników z mieszkania rodziców. Dziś trudno ją rozpoznać. Jest uśmiechnięta i zadbana. Kobieta, o której los walczyły tysiące Polaków, odzyskuje swoje życie. Przed nią wyjątkowe święta Bożego Narodzenia. Za pośrednictwem &quot;Faktu&quot; Mirella chce przekazać podziękowania wszystkim, którzy w nią uwierzyli.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/d11bb1e1-4866-4a55-b52e-a1de4fbdc9a3.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Tue, 15 Dec 2026 10:45:00 GMT</pubDate>
-            <guid isPermaLink="false">434c8ef7-a8fa-4a06-88ed-17c975fc7f60</guid></item></channel>
+            <guid isPermaLink="false">434c8ef7-a8fa-4a06-88ed-17c975fc7f60</guid></item><item>
+            <title>Breaking Awionetka rozbija się pod Mielcem. Trwa dramatyczna akcja ratunkowa na polu</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/rzeszow/katastrofa-awionetki-pod-mielcem-trwa-akcja-ratunkowa-w-zlotnikach/f8s95wx</link>
+            <description>We wtorkowe popołudnie, 15 grudnia, w miejscowości Złotniki pod Mielcem (woj. podkarpackie) doszło do poważnego wypadku lotniczego. Awionetka rozbiła się na jednym z pól i stanęła w płomieniach. Na miejscu natychmiast pojawiły się służby ratunkowe — trwa intensywna akcja gaśniczo-ratownicza.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/b94dfac4-abbf-4fe5-88a0-d307b658aeb6.png" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 15 Dec 2026 16:22:15 GMT</pubDate>
+            <guid isPermaLink="false">25f36aad-59f5-4755-a367-ffccca9e8f37</guid></item></channel>
             </rss>
