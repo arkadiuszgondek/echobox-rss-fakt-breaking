@@ -3,14 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Mon, 14 Dec 2026 18:45:23 GMT</lastBuildDate>
+              <lastBuildDate>Tue, 15 Dec 2026 09:14:21 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking O 21 wyszła z pensjonatu, 45 minut później Julię nagrały kamery. Teraz takie informacje</title>
-            <link>https://www.fakt.pl/wydarzenia/polska/krakow/zaginiecie-22-letniej-julii-sikorskiej-w-zakopanem-policja-prosi-o-pilny-kontakt/zlrt1xw</link>
-            <description>W Zakopanem (woj. małopolskie) trwały poszukiwania 22-letniej Julii. Kobieta opuściła pensjonat w piątek, 11 grudnia, wieczorem i nie dawała znaku życia. Teraz policjanci przekazali nowe informacje. 22-latka została odnaleziona cała i zdrowa w Rabce-Zdroju.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/682d0fee-a9cc-40a1-8d4c-a28cc1686792.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Sun, 13 Dec 2026 06:50:00 GMT</pubDate>
-            <guid isPermaLink="false">6eb3e982-d991-466d-a9a7-7f80be4ff080</guid></item><item>
             <title>Breaking MSZ przekazało tragiczne wieści po wypadku Flixbusa. Chodzi o pasażerów z Polski</title>
             <link>https://www.fakt.pl/wydarzenia/wypadek-flixbusa-na-autostradzie-a24-polak-nie-zyje-sa-ranni/1wzzdmj</link>
             <description>Tragiczne wieści po wypadku Flixbusa na niemieckiej autostradzie A24. Jeden obywatel Polski zginął, kolejny przebywa w szpitalu w stanie ciężkim, a kilku innych odniosło lekkie obrażenia. Najnowszy bilans przekazał w rozmowie z &quot;Faktem&quot; rzecznik MSZ Maciej Wewiór.</description>
@@ -64,5 +58,11 @@
             <description>Przyrodnicy, którzy razem ze strażakami i leśnikami ratowali żubry pod Mirosławcem w Zachodniopomorskiem, proszą o wsparcie. Akcję pokazały media na całym świecie. Teraz opiekunowie zwierząt chcą wykorzystać to zainteresowanie, by zdobyć fundusze na codzienną pracę.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/359f9641-a52e-4527-9ff7-3eb3f682dbbf.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Mon, 14 Dec 2026 18:45:23 GMT</pubDate>
-            <guid isPermaLink="false">e358c5d3-2030-42f6-81b6-f4a41658e2a2</guid></item></channel>
+            <guid isPermaLink="false">e358c5d3-2030-42f6-81b6-f4a41658e2a2</guid></item><item>
+            <title>Breaking To już pewne. Pod Darłowem znaleziono ciało Emilii Koprowskiej. Śledczy ujawniają szczegóły</title>
+            <link>https://www.fakt.pl/wydarzenia/polska/szczecin/pod-darlowem-znaleziono-cialo-emilii-koprowskiej-nowe-ustalenia-prokuratury/fyh71st</link>
+            <description>Po miesiącu od znalezienia ciała kobiety w trudno dostępnym terenie w Palczewicach pod Darłowem (woj. zachodniopomorskie) koszalińska prokuratura przekazała wyniki badań DNA. Już nie ma wątpliwości. Jak przekazała prok. Ewa Dziadczyk na konferencji prasowej, na której był obecny reporter &quot;Faktu&quot;, odnalezione ciało należy do zaginionej Emilii Koprowskiej.</description>
+            <enclosure url="https://ocdn.eu/pulscms/MDA_/3bfa88f9-3b8b-4c1e-9fd6-8d124197ce7f.png" length="0" type="image/jpeg"/>
+            <pubDate>Tue, 15 Dec 2026 09:14:21 GMT</pubDate>
+            <guid isPermaLink="false">f95f45a3-04a6-4fae-923b-6c97aa57d216</guid></item></channel>
             </rss>
