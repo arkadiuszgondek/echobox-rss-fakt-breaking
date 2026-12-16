@@ -3,20 +3,8 @@
               <title>FAKT RSS (echobox)</title>
               <link>https://www.fakt.pl/</link>
               <description>Test Echobox</description>
-              <lastBuildDate>Wed, 16 Dec 2026 09:00:00 GMT</lastBuildDate>
+              <lastBuildDate>Wed, 16 Dec 2026 10:36:00 GMT</lastBuildDate>
               <atom:link rel="self" href="https://www.fakt.pl/fakt-breaking-news-echobox-rss-feed.xml" type="application/rss+xml"/><item>
-            <title>Breaking Jak Jarosław Kaczyński spędzi święta? Prezes PiS ujawnił, jakie ma plany </title>
-            <link>https://www.fakt.pl/polityka/tak-jaroslaw-kaczynski-spedzi-boze-narodzenie-prezes-pis-ujawnia/1tzs9vj</link>
-            <description>— Czas świąt to moment, który poświęcam na wyciszenie się od codziennego zgiełku i uczczenie pamięci moich najbliższych — powiedział Jarosław Kaczyński. Prezes PiS zdradził również, jak zamierza spędzić świąteczną przerwę.</description>
-            <enclosure url="http://ocdn.eu/images/pulscms/ODE7MDA_/925a12fc-aea5-46b4-bb80-4f07237a3d4e.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Mon, 14 Dec 2026 09:55:45 GMT</pubDate>
-            <guid isPermaLink="false">9212e31a-e753-40b8-a878-0a43f31d4b9d</guid></item><item>
-            <title>Breaking Śmierć Jowity Zielińskiej. &quot;Ubrania trafiły do śmieci&quot;. Działania policji pod lupą </title>
-            <link>https://www.fakt.pl/wydarzenia/sprawa-jowity-zielinskiej-dzialania-policjantow-z-rypina-pod-lupa-bswp/enqp44m</link>
-            <description>Szczątki 30-letniej Jowity Zielińskiej odnaleziono po dwóch latach poszukiwań w płytkim grobie w lesie w Lisinach (woj. kujawsko-pomorskie), zaledwie 500 m od jej domu. Wokół śmierci kobiety wciąż więcej jest pytań niż odpowiedzi. Teraz, jak ustaliła Wirtualna Polska, Biuro Spraw Wewnętrznych Policji wzięło pod lupę działania funkcjonariuszy z Rypina. Okazuje się, że mieli oni m.in. wyrzucić do śmieci ubrania, na których mogło znajdować się DNA sprawcy.</description>
-            <enclosure url="https://ocdn.eu/pulscms/MDA_/e25fa4f0-578c-4583-b748-a06fa73a0ba1.jpeg" length="0" type="image/jpeg"/>
-            <pubDate>Mon, 14 Dec 2026 10:21:00 GMT</pubDate>
-            <guid isPermaLink="false">c5900b10-8fa1-4c6d-b574-381cdb59f5d2</guid></item><item>
             <title>Breaking Atak zimy na sieć kolejową. Opóźnienia i odwołane pociągi. Problemy w całym regionie</title>
             <link>https://www.fakt.pl/wydarzenia/polska/wroclaw/oblodzona-siec-paralizuje-kolej-na-dolnym-slasku-opoznienia-pociagow/jp2ghzp</link>
             <description>Oblodzona sieć trakcyjna zakłóciła w poniedziałek rano ruch pociągów na Dolnym Śląsku. Pasażerowie muszą liczyć się z odwołanymi kursami i dużymi opóźnieniami. Na części tras przewoźnik uruchomił autobusy zastępcze. W rozmowie z Fakt.pl rzecznik Kolei Dolnośląskich wyjaśnił, że choć sytuacja się poprawia, to utrudnienia mogą wystąpić do końca dnia.</description>
@@ -64,5 +52,11 @@
             <description>— Polityczne zbliżenie jest absolutnie niemożliwe — mówi Karol Nawrocki o relacjach z Donaldem Tuskiem. W rozmowie z &quot;Faktem&quot; podczas szczytu G20 w Miami prezydent zdradza jednak, w jakich sprawach jest gotów porozumieć się z premierem. Odnosi się też m.in. do kwestii stałej bazy USA w Polsce i zestrzeliwania rosyjskich rakiet nad Ukrainą.</description>
             <enclosure url="https://ocdn.eu/pulscms/MDA_/dd06e89f-b6aa-4729-80e9-9928af9ccf75.jpeg" length="0" type="image/jpeg"/>
             <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
-            <guid isPermaLink="false">8aef168a-5fb6-4663-a014-33ef4abd5d34</guid></item></channel>
+            <guid isPermaLink="false">8aef168a-5fb6-4663-a014-33ef4abd5d34</guid></item><item>
+            <title>Breaking Tragedia we włoskich Alpach. 11-letni Szymon runął w przepaść. Ujawniono dramatyczne kulisy </title>
+            <link>https://www.fakt.pl/wydarzenia/wlochy-smierc-11-letniego-szymona-w-alpach-ujawniono-wstrzasajace-kulisy/j49pff2</link>
+            <description>Wystarczyły sekundy, by rodzinny wyjazd na narty zamienił się w niewyobrażalną tragedię. 11-letni Szymon, zjeżdżając ze stoku we włoskich Alpach, wypadł z trasy i runął kilkadziesiąt metrów w skalisty żleb. Jego życia nie udało się uratować. Jak podaje Kamienskie.info, chłopiec był mieszkańcem Wolina (woj. zachodniopomorskie). Włoskie media ujawniły dramatyczne kulisy tragedii.</description>
+            <enclosure url="http://ocdn.eu/images/pulscms/YWY7MDA_/1dd5c4b7-533f-48bc-8fc5-4b1cd600e8ed.jpeg" length="0" type="image/jpeg"/>
+            <pubDate>Wed, 16 Dec 2026 10:36:00 GMT</pubDate>
+            <guid isPermaLink="false">82c2c03c-113a-4e1c-a848-f95f8a7b368d</guid></item></channel>
             </rss>
